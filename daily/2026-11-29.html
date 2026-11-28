@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日英语精读 2026-11-29 · 每日英语精读</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('erdTheme')||'paper'}catch(e){}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--tbg:#e8e2d6;--tpaper:#fafaf9;--tink:#1c1917;--tsub:#78716c}
+html{background:var(--tbg)}
+html[data-theme="cream"]{--tbg:#eadfc6;--tpaper:#fdf6e0;--tink:#43301b;--tsub:#8a6d3b}
+html[data-theme="mint"]{--tbg:#cfe7d8;--tpaper:#f1f9f3;--tink:#173d2a;--tsub:#4c7a63}
+html[data-theme="sky"]{--tbg:#cfdff0;--tpaper:#f3f8fd;--tink:#1d3557;--tsub:#54708c}
+html[data-theme="rose"]{--tbg:#eed2d6;--tpaper:#fdf3f4;--tink:#55262c;--tsub:#96666c}
+html[data-theme="lav"]{--tbg:#d8d0ee;--tpaper:#f7f5fd;--tink:#372b52;--tsub:#6f6391}
+html[data-theme="peach"]{--tbg:#f2d7bf;--tpaper:#fdf5ea;--tink:#54331d;--tsub:#97714f}
+html[data-theme="night"]{--tbg:#101114;--tpaper:#22242a;--tink:#e9e3d3;--tsub:#a49e8f}
+html[data-theme="night"] .card,html[data-theme="night"] .fcfront,html[data-theme="night"] .fcback,html[data-theme="night"] .q,html[data-theme="night"] .stats,html[data-theme="night"] .vitem,html[data-theme="night"] .qo{color:#1c1917}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.75;padding:0 0 120px;max-width:760px;margin:0 auto;box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18)}
+header{padding:22px 18px 14px;background:linear-gradient(135deg,#1e3a5f,#0f766e);color:#fff}
+header h1{font-size:21px;line-height:1.4;margin-bottom:8px}
+header .meta{font-size:12.5px;opacity:.85}
+.stats{display:flex;gap:8px;padding:12px 14px;flex-wrap:wrap;background:#fff;
+border-bottom:1px solid #e7e5e4;position:sticky;top:0;z-index:5}
+.chip{font-size:12.5px;padding:4px 10px;border-radius:20px;border:1.5px solid;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d;border-color:#16a34a;background:#f0fdf4}
+.chip-cet6{color:#1d4ed8;border-color:#2563eb;background:#eff6ff}
+.chip-ielts{color:#c2410c;border-color:#ea580c;background:#fff7ed}
+.chip-toefl{color:#7e22ce;border-color:#9333ea;background:#faf5ff}
+#doc.hide-cet4 .lv-cet4,#doc.hide-cet6 .lv-cet6,#doc.hide-ielts .lv-ielts,#doc.hide-toefl .lv-toefl
+{background:none!important;border-bottom:none!important;color:inherit!important}
+article{padding:6px 18px}
+.intro{font-size:14px;color:#57534e;background:#f5f5f4;border-left:3px solid #0f766e;
+padding:10px 12px;margin:14px 0;border-radius:0 8px 8px 0}
+p.para{margin:13px 0;font-size:16.5px}
+.speaker{font-weight:700;color:#0f766e;font-size:14px;margin-right:6px}
+.w{cursor:pointer;border-radius:3px;padding:0 1px}
+.w:active{background:#fde68a!important}
+.lv-cet4{background:rgba(22,163,74,.13);border-bottom:2px solid #16a34a}
+.lv-cet6{background:rgba(37,99,235,.12);border-bottom:2px solid #2563eb}
+.lv-ielts{background:rgba(234,88,12,.13);border-bottom:2px solid #ea580c}
+.lv-toefl{background:rgba(147,51,234,.12);border-bottom:2px solid #9333ea}
+h2.sec{font-size:17px;margin:30px 0 6px;padding-top:18px;border-top:1px solid #e7e5e4}
+.sec-sub{font-size:12.5px;color:#78716c;margin-bottom:10px}
+.vgroup{margin-bottom:14px}
+.vgroup>h3{font-size:14px;margin:10px 0 6px;display:flex;align-items:center;gap:8px}
+.vgroup>h3 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.vitem{display:flex;gap:10px;align-items:baseline;padding:8px 10px;background:#fff;
+border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px;cursor:pointer}
+.vitem .vw{font-weight:700;font-size:15px;min-width:110px;color:#1c1917}
+.vitem .vp{font-size:12px;color:#a8a29e;min-width:90px}
+.vitem .vt{font-size:13px;color:#57534e;flex:1}
+#sheet{position:fixed;top:0;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;
+padding:18px;opacity:0;pointer-events:none;transition:opacity .2s ease}
+#sheet.open{opacity:1;pointer-events:auto}
+#backdrop{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.35);z-index:40;display:none}
+#backdrop.open{display:block}
+.card{background:#fff;border-radius:18px;padding:24px 20px 28px;max-height:78vh;overflow:auto;
+width:100%;max-width:520px;box-shadow:0 12px 40px rgba(0,0,0,.25);
+overflow-wrap:break-word;word-break:break-word}
+@media (max-width:640px){
+  #sheet{padding:12px;align-items:center}
+  .card{max-width:none;width:calc(100vw - 24px);max-height:86vh;padding:22px 18px 26px;border-radius:16px}
+  .card .cw{font-size:28px}
+  .card .cp{font-size:15px}
+  .csec{font-size:16px;line-height:1.8}
+  .clab{font-size:13px;padding:2px 10px}
+  .card .spk{font-size:17px;padding:10px 20px}
+  .card .cpy{font-size:16px;padding:12px 22px}
+  .card .x{font-size:30px;padding:8px 12px}
+}
+.card .cw{font-size:27px;font-weight:800;line-height:1.3}
+.card .cp{color:#78716c;font-size:14px;margin:4px 0 10px}
+.csec{margin-top:10px;font-size:15px;line-height:1.75}
+.clab{display:inline-block;font-size:12px;color:#fff;background:#a8a29e;border-radius:8px;
+padding:1px 9px;margin-right:8px;vertical-align:2px}
+.cen{margin-top:3px;color:#44403c}
+.cen.ex{color:#78716c;font-style:italic}
+.card .ct{font-size:17px;line-height:2;white-space:pre-line}
+.card .tags{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.card .tag{font-size:13px;padding:4px 12px;border-radius:12px;color:#fff}
+.card .note{font-size:13px;color:#a8a29e;margin-top:8px}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card .x{font-size:26px;color:#a8a29e;cursor:pointer;padding:10px 14px}
+.card .spk{font-size:16px;color:#0f766e;border:1.5px solid #0f766e;border-radius:10px;
+padding:9px 18px;cursor:pointer;background:#fff}
+.card .spk:active{background:#f0fdfa}
+.card .cpy{display:inline-block;margin-top:12px;font-size:15px;color:#fff;background:#e60012;
+border:0;border-radius:10px;padding:10px 20px;cursor:pointer}
+.card .cpy:active{opacity:.85}
+.review{margin:26px 0 10px}
+.fcwrap{max-width:520px;margin:0 auto}
+.fccard{perspective:800px;cursor:pointer}
+.fcinner{position:relative;height:250px;transform-style:preserve-3d;transition:transform .35s}
+.fccard.flipped .fcinner{transform:rotateY(180deg)}
+.fcfront,.fcback{position:absolute;inset:0;backface-visibility:hidden;
+-webkit-backface-visibility:hidden;background:#fff;border:1.5px solid #e7e5e4;
+border-radius:16px;display:flex;flex-direction:column;align-items:center;
+justify-content:center;gap:6px;padding:20px;text-align:center}
+.fcback{transform:rotateY(180deg);background:#f0fdfa}
+.fcw{font-size:30px;font-weight:800;line-height:1.3}
+.fcp{color:#78716c;font-size:15px}
+.fct{font-size:18px;line-height:1.8}
+.fcback .spk{margin-top:8px}
+.fcctl{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.fcctl button{font-size:15px;border-radius:12px;padding:10px 22px;cursor:pointer;border:1.5px solid}
+#fcNo{color:#b91c1c;border-color:#fca5a5;background:#fef2f2}
+#fcYes{color:#15803d;border-color:#86efac;background:#f0fdf4}
+.fcctl button:active{opacity:.7}
+.fcprog{font-size:13px;color:#78716c}
+.fcpp{color:#78716c;font-size:13px}
+.fccn{font-size:12px;color:#0f766e;background:#fff;border:1px solid #99f6e4;border-radius:8px;padding:3px 10px;line-height:1.55;display:none}
+.fcex{font-size:13.5px;font-style:italic;color:#44403c;line-height:1.7;padding:0 8px}
+.fcexzh{font-size:13px;color:#78716c}
+.fcuse{font-size:13px;color:#0f766e;margin-top:4px;line-height:1.6}
+.fcinner.t2{height:520px}
+.fcinner.t3{height:640px}
+.fcfront.tall,.fcback.tall{justify-content:flex-start;overflow-y:auto;padding-top:16px}
+.fcfront.tall{padding-top:42px}
+.fcgloss{color:#57534e;font-size:16px;margin-top:2px}
+.fcscenes{width:100%;text-align:left;margin-top:10px}
+.fcsc-t{font-size:12.5px;font-weight:700;color:#b91c1c;margin-bottom:2px;text-align:center;line-height:1.6}
+.fcsc1{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:8px 10px;margin:6px 0;font-size:13px;line-height:1.65;text-align:left}
+.fcsc1 .sqq{display:block;margin-top:2px;font-style:italic;color:#44403c}
+.fcsc1 .stw{display:block;margin-top:4px;color:#b91c1c;font-size:12.5px;font-weight:700}
+.fcscb{width:100%;margin-top:10px}
+.fcscb .fcsc1{background:#fff;border-color:#a7f3d0}
+.fcscb .fcsc1 .sex{font-weight:600}
+.fcscb .fcsc1 .sezh{display:block;color:#78716c;font-size:12.5px}
+.fcnote{font-size:12.5px;color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:6px 10px;margin-top:8px;line-height:1.6;text-align:left;width:100%}
+.fcsc1 .stag{display:inline-block;background:#ffedd5;color:#9a3412;font-size:11px;font-weight:700;border-radius:20px;padding:1px 9px;margin-bottom:4px}
+.fcfoot{margin-top:12px;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:10px 8px;font-size:15px;color:#7c4a10;text-align:center;line-height:1.7}
+.fcw.small{font-size:21px}
+.fcfoot b{color:#b91c1c}
+.fcpat{width:100%;margin-top:10px;text-align:left}
+.fcpat1{font-size:13px;line-height:1.7;margin:3px 0}
+.fcpat1 b{color:#047857}
+.fctrig{font-size:13px;color:#7c2d12;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:8px 11px;margin-top:10px;line-height:1.7;text-align:left;width:100%}
+.fctrig b{color:#c2410c}
+/* quiz + translation */
+.quiz{margin:14px 0}
+.q{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.qstem{font-size:15px;margin-bottom:10px;line-height:1.9}
+.qn{color:#c0392b;font-weight:800;margin-right:6px}
+.qopts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.qo{font-size:14px;padding:9px 10px;border-radius:10px;border:1.5px solid #e7e5e4;background:#fafaf9;cursor:pointer;font-family:inherit}
+.qo.ok{background:#f0fdf4;border-color:#16a34a;color:#15803d;font-weight:700}
+.qo.bad{background:#fef2f2;border-color:#dc2626;color:#b91c1c}
+.qo:active{opacity:.75}
+.qexp{margin-top:10px;font-size:13.5px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.8}
+.qfull{color:#78716c;font-size:12.5px;font-style:italic}
+.qfullzh{color:#0f766e;font-size:12.5px}
+.qscore{font-size:14px;font-weight:700;color:#0f766e;margin:8px 2px}
+.trans{margin:14px 0}
+.titem{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.tzh{font-size:15px;margin-bottom:10px;line-height:1.8}
+.tin{width:100%;font-size:14px;border:1.5px solid #e7e5e4;border-radius:8px;padding:8px 10px;font-family:inherit;resize:vertical;box-sizing:border-box}
+.tshow{margin-top:8px;font-size:13.5px;color:#0f766e;background:#f0fdfa;border:1.5px solid #0f766e;border-radius:20px;padding:6px 20px;cursor:pointer;font-family:inherit}
+.tans{margin-top:10px;font-size:14px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.9}
+.fcdone{text-align:center;padding:26px 10px;font-size:17px}
+.fcdone button{display:block;margin:14px auto 0;font-size:15px;color:#0f766e;
+background:#fff;border:1.5px solid #0f766e;border-radius:12px;padding:10px 26px;cursor:pointer}
+.pwrap{margin:0}
+.trow{text-align:right;margin:-4px 0 8px}
+.trbtn{font-size:12.5px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;
+border-radius:12px;padding:3px 12px;cursor:pointer}
+.trbtn:active{background:#ccfbf1}
+.trtext{font-size:14.5px;color:#44403c;background:#f0fdfa;border-radius:10px;
+padding:12px 14px;margin:0 0 12px;line-height:1.9}
+.trtext[hidden]{display:none}
+.chip-spk{color:#0f766e;border-color:#0f766e;background:#f0fdfa}
+.chip-voice{color:#7c3aed;border-color:#7c3aed;background:#f5f3ff}
+.zh-toggle{display:inline-block;margin:8px 0 0;font-size:12px;color:#a8a29e;background:transparent;border:1px solid #e7e5e4;border-radius:999px;padding:2px 12px;cursor:pointer}
+.zh-toggle.on{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.zhwrap .zh{margin-top:6px}
+.speedbar{display:flex;align-items:center;gap:10px;margin:10px 0 4px;flex-wrap:wrap}
+.speed-btn{font-size:13px;color:#0f766e;background:#f0fdfa;border:1px solid #0f766e;border-radius:999px;padding:4px 14px;cursor:pointer}
+.speed-btn.running{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.speed-res{font-size:12.5px;color:#a8a29e}
+.fcmode{font-size:12px;color:#7c3aed;background:#f5f3ff;border:1px solid #7c3aed;border-radius:999px;padding:2px 12px;cursor:pointer;margin-left:6px;vertical-align:1px}
+footer{padding:20px 18px;font-size:12px;color:#a8a29e;text-align:center}
+.prow{display:flex;gap:10px;margin:13px 0}
+.prow .para{margin:0;font-size:15.5px}
+.pencol{flex:1.15;min-width:0}
+.pzhcol{flex:1;min-width:0;font-size:13.5px;line-height:1.8;color:#44403c;border-left:1px solid #e7e5e4;padding-left:10px}
+.kvlist{margin-bottom:6px}
+.kvitem{padding:9px 10px;background:#fff;border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px}
+.kvrow{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.kvw{font-weight:700;font-size:15.5px}
+.kvp{font-size:12.5px;color:#a8a29e}
+.kvpos{font-size:12px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;border-radius:10px;padding:1px 8px}
+.kvzh{font-size:13.5px;color:#44403c;flex:1}
+.kvex{font-size:13px;color:#78716c;margin-top:3px;line-height:1.6}
+/* ---- TED-notes (PDF) style overrides ---- */
+html{background:var(--tbg)}
+body{font-family:Georgia,'Times New Roman','Songti SC','SimSun','Noto Serif SC',serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.7;padding:18px 18px 120px;max-width:760px;margin:0 auto;
+box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18);font-size:11pt}
+.doc-head{border-bottom:3px double #c0392b;padding-bottom:14px;margin-bottom:18px;background:none;color:var(--tink)}
+.doc-brand{color:#eb0028;font-weight:900;font-size:24pt;letter-spacing:4px;line-height:1.2}
+.doc-head h1{font-size:16pt;margin:8px 0 4px}
+.doc-head .meta{font-size:9.5pt;color:var(--tsub);margin-top:4px}
+.stats{display:flex;gap:14px;padding:10px 0;flex-wrap:wrap;border-bottom:1px solid #e8e2da;position:static;background:transparent}
+.chip{font-size:10pt;padding:0;border:0;background:none;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d}
+.chip-cet6{color:#1d4ed8}
+.chip-ielts{color:#c2410c}
+.chip-toefl{color:#7e22ce}
+.chip-spk{color:#0f766e}
+article{padding:6px 0}
+.intro{font-size:10.5pt;color:var(--tsub);line-height:1.8;text-align:justify;margin:6px 0 14px;background:none;border:0;padding:0;border-radius:0}
+.para{break-inside:avoid;padding-top:8px;margin-bottom:16px}
+.pnum{font-size:8pt;color:#c9bfae;letter-spacing:3px;margin-bottom:4px}
+.cols{display:table;width:100%;border-collapse:collapse}
+.text{display:table-cell;width:72%;vertical-align:top;padding-right:16px}
+.notes{display:table-cell;vertical-align:top;border-left:1px solid #e8e2da;padding-left:12px;font-size:9.5pt;line-height:1.65}
+.ni{margin-bottom:5px;break-inside:avoid}
+.nw{font-weight:700;color:var(--tink)}
+.phon{color:#5a7d9a;font-size:8.5pt}
+.pos{color:#8a6d3b;font-style:italic;font-size:8.5pt}
+.ex{display:block;font-size:8.5pt;color:var(--tsub);font-style:italic;margin-top:2px;line-height:1.5}
+.use{display:block;font-size:8.5pt;color:#0f766e;margin-top:2px;line-height:1.5}
+.en{font-size:11pt;line-height:1.8;text-align:justify;margin:0 0 6px}
+.zh{font-size:10pt;line-height:1.8;color:var(--tsub);margin:0;text-align:justify}
+.speaker{font-size:10.5pt}
+.vw{font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:#c0392b}
+h2.sec{font-size:13pt;border-left:4px solid #c0392b;padding-left:10px;margin:30px 0 10px;border-top:0;padding-top:0}
+.sec-sub{font-size:9.5pt;color:var(--tsub);margin-bottom:10px}
+.vocab-all{columns:2;column-gap:20px;font-size:9.5pt;line-height:1.7}
+footer{padding:20px 0;font-size:9pt;color:var(--tsub);text-align:center}
+
+.artsec{border-top:3px double #c0392b;padding-top:14px;margin:22px 0}
+.artsec>h2{font-size:15pt;margin:0 0 4px}
+.artsec .ameta{font-size:9.5pt;color:#777;padding-bottom:10px}
+.artsec .abody{padding:0}
+.art-head{display:flex;align-items:flex-start;gap:16px}
+.art-text{flex:1;min-width:0}
+.art-img{width:180px;max-width:32%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;flex:none}
+.idx{margin:6px 0 18px}
+.idx a{display:block;padding:7px 0;color:#1a1a1a;text-decoration:none;
+font-size:11pt;border-bottom:1px solid #f0ede8}
+.idx a:last-child{border-bottom:none}
+.idx a small{display:block;color:#999;font-size:9.5pt;margin-top:2px}
+.idx a .n{color:#c0392b;font-weight:700;margin-right:6px}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+</style></head>
+<body>
+<header class="doc-head"><div class="doc-brand">每日英语精读</div><h1>2026-11-29 · 1 篇热点新闻</h1><div class="meta">共 144 词 ｜ 点击任意单词查词发音 ｜ 正文左英文右中文，右侧为本段重点词汇</div></header>
+<div class="stats"><span class="chip chip-cet4 off" data-lv="cet4">四级<small>28</small></span><span class="chip chip-cet6 off" data-lv="cet6">六级<small>0</small></span><span class="chip chip-ielts off" data-lv="ielts">雅思<small>22</small></span><span class="chip chip-toefl off" data-lv="toefl">托福<small>2</small></span><span class="chip chip-spk" id="autospk">🔊 点词发音：开</span><span class="chip chip-voice" id="voiceMode">🎙 语音：本机</span>
+<span style="font-size:9.5pt;color:#999;align-self:center">点按级别显示该级别标色（默认关闭）</span></div>
+<article id="doc" class="hide-cet4 hide-cet6 hide-ielts hide-toefl">
+<div class="idx"><a href="#art0"><span class="n">1</span>Cuddlers help babies<small>News in Levels · Level 3 · 144 词</small></a></div><section class="artsec" id="art0"><div class="art-head"><div class="art-text"><h2>1. Cuddlers help babies</h2><div class="ameta">News in Levels · Level 3 · 2026-11-26 · <a href="https://www.newsinlevels.com/products/cuddlers-help-babies-level-3/" style="color:#0f766e">原文链接</a></div></div><img class="art-img" src="data:image/jpeg;base64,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" alt=""></div><div class="abody"><div class="intro">📖 芝加哥一家医院坚持了 35 年多的「抱抱志愿者」项目：父母无法守在新生儿重症监护室时，志愿者抱着、哄着小宝宝，给他们安慰和安全感。研究还发现，这些拥抱和互动能减轻婴儿的压力与疼痛、促进身体健康。温馨又治愈的一篇，词汇都很贴近生活。</div><div class="speedbar"><button type="button" class="speed-btn" data-words="127" data-title="Cuddlers help babies">⏱ 测速</button><span class="speed-res"></span></div><section class="para"><div class="pnum">¶ 1</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="for">For</span> <span class="w" data-k="over">over</span> 35 <span class="w" data-k="years">years</span>, <span class="w lv-cet4" data-k="rush">Rush</span> <span class="w lv-cet4" data-k="university">University</span> <span class="w lv-cet4" data-k="medical">Medical</span> <span class="w lv-ielts" data-k="center">Center</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w" data-k="chicago">Chicago</span>, <span class="w" data-k="usa">USA</span>, <span class="w" data-k="has">has</span> <span class="w" data-k="been">been</span> <span class="w" data-k="helping">helping</span> <span class="w lv-cet4 vw" data-k="infant">infant</span> <span class="w lv-ielts" data-k="patients">patients</span> <span class="w" data-k="and">and</span> <span class="w" data-k="their">their</span> <span class="w lv-ielts" data-k="families">families</span> <span class="w" data-k="through">through</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4 vw" data-k="volunteer">volunteer</span> <span class="w" data-k="cuddler">cuddler</span> <span class="w lv-cet4" data-k="program">program</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>35 年多来，美国芝加哥的拉什大学医学中心一直在通过一个志愿者「抱抱」项目，帮助住院的婴儿和他们的家人。</p></div></div><aside class="notes"><div class="ni"><span class="nw">infant</span> <span class="phon">/&#x27;infәnt/</span> <span class="pos">n.</span> 婴儿；儿童；初学者<span class="ex">e.g. The infant slept soundly in her mother&#x27;s arms.</span><span class="use">💡 场合：正式书面和新闻报道常用词，比 baby 更正式；日常口语里一般说 baby。</span></div><div class="ni"><span class="nw">cuddle</span> <span class="phon">/&#x27;kʌdl/</span> <span class="pos">n.</span> 搂抱；拥抱<span class="ex">e.g. On cold nights, my son loves to cuddle up with me on the sofa.</span><span class="use">💡 场合：日常口语高频词，语气亲昵温暖；多用于家人、孩子和宠物之间，正式场合不用。</span></div><div class="ni"><span class="nw">volunteer</span> <span class="phon">/.vɒlәn&#x27;tiә/</span> <span class="pos">n.</span> 志愿者<span class="ex">e.g. Many volunteers help out at the school sports day every year.</span><span class="use">💡 场合：日常口语和新闻报道都常用，中性；既可以作名词（志愿者），也可以作动词（自愿做）。</span></div><div class="ni"><span class="nw">be away from</span> <span class="pos">短语</span> 离开；不在（某地）<span class="ex">e.g. My parents are away from home this weekend, so I have to cook for myself.</span><span class="use">💡 场合：日常口语高频短语，中性；既可以说人不在某地，也可以说某物离开某处。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 2</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="when">When</span> <span class="w lv-ielts" data-k="families">families</span> <span class="w" data-k="are">are</span> <span class="w" data-k="away">away</span> <span class="w" data-k="from">from</span> <span class="w" data-k="the">the</span> <span class="w lv-ielts" data-k="hospital">hospital</span>’<span class="w" data-k="s">s</span> <span class="w vw" data-k="neonatal">neonatal</span> <span class="w lv-cet4 vw" data-k="intensive">intensive</span> <span class="w lv-ielts" data-k="care">care</span> <span class="w lv-cet4" data-k="unit">unit</span> (<span class="w" data-k="nicu">NICU</span>), <span class="w lv-ielts" data-k="volunteers">volunteers</span> <span class="w lv-cet4 vw" data-k="comfort">comfort</span> <span class="w lv-cet4" data-k="infants">infants</span> <span class="w" data-k="with">with</span> <span class="w" data-k="cuddles">cuddles</span>. <span class="w lv-ielts" data-k="families">Families</span> <span class="w lv-toefl" data-k="can">can</span>’<span class="w" data-k="t">t</span> <span class="w" data-k="be">be</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w" data-k="the">the</span> <span class="w lv-ielts" data-k="hospital">hospital</span> <span class="w lv-ielts" data-k="all">all</span> <span class="w" data-k="the">the</span> <span class="w lv-ielts" data-k="time">time</span>, <span class="w" data-k="but">but</span> <span class="w" data-k="the">the</span> <span class="w" data-k="babies">babies</span> <span class="w" data-k="had">had</span> <span class="w" data-k="needs">needs</span> <span class="w" data-k="after">after</span> <span class="w" data-k="they">they</span> <span class="w lv-ielts" data-k="left">left</span>. <span class="w" data-k="the">The</span> <span class="w lv-cet4" data-k="staff">staff</span> <span class="w lv-toefl" data-k="understood">understood</span> <span class="w" data-k="these">these</span> <span class="w" data-k="needs">needs</span>, <span class="w" data-k="and">and</span> <span class="w lv-cet4 vw" data-k="volunteer">volunteer</span> <span class="w" data-k="cuddlers">cuddlers</span> <span class="w" data-k="helped">helped</span>. <span class="w" data-k="a">A</span> <span class="w" data-k="lot">lot</span> <span class="w" data-k="of">of</span> <span class="w" data-k="the">the</span> <span class="w lv-ielts" data-k="volunteers">volunteers</span> <span class="w" data-k="are">are</span> <span class="w lv-ielts" data-k="parents">parents</span> <span class="w" data-k="whose">whose</span> <span class="w lv-ielts" data-k="children">children</span> <span class="w" data-k="were">were</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w" data-k="the">the</span> <span class="w" data-k="nicu">NICU</span> <span class="w" data-k="before">before</span>. <span class="w" data-k="after">After</span> <span class="w lv-cet4" data-k="undergoing">undergoing</span> <span class="w lv-cet4 vw" data-k="extensive">extensive</span> <span class="w lv-cet4" data-k="training">training</span>, <span class="w" data-k="they">they</span> <span class="w" data-k="are">are</span> <span class="w" data-k="using">using</span> <span class="w" data-k="their">their</span> <span class="w lv-cet4" data-k="experiences">experiences</span> <span class="w" data-k="and">and</span> <span class="w lv-ielts" data-k="skills">skills</span> <span class="w" data-k="to">to</span> <span class="w lv-cet4" data-k="provide">provide</span> <span class="w" data-k="other">other</span> <span class="w lv-ielts" data-k="parents">parents</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="sense">sense</span> <span class="w" data-k="of">of</span> <span class="w lv-cet4 vw" data-k="relief">relief</span> <span class="w" data-k="and">and</span> <span class="w lv-cet4 vw" data-k="security">security</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>当家人离开医院的新生儿重症监护室（NICU）时，志愿者会用拥抱来安抚婴儿。家人不可能一直待在医院，但他们离开后，宝宝们仍然有需求。医护人员了解这些需求，于是志愿者「抱抱员」前来帮忙。很多志愿者本身就是孩子曾经住过 NICU 的父母。经过大量的培训后，他们正运用自己的经验和技能，给其他父母带来宽慰和安心。</p></div></div><aside class="notes"><div class="ni"><span class="nw">neonatal</span> <span class="phon">/,ni:әu&#x27;neitәl/</span> <span class="pos">a.</span> 出生不满一个月的婴儿<span class="ex">e.g. She works in the neonatal unit of a big hospital.</span><span class="use">💡 场合：医疗专业词，日常口语几乎不用；出现在医院、新闻和医学文章里。</span></div><div class="ni"><span class="nw">comfort</span> <span class="phon">/&#x27;kʌmfәt/</span> <span class="pos">n.</span> 舒适；安慰；安慰者<span class="ex">e.g. When I felt sad, my best friend came to comfort me.</span><span class="use">💡 场合：日常口语和书面语都常用，语气温暖；既可以作动词（安慰），也可以作名词（安慰、舒适）。</span></div><div class="ni"><span class="nw">intensive</span> <span class="phon">/in&#x27;tensiv/</span> <span class="pos">a.</span> 加强的；内涵的；集中的<span class="ex">e.g. He took an intensive English course and improved a lot in one month.</span><span class="use">💡 场合：新闻和正式书面常用；日常口语里多和 course / care 搭配，表示「强化的、重症的」。</span></div><div class="ni"><span class="nw">undergo</span> <span class="phon">/.ʌndә&#x27;gәu/</span> <span class="pos">vt.</span> 遭受；经历；忍受<span class="ex">e.g. The old bridge will undergo repairs next year.</span><span class="use">💡 场合：正式书面和新闻报道常用，语气正式；日常口语里更常说 go through。</span></div><div class="ni"><span class="nw">extensive</span> <span class="phon">/ik&#x27;stensiv/</span> <span class="pos">a.</span> 广的；广泛的；多方面的<span class="ex">e.g. She has extensive experience in teaching young children.</span><span class="use">💡 场合：正式书面和新闻报道常用；日常口语里更常说 a lot of。</span></div><div class="ni"><span class="nw">relief</span> <span class="phon">/ri&#x27;li:f/</span> <span class="pos">n.</span> 减轻；解除；救济；安慰；调剂；浮雕；换班；(地势的)起伏<span class="ex">e.g. Good news at last — what a relief!</span><span class="use">💡 场合：日常口语和新闻报道都常用；口语里常说 what a relief! 表示「松了口气」。</span></div><div class="ni"><span class="nw">security</span> <span class="phon">/si&#x27;kjuriti/</span> <span class="pos">n.</span> 安全；安全性；防护物；保安；可靠性；担保人；抵押品；保证金<span class="ex">e.g. A warm hug from mum gives a little child a sense of security.</span><span class="use">💡 场合：日常口语和正式书面都常用；a sense of security 是固定搭配，表示「安全感」。</span></div><div class="ni"><span class="nw">a sense of relief</span> <span class="pos">短语</span> 如释重负的感觉；宽慰感<span class="ex">e.g. When the test was over, I felt a great sense of relief.</span><span class="use">💡 场合：日常口语和新闻报道都常用，语气自然；relief 前面常和 a sense of / a feeling of 搭配。</span></div><div class="ni"><span class="nw">undergo extensive training</span> <span class="pos">短语</span> 接受大量的培训；经过系统训练<span class="ex">e.g. New teachers have to undergo extensive training before they start work.</span><span class="use">💡 场合：正式书面和新闻报道常用，语气正式；日常口语里更常说 get a lot of training。</span></div><div class="ni"><span class="nw">all the time</span> <span class="pos">短语</span> 一直；总是<span class="ex">e.g. My son asks me questions all the time — he is so curious!</span><span class="use">💡 场合：日常口语高频短语，语气随意；书面语里少用，正式场合可用 always 代替。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 3</div><div class="cols"><div class="text"><p class="en"><span class="w lv-ielts" data-k="studies">Studies</span> <span class="w" data-k="show">show</span> <span class="w" data-k="that">that</span> <span class="w lv-cet4" data-k="interactions">interactions</span> <span class="w" data-k="like">like</span> <span class="w lv-ielts" data-k="holding">holding</span>, <span class="w lv-cet4" data-k="rocking">rocking</span>, <span class="w" data-k="singing">singing</span>, <span class="w lv-cet4" data-k="reading">reading</span>, <span class="w" data-k="and">and</span> <span class="w" data-k="talking">talking</span> <span class="w" data-k="to">to</span> <span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="infants">infants</span> <span class="w lv-cet4" data-k="reduce">reduce</span> <span class="w lv-cet4" data-k="stress">stress</span> <span class="w" data-k="and">and</span> <span class="w lv-cet4" data-k="pain">pain</span>, <span class="w" data-k="and">and</span> <span class="w" data-k="they">they</span> <span class="w lv-cet4" data-k="improve">improve</span> <span class="w" data-k="their">their</span> <span class="w lv-cet4" data-k="overall">overall</span> <span class="w lv-cet4" data-k="physical">physical</span> <span class="w lv-ielts" data-k="health">health</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>研究表明，抱着、轻摇、唱歌、读书、和婴儿说话这样的互动，可以减轻他们的压力和疼痛，并改善他们的整体身体健康。</p></div></div><aside class="notes"><div class="ni"><span class="nw">interaction</span> <span class="phon">/.intәr&#x27;ækʃәn/</span> <span class="pos">n.</span> 交互作用；交感<span class="ex">e.g. Daily interaction with your child helps him learn to talk.</span><span class="use">💡 场合：日常口语和教育类文章都常用，中性；正式场合也常见，比 talk 更书面一点。</span></div><div class="ni"><span class="nw">rock</span> <span class="phon">/rɒk/</span> <span class="pos">n.</span> 岩石；岩礁；石头；基石；暗礁；摇动；摇滚乐<span class="ex">e.g. She rocked the baby gently until he fell asleep.</span><span class="use">💡 场合：日常口语高频词；rock a baby 是固定搭配，表示「轻摇哄睡」，也可以说摇椅、摇晃。</span></div><div class="ni"><span class="nw">reduce stress</span> <span class="pos">短语</span> 减轻压力；减压<span class="ex">e.g. A short walk after lunch really helps me reduce stress.</span><span class="use">💡 场合：日常口语和健康类文章都常用，中性；正式场合也可用，比 relax 更具体。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 4</div><div class="cols"><div class="text"><p class="en"><span class="w lv-ielts" data-k="difficult">Difficult</span> <span class="w lv-ielts" data-k="words">words</span>: <span class="w lv-cet4 vw" data-k="infant">infant</span> (<span class="w" data-k="a">a</span> <span class="w" data-k="very">very</span> <span class="w" data-k="young">young</span> <span class="w lv-ielts" data-k="child">child</span>), <span class="w vw" data-k="neonatal">neonatal</span> (<span class="w" data-k="newborn">newborn</span> <span class="w lv-ielts" data-k="children">children</span>), <span class="w lv-cet4 vw" data-k="comfort">comfort</span> (<span class="w" data-k="to">to</span> <span class="w lv-ielts" data-k="make">make</span> <span class="w" data-k="someone">someone</span> <span class="w lv-ielts" data-k="feel">feel</span> <span class="w lv-ielts" data-k="better">better</span>).</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>生词：infant（很小的孩子，婴儿），neonatal（新生儿的），comfort（使某人感觉好一些，安慰）。</p></div></div><aside class="notes"></aside></div></section><h2 class="sec">📚 重点词汇与短语</h2><div class="vocab-all"><div class="ni"><span class="nw">infant</span> <span class="phon">/&#x27;infәnt/</span> <span class="pos">n.</span> 婴儿；儿童；初学者<span class="ex">e.g. The infant slept soundly in her mother&#x27;s arms.</span><span class="use">💡 场合：正式书面和新闻报道常用词，比 baby 更正式；日常口语里一般说 baby。</span></div><div class="ni"><span class="nw">neonatal</span> <span class="phon">/,ni:әu&#x27;neitәl/</span> <span class="pos">a.</span> 出生不满一个月的婴儿<span class="ex">e.g. She works in the neonatal unit of a big hospital.</span><span class="use">💡 场合：医疗专业词，日常口语几乎不用；出现在医院、新闻和医学文章里。</span></div><div class="ni"><span class="nw">comfort</span> <span class="phon">/&#x27;kʌmfәt/</span> <span class="pos">n.</span> 舒适；安慰；安慰者<span class="ex">e.g. When I felt sad, my best friend came to comfort me.</span><span class="use">💡 场合：日常口语和书面语都常用，语气温暖；既可以作动词（安慰），也可以作名词（安慰、舒适）。</span></div><div class="ni"><span class="nw">cuddle</span> <span class="phon">/&#x27;kʌdl/</span> <span class="pos">n.</span> 搂抱；拥抱<span class="ex">e.g. On cold nights, my son loves to cuddle up with me on the sofa.</span><span class="use">💡 场合：日常口语高频词，语气亲昵温暖；多用于家人、孩子和宠物之间，正式场合不用。</span></div><div class="ni"><span class="nw">volunteer</span> <span class="phon">/.vɒlәn&#x27;tiә/</span> <span class="pos">n.</span> 志愿者<span class="ex">e.g. Many volunteers help out at the school sports day every year.</span><span class="use">💡 场合：日常口语和新闻报道都常用，中性；既可以作名词（志愿者），也可以作动词（自愿做）。</span></div><div class="ni"><span class="nw">intensive</span> <span class="phon">/in&#x27;tensiv/</span> <span class="pos">a.</span> 加强的；内涵的；集中的<span class="ex">e.g. He took an intensive English course and improved a lot in one month.</span><span class="use">💡 场合：新闻和正式书面常用；日常口语里多和 course / care 搭配，表示「强化的、重症的」。</span></div><div class="ni"><span class="nw">undergo</span> <span class="phon">/.ʌndә&#x27;gәu/</span> <span class="pos">vt.</span> 遭受；经历；忍受<span class="ex">e.g. The old bridge will undergo repairs next year.</span><span class="use">💡 场合：正式书面和新闻报道常用，语气正式；日常口语里更常说 go through。</span></div><div class="ni"><span class="nw">extensive</span> <span class="phon">/ik&#x27;stensiv/</span> <span class="pos">a.</span> 广的；广泛的；多方面的<span class="ex">e.g. She has extensive experience in teaching young children.</span><span class="use">💡 场合：正式书面和新闻报道常用；日常口语里更常说 a lot of。</span></div><div class="ni"><span class="nw">relief</span> <span class="phon">/ri&#x27;li:f/</span> <span class="pos">n.</span> 减轻；解除；救济；安慰；调剂；浮雕；换班；(地势的)起伏<span class="ex">e.g. Good news at last — what a relief!</span><span class="use">💡 场合：日常口语和新闻报道都常用；口语里常说 what a relief! 表示「松了口气」。</span></div><div class="ni"><span class="nw">security</span> <span class="phon">/si&#x27;kjuriti/</span> <span class="pos">n.</span> 安全；安全性；防护物；保安；可靠性；担保人；抵押品；保证金<span class="ex">e.g. A warm hug from mum gives a little child a sense of security.</span><span class="use">💡 场合：日常口语和正式书面都常用；a sense of security 是固定搭配，表示「安全感」。</span></div><div class="ni"><span class="nw">interaction</span> <span class="phon">/.intәr&#x27;ækʃәn/</span> <span class="pos">n.</span> 交互作用；交感<span class="ex">e.g. Daily interaction with your child helps him learn to talk.</span><span class="use">💡 场合：日常口语和教育类文章都常用，中性；正式场合也常见，比 talk 更书面一点。</span></div><div class="ni"><span class="nw">rock</span> <span class="phon">/rɒk/</span> <span class="pos">n.</span> 岩石；岩礁；石头；基石；暗礁；摇动；摇滚乐<span class="ex">e.g. She rocked the baby gently until he fell asleep.</span><span class="use">💡 场合：日常口语高频词；rock a baby 是固定搭配，表示「轻摇哄睡」，也可以说摇椅、摇晃。</span></div><div class="ni"><span class="nw">a sense of relief</span> <span class="pos">短语</span> 如释重负的感觉；宽慰感<span class="ex">e.g. When the test was over, I felt a great sense of relief.</span><span class="use">💡 场合：日常口语和新闻报道都常用，语气自然；relief 前面常和 a sense of / a feeling of 搭配。</span></div><div class="ni"><span class="nw">be away from</span> <span class="pos">短语</span> 离开；不在（某地）<span class="ex">e.g. My parents are away from home this weekend, so I have to cook for myself.</span><span class="use">💡 场合：日常口语高频短语，中性；既可以说人不在某地，也可以说某物离开某处。</span></div><div class="ni"><span class="nw">undergo extensive training</span> <span class="pos">短语</span> 接受大量的培训；经过系统训练<span class="ex">e.g. New teachers have to undergo extensive training before they start work.</span><span class="use">💡 场合：正式书面和新闻报道常用，语气正式；日常口语里更常说 get a lot of training。</span></div><div class="ni"><span class="nw">reduce stress</span> <span class="pos">短语</span> 减轻压力；减压<span class="ex">e.g. A short walk after lunch really helps me reduce stress.</span><span class="use">💡 场合：日常口语和健康类文章都常用，中性；正式场合也可用，比 relax 更具体。</span></div><div class="ni"><span class="nw">all the time</span> <span class="pos">短语</span> 一直；总是<span class="ex">e.g. My son asks me questions all the time — he is so curious!</span><span class="use">💡 场合：日常口语高频短语，语气随意；书面语里少用，正式场合可用 always 代替。</span></div></div><h2 class="sec">📝 语义小测</h2><div class="sec-sub">根据英文语境，选出填空处最合适的单词或短语（15 题）</div><div class="quiz"><div class="q" data-ans="2"><div class="qstem"><span class="qn">1.</span> The ____ slept soundly in her mother&#x27;s arms.</div><div class="qopts"><button class="qo" data-i="0">cuddle</button><button class="qo" data-i="1">undergo</button><button class="qo" data-i="2">infant</button><button class="qo" data-i="3">volunteer</button></div><div class="qexp" hidden>✓ <b>infant</b>　婴儿；儿童；初学者<br><span class="qfull">The infant slept soundly in her mother&#x27;s arms.</span><br><span class="qfullzh">婴儿在妈妈怀里睡得很香。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">2.</span> She has ____ experience in teaching young children.</div><div class="qopts"><button class="qo" data-i="0">relief</button><button class="qo" data-i="1">extensive</button><button class="qo" data-i="2">cuddle</button><button class="qo" data-i="3">interaction</button></div><div class="qexp" hidden>✓ <b>extensive</b>　广的；广泛的；多方面的<br><span class="qfull">She has extensive experience in teaching young children.</span><br><span class="qfullzh">她在教小孩子方面有丰富的经验。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">3.</span> My parents ____ home this weekend, so I have to cook for myself.</div><div class="qopts"><button class="qo" data-i="0">all the time</button><button class="qo" data-i="1">reduce stress</button><button class="qo" data-i="2">a sense of relief</button><button class="qo" data-i="3">are away from</button></div><div class="qexp" hidden>✓ <b>are away from</b>（be away from 的变形）　离开；不在（某地）<br><span class="qfull">My parents are away from home this weekend, so I have to cook for myself.</span><br><span class="qfullzh">我爸妈这周末不在家，所以我得自己做饭。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">4.</span> New teachers have to ____ before they start work.</div><div class="qopts"><button class="qo" data-i="0">reduce stress</button><button class="qo" data-i="1">undergo extensive training</button><button class="qo" data-i="2">all the time</button><button class="qo" data-i="3">be away from</button></div><div class="qexp" hidden>✓ <b>undergo extensive training</b>　接受大量的培训；经过系统训练<br><span class="qfull">New teachers have to undergo extensive training before they start work.</span><br><span class="qfullzh">新老师上岗前要接受大量的培训。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">5.</span> Daily ____ with your child helps him learn to talk.</div><div class="qopts"><button class="qo" data-i="0">volunteer</button><button class="qo" data-i="1">security</button><button class="qo" data-i="2">interaction</button><button class="qo" data-i="3">intensive</button></div><div class="qexp" hidden>✓ <b>interaction</b>　交互作用；交感<br><span class="qfull">Daily interaction with your child helps him learn to talk.</span><br><span class="qfullzh">每天和孩子互动，有助于他学会说话。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">6.</span> When I felt sad, my best friend came to ____ me.</div><div class="qopts"><button class="qo" data-i="0">neonatal</button><button class="qo" data-i="1">comfort</button><button class="qo" data-i="2">infant</button><button class="qo" data-i="3">interaction</button></div><div class="qexp" hidden>✓ <b>comfort</b>　舒适；安慰；安慰者<br><span class="qfull">When I felt sad, my best friend came to comfort me.</span><br><span class="qfullzh">我难过的时候，好朋友来安慰我。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">7.</span> She ____ the baby gently until he fell asleep.</div><div class="qopts"><button class="qo" data-i="0">rocked</button><button class="qo" data-i="1">extensive</button><button class="qo" data-i="2">security</button><button class="qo" data-i="3">interaction</button></div><div class="qexp" hidden>✓ <b>rocked</b>（rock 的变形）　岩石；岩礁；石头；基石；暗礁；摇动；摇滚乐<br><span class="qfull">She rocked the baby gently until he fell asleep.</span><br><span class="qfullzh">她轻轻地摇着宝宝，直到他睡着。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">8.</span> A short walk after lunch really helps me ____.</div><div class="qopts"><button class="qo" data-i="0">all the time</button><button class="qo" data-i="1">undergo extensive training</button><button class="qo" data-i="2">a sense of relief</button><button class="qo" data-i="3">reduce stress</button></div><div class="qexp" hidden>✓ <b>reduce stress</b>　减轻压力；减压<br><span class="qfull">A short walk after lunch really helps me reduce stress.</span><br><span class="qfullzh">午饭后散一小会儿步，真的能帮我减压。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">9.</span> Good news at last — what a ____!</div><div class="qopts"><button class="qo" data-i="0">relief</button><button class="qo" data-i="1">cuddle</button><button class="qo" data-i="2">undergo</button><button class="qo" data-i="3">comfort</button></div><div class="qexp" hidden>✓ <b>relief</b>　减轻；解除；救济；安慰；调剂；浮雕；换班；(地势的)起伏<br><span class="qfull">Good news at last — what a relief!</span><br><span class="qfullzh">终于听到好消息了——真是如释重负啊！</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">10.</span> On cold nights, my son loves to ____ up with me on the sofa.</div><div class="qopts"><button class="qo" data-i="0">cuddle</button><button class="qo" data-i="1">undergo</button><button class="qo" data-i="2">comfort</button><button class="qo" data-i="3">relief</button></div><div class="qexp" hidden>✓ <b>cuddle</b>　搂抱；拥抱<br><span class="qfull">On cold nights, my son loves to cuddle up with me on the sofa.</span><br><span class="qfullzh">寒冷的夜晚，儿子喜欢和我依偎在沙发上。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">11.</span> She works in the ____ unit of a big hospital.</div><div class="qopts"><button class="qo" data-i="0">interaction</button><button class="qo" data-i="1">neonatal</button><button class="qo" data-i="2">infant</button><button class="qo" data-i="3">cuddle</button></div><div class="qexp" hidden>✓ <b>neonatal</b>　出生不满一个月的婴儿<br><span class="qfull">She works in the neonatal unit of a big hospital.</span><br><span class="qfullzh">她在一家大医院的新生儿科工作。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">12.</span> My son asks me questions ____ — he is so curious!</div><div class="qopts"><button class="qo" data-i="0">all the time</button><button class="qo" data-i="1">a sense of relief</button><button class="qo" data-i="2">be away from</button><button class="qo" data-i="3">reduce stress</button></div><div class="qexp" hidden>✓ <b>all the time</b>　一直；总是<br><span class="qfull">My son asks me questions all the time — he is so curious!</span><br><span class="qfullzh">我儿子总是不停地问我问题——他太好奇了！</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">13.</span> The old bridge will ____ repairs next year.</div><div class="qopts"><button class="qo" data-i="0">undergo</button><button class="qo" data-i="1">security</button><button class="qo" data-i="2">cuddle</button><button class="qo" data-i="3">infant</button></div><div class="qexp" hidden>✓ <b>undergo</b>　遭受；经历；忍受<br><span class="qfull">The old bridge will undergo repairs next year.</span><br><span class="qfullzh">这座旧桥明年要进行维修。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">14.</span> A warm hug from mum gives a little child a sense of ____.</div><div class="qopts"><button class="qo" data-i="0">interaction</button><button class="qo" data-i="1">extensive</button><button class="qo" data-i="2">undergo</button><button class="qo" data-i="3">security</button></div><div class="qexp" hidden>✓ <b>security</b>　安全；安全性；防护物；保安；可靠性；担保人；抵押品；保证金<br><span class="qfull">A warm hug from mum gives a little child a sense of security.</span><br><span class="qfullzh">妈妈温暖的拥抱能给小孩子安全感。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">15.</span> Many ____ help out at the school sports day every year.</div><div class="qopts"><button class="qo" data-i="0">comfort</button><button class="qo" data-i="1">volunteers</button><button class="qo" data-i="2">rock</button><button class="qo" data-i="3">relief</button></div><div class="qexp" hidden>✓ <b>volunteers</b>（volunteer 的变形）　志愿者<br><span class="qfull">Many volunteers help out at the school sports day every year.</span><br><span class="qfullzh">每年学校运动会都有很多志愿者来帮忙。</span></div></div><div class="qscore"></div></div><h2 class="sec">🖊 汉译英</h2><div class="sec-sub">把中文翻成英文——答案就是原文中的句子，先自己动手，再点"显示答案"对照</div><div class="trans"><div class="titem"><div class="tzh"><span class="qn">1.</span> 当家人离开医院的新生儿重症监护室（NICU）时，志愿者会用拥抱来安抚婴儿。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>When families are away from the hospital’s neonatal intensive care unit (NICU), volunteers comfort infants with cuddles.</div></div><div class="titem"><div class="tzh"><span class="qn">2.</span> 很多志愿者本身就是孩子曾经住过 NICU 的父母。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>A lot of the volunteers are parents whose children were in the NICU before.</div></div><div class="titem"><div class="tzh"><span class="qn">3.</span> 家人不可能一直待在医院，但他们离开后，宝宝们仍然有需求。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>Families can&#x27;t be in the hospital all the time, but the babies had needs after they left.</div></div></div></div></section><h2 class="sec">📇 生词复习 · 抽认卡</h2><div class="sec-sub" id="fcsub">点卡片翻面看释义；“记住了”过掉，“还不会”会重排回来，直到全记住<button type="button" class="fcmode" id="fcmode">🔁 切到英→汉</button></div><div class="review"><div class="fcwrap"><div class="fccard" id="fccard"><div class="fcinner"><div class="fcfront"><div class="fcw" id="fcw"></div><div class="fcp" id="fcp"></div><div class="fcscenes" id="fcscenes"></div></div><div class="fcback"><div class="fct" id="fct"></div><div class="fcgloss" id="fcgloss"></div><div class="fcpp" id="fcpp"></div><div class="fccn" id="fccn"></div><div class="fcex" id="fcex"></div><div class="fcexzh" id="fcexzh"></div><div class="fcuse" id="fcuse"></div><div class="fcscb" id="fcscb"></div><div class="fcpat" id="fcpat"></div><div class="fctrig" id="fctrig"></div><div class="fcnote" id="fcnote"></div><button class="spk" id="fcspk">🔊 朗读</button></div></div></div><div class="fcctl" id="fcctl"><button id="fcNo">✗ 还不会</button><div class="fcprog" id="fcprog"></div><button id="fcYes">✓ 记住了</button></div><div class="fcdone" id="fcdone" hidden><div class="fdmsg"></div><button id="fcrestart">🔀 再来一轮</button></div></div></div>
+</article>
+<footer>释义来源 ECDICT · 点击单词即可查词 · 每日更新</footer>
+<div id="backdrop"></div>
+<div id="sheet"><div class="card"><div id="cardBody"></div></div></div>
+<button id="themeBtn" title="背景颜色">🎨</button>
+<div id="themePanel"><div class="tp-t">背景颜色（选一次，整站记住）</div><div class="tp-row">
+<button class="tdot" data-t="paper" style="background:#fafaf9" title="纸白"></button>
+<button class="tdot" data-t="cream" style="background:#fdf6e0" title="奶油黄"></button>
+<button class="tdot" data-t="mint" style="background:#f1f9f3" title="薄荷绿"></button>
+<button class="tdot" data-t="sky" style="background:#f3f8fd" title="雾蓝"></button>
+<button class="tdot" data-t="rose" style="background:#fdf3f4" title="藕粉"></button>
+<button class="tdot" data-t="lav" style="background:#f7f5fd" title="薰衣草紫"></button>
+<button class="tdot" data-t="peach" style="background:#fdf5ea" title="蜜桃杏"></button>
+<button class="tdot" data-t="night" style="background:#22242a" title="夜读"></button>
+</div></div>
+<script>
+(function(){var btn=document.getElementById('themeBtn'),pn=document.getElementById('themePanel');
+function cur(){return document.documentElement.dataset.theme||'paper'}
+function mark(){pn.querySelectorAll('.tdot').forEach(function(d){d.classList.toggle('on',d.dataset.t===cur())})}
+btn.addEventListener('click',function(){pn.classList.toggle('open');mark()});
+pn.querySelectorAll('.tdot').forEach(function(d){d.addEventListener('click',function(){document.documentElement.dataset.theme=d.dataset.t;try{localStorage.setItem('erdTheme',d.dataset.t)}catch(e){}mark()})});
+document.addEventListener('click',function(e){if(!pn.contains(e.target)&&e.target!==btn)pn.classList.remove('open')});
+})();
+</script>
+<script>
+const VOCAB = {"for": {"w": "for", "p": "fɒ:", "t": "prep. 为, 因为, 至于\nconj. 因为\n[计] DOS批处理命令:对一组参数重复执行指定的命令", "g": "", "note": "", "pos": "prep./conj./[计]", "zh": "为, 因为, 至于；因为；DOS批处理命令:对一组参数重复执行指定的命令", "en": [], "enex": [], "ex": ""}, "over": {"w": "over", "p": "'әuvә", "t": "adv. 结束, 越过, 从头到尾\nprep. 在...之上, 遍于...之上, 越过\na. 上面的\nvt. 越过", "g": "", "note": "", "pos": "adv./prep./a./vt.", "zh": "结束, 越过, 从头到尾；在...之上, 遍于...之上, 越过；上面的；越过", "en": [], "enex": [], "ex": ""}, "years": {"w": "years", "p": "", "t": "n. 年代；岁月；年；年龄", "g": "", "note": "", "pos": "n.", "zh": "年代；岁月；年；年龄", "en": ["plural of year."], "enex": [], "ex": ""}, "rush": {"w": "rush", "p": "rʌʃ", "t": "n. 匆促, 冲进, 急流, 灯心草\nvi. 冲, 奔, 闯, 赶紧, 匆促行事, 涌现\nvt. 使冲, 匆忙地做, 突袭, 飞跃, 用灯心草做\na. 紧急的", "g": "cet4 cet6 toefl", "note": "", "pos": "n./vi./vt./a.", "zh": "匆促, 冲进, 急流, 灯心草；冲, 奔, 闯, 赶紧, 匆促行事, 涌现；使冲, 匆忙地做, 突袭, 飞跃, 用灯心草做；紧急的", "en": ["A sudden forward motion.", "A surge, a sudden increase."], "enex": ["A rush of business can be difficult to handle effectively for its unexpected volume."], "ex": "Many errors were made in the rush to finish."}, "university": {"w": "university", "p": ".ju:ni'vә:siti", "t": "n. 大学", "g": "cet4 cet6", "note": "", "pos": "n.", "zh": "大学", "en": ["An institution of higher education that provides facilities for teaching, research, and the conferral of academic degrees across undergraduate, graduate, and often professional levels."], "enex": ["She's studying mathematics at university."], "ex": "The only reason why I haven't gone to university is because I can't afford it."}, "medical": {"w": "medical", "p": "'medikl", "t": "n. 医生, 体格检查\na. 医学的, 内科的, 药的", "g": "cet4 cet6 ielts", "note": "", "pos": "n./a.", "zh": "医生, 体格检查；医学的, 内科的, 药的", "en": ["A medical examination.", "A medical practitioner."], "enex": ["You'll have to get a medical before you apply for that job."], "ex": ""}, "center": {"w": "center", "p": "'sentә", "t": "n. 中心, 中心点, 中锋\na. 中央的, 位在正中的\nvt. 集中, 定中心\nvi. 居中\n[计] 居中; 中央", "g": "ielts", "note": "", "pos": "n./a./vt./vi./[计]", "zh": "中心, 中心点, 中锋；中央的, 位在正中的；集中, 定中心；居中；居中; 中央", "en": ["The point in the interior of a circle that is equidistant from all points on the circumference. .mw-parser-output .defdate{font-size:smaller}", "The point in the interior of a sphere that is equidistant from all points on the circumference."], "enex": [], "ex": ""}, "in": {"w": "in", "p": "in", "t": "prep. 在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着\nadv. 进入, 朝里, 在里面, 在屋里\na. 在里面的, 在朝的\nn. 执政者, 交情", "g": "ielts", "note": "", "pos": "prep./adv./a./n.", "zh": "在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着；进入, 朝里, 在里面, 在屋里；在里面的, 在朝的；执政者, 交情", "en": [], "enex": [], "ex": ""}, "chicago": {"w": "chicago", "p": "ʃi'kɑ:gәu", "t": "n. 芝加哥", "g": "", "note": "", "pos": "n.", "zh": "芝加哥", "en": [], "enex": [], "ex": ""}, "usa": {"w": "usa", "p": "ju: es 'ei", "t": "美国, 美利坚合众国, 美国陆军", "g": "", "note": "", "pos": "", "zh": "美国, 美利坚合众国, 美国陆军", "en": [], "enex": [], "ex": ""}, "has": {"w": "has", "p": "hæz", "t": "have的第三人称单数现在式", "g": "", "note": "", "pos": "", "zh": "have的第三人称单数现在式", "en": [], "enex": [], "ex": ""}, "been": {"w": "been", "p": "bi:n", "t": "be的过去分词", "g": "", "note": "", "pos": "", "zh": "be的过去分词", "en": [], "enex": [], "ex": ""}, "helping": {"w": "helping", "p": "'helpiŋ", "t": "n. 帮助, 协助, 一份", "g": "", "note": "", "pos": "n.", "zh": "帮助, 协助, 一份", "en": ["The act of giving aid or assistance (to).", "A portion or serving, especially of food that one takes for oneself, or to which one helps oneself."], "enex": ["She finds great joy in helping people."], "ex": "She eagerly took a second helping of ice cream."}, "infant": {"w": "infant", "p": "'infәnt", "t": "n. 婴儿, 儿童, 初学者\na. 婴儿的, 幼稚的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./a.", "zh": "婴儿, 儿童, 初学者；婴儿的, 幼稚的", "en": ["A very young human being, from birth to somewhere between six months and two years of age after birth, needing almost constant care and attention."], "enex": [], "ex": "The infant slept soundly in her mother's arms."}, "patients": {"w": "patients", "p": "", "t": "n. 病人（patient的复数形式）", "g": "ielts", "note": "", "pos": "n.", "zh": "病人（patient的复数形式）", "en": ["plural of patient"], "enex": [], "ex": ""}, "and": {"w": "and", "p": "ænd", "t": "conj. 和, 与\n[计] 与", "g": "", "note": "", "pos": "conj./[计]", "zh": "和, 与；与", "en": [], "enex": [], "ex": ""}, "their": {"w": "their", "p": "ðєә", "t": "pron. 他们的", "g": "", "note": "", "pos": "pron.", "zh": "他们的", "en": [], "enex": [], "ex": ""}, "families": {"w": "families", "p": "", "t": "n. 家族；家庭（family的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "家族；家庭（family的复数）", "en": ["plural of family"], "enex": [], "ex": ""}, "through": {"w": "through", "p": "θru:", "t": "adv. 穿越, 从头至尾, 到底, 因为\nprep. 经过, 穿过\na. 对穿的, 直达的, 完结的", "g": "", "note": "", "pos": "adv./prep./a.", "zh": "穿越, 从头至尾, 到底, 因为；经过, 穿过；对穿的, 直达的, 完结的", "en": [], "enex": [], "ex": ""}, "a": {"w": "a", "p": "ei", "t": "第一个字母 A; 一个; 第一的\\r\nart. [计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "g": "", "note": "", "pos": "art.", "zh": "第一个字母 A; 一个; 第一的\\r；[计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "en": [], "enex": [], "ex": ""}, "volunteer": {"w": "volunteer", "p": ".vɒlәn'tiә", "t": "n. 志愿者\na. 志愿的\nv. 自愿", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./a./v.", "zh": "志愿者；志愿的；自愿", "en": ["One who enters into, or offers themselves for, any service of their own free will, especially when done without pay.", "One who enters into military service voluntarily (but who, when in service, is subject to discipline and regulations like other soldiers), as opposed to a conscript."], "enex": ["The volunteers at the nature reserve meet up ever other Sunday to help its upkeep."], "ex": "Many volunteers help out at the school sports day every year."}, "program": {"w": "program", "p": "'prәugræm", "t": "n. 节目, 节目单, 程序, 纲要, 大纲, 计划\nvt. 规划, 拟...计划\nvi. 安排节目, 编程序\n[计] 程序", "g": "cet4 cet6 ielts", "note": "", "pos": "n./vt./vi./[计]", "zh": "节目, 节目单, 程序, 纲要, 大纲, 计划；规划, 拟...计划；安排节目, 编程序；程序", "en": [], "enex": [], "ex": ""}, "when": {"w": "when", "p": "hwen", "t": "conj. 当...的时候\nadv. 何时, 什么时候\npron. 什么时侯\nn. 时间", "g": "", "note": "", "pos": "conj./adv./pron./n.", "zh": "当...的时候；何时, 什么时候；什么时侯；时间", "en": [], "enex": [], "ex": ""}, "are": {"w": "are", "p": "ɑ:", "t": "be的现在时复数或第二人称单数", "g": "", "note": "", "pos": "", "zh": "be的现在时复数或第二人称单数", "en": [], "enex": [], "ex": ""}, "away": {"w": "away", "p": "ә'wei", "t": "adv. 离去", "g": "", "note": "", "pos": "adv.", "zh": "离去", "en": [], "enex": [], "ex": ""}, "from": {"w": "from", "p": "frɒm", "t": "prep. 从, 来自, 根据", "g": "", "note": "", "pos": "prep.", "zh": "从, 来自, 根据", "en": [], "enex": [], "ex": ""}, "the": {"w": "the", "p": "ðә", "t": "art. 那", "g": "", "note": "", "pos": "art.", "zh": "那", "en": [], "enex": [], "ex": ""}, "hospital": {"w": "hospital", "p": "'hɒspitәl", "t": "n. 医院\n[医] 医院", "g": "ielts", "note": "", "pos": "n./[医]", "zh": "医院；医院", "en": ["A large medical facility, usually in a building with multiple floors, where seriously ill or injured patients are given extensive medical or surgical treatment."], "enex": ["Luckily an ambulance arrived quickly and he was rushed to hospital.", "Luckily an ambulance arrived quickly and he was rushed to the hospital."], "ex": "The foundling hospital took in abandoned children and educated them."}, "s": {"w": "s", "p": "es", "t": "[计] 标量, 服务员, 符号, 堆栈, 状态, 存储器, 开关, 同步, 系统\n[医] 硫[黄](16号元素); 半; 骶骨的; 标记, 用法签; 光滑; 左的; 上转", "g": "", "note": "", "pos": "[计]/[医]", "zh": "标量, 服务员, 符号, 堆栈, 状态, 存储器, 开关, 同步, 系统；硫[黄](16号元素); 半; 骶骨的; 标记, 用法签; 光滑; 左的; 上转", "en": ["The nineteenth letter of the basic modern Latin alphabet."], "enex": [], "ex": ""}, "neonatal": {"w": "neonatal", "p": ",ni:әu'neitәl", "t": "a. 出生不满一个月的婴儿\n[医] 新生[期]的", "g": "", "note": "", "pos": "a./[医]", "zh": "出生不满一个月的婴儿；新生[期]的", "en": ["Of or pertaining to the period of time immediately following birth, or to the newborn."], "enex": ["The baby was placed in the neonatal intensive care unit."], "ex": "She works in the neonatal unit of a big hospital."}, "intensive": {"w": "intensive", "p": "in'tensiv", "t": "a. 加强的, 内涵的, 集中的\nn. 加强器", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./n.", "zh": "加强的, 内涵的, 集中的；加强器", "en": ["Done with intensity or to a great degree; thorough.", "Being made more intense."], "enex": ["an intensive verb or preposition"], "ex": "He took an intensive English course and improved a lot in one month."}, "care": {"w": "care", "p": "kєә", "t": "n. 小心, 照料, 忧虑\nvi. 关心, 介意\nvt. 在意, 喜欢", "g": "ielts", "note": "", "pos": "n./vi./vt.", "zh": "小心, 照料, 忧虑；关心, 介意；在意, 喜欢", "en": ["Close attention; concern; responsibility.", "Worry."], "enex": ["Care should be taken when holding babies.", "I don’t have a care in the world."], "ex": "dental care"}, "unit": {"w": "unit", "p": "'ju:nit", "t": "n. 单位, 分队, 部队, 单元, 部件, 装置\na. 单位的, 单元的\n[计] 单元常数; 部件", "g": "cet4 cet6", "note": "", "pos": "n./a./[计]", "zh": "单位, 分队, 部队, 单元, 部件, 装置；单位的, 单元的；单元常数; 部件", "en": ["Oneness, singularity, seen as a component of a whole number; a magnitude of one. .mw-parser-output .defdate{font-size:smaller}"], "enex": ["The centimetre is a unit of length."], "ex": "The pound sterling is a unit of currency."}, "nicu": {"w": "nicu", "p": "", "t": "n. (Nicu)人名；(罗)尼库", "g": "", "note": "", "pos": "n.", "zh": "(Nicu)人名；(罗)尼库", "en": [], "enex": [], "ex": ""}, "volunteers": {"w": "volunteers", "p": "ˌvɔlənˈtiəz", "t": "n. 义务工作者( volunteer的名词复数 ); 志愿者; 自告奋勇者; 主动做某事的人\nv. 自动提供, 自愿效劳( volunteer的第三人称单数 ); 主动建议（或告诉）; （未经当事人同意）举荐; 自愿参军, 当志愿兵", "g": "ielts", "note": "", "pos": "n./v.", "zh": "义务工作者( volunteer的名词复数 ); 志愿者; 自告奋勇者; 主动做某事的人；自动提供, 自愿效劳( volunteer的第三人称单数 ); 主动建议（或告诉）; （未经当事人同意）举荐; 自愿参军, 当志愿兵", "en": ["plural of volunteer"], "enex": [], "ex": ""}, "comfort": {"w": "comfort", "p": "'kʌmfәt", "t": "n. 舒适, 安慰, 安慰者\nvt. 安慰", "g": "cet4 cet6", "note": "", "pos": "n./vt.", "zh": "舒适, 安慰, 安慰者；安慰", "en": ["Contentment, ease.", "Something that offers comfort."], "enex": ["Sleep in comfort with our new mattress.", "the comforts of home"], "ex": "When I felt sad, my best friend came to comfort me."}, "infants": {"w": "infants", "p": "ˈinfənts", "t": "n. 婴儿, 幼儿( infant的复数形式 )", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n.", "zh": "婴儿, 幼儿( infant的复数形式 )", "en": ["plural of infant", "The section of a primary school for the education of younger children, typically the classes of reception or kindergarten and years (grades) one and two."], "enex": [], "ex": ""}, "with": {"w": "with", "p": "wið", "t": "prep. 和...在一起, 以, 由于", "g": "", "note": "", "pos": "prep.", "zh": "和...在一起, 以, 由于", "en": [], "enex": [], "ex": ""}, "cuddles": {"w": "cuddles", "p": "ˈkʌdlz", "t": "n. 搂抱, 拥抱( cuddle的名词复数 )\nv. 拥抱, 怀抱( cuddle的第三人称单数 ); 依偎着睡", "g": "", "note": "", "pos": "n./v.", "zh": "搂抱, 拥抱( cuddle的名词复数 )；拥抱, 怀抱( cuddle的第三人称单数 ); 依偎着睡", "en": ["plural of cuddle"], "enex": [], "ex": ""}, "can": {"w": "can", "p": "kæn", "t": "vt. 装罐\nn. 罐头, 容器\naux. 能, 可以\n[计] 作废字符", "g": "toefl", "note": "", "pos": "vt./n./aux./[计]", "zh": "装罐；罐头, 容器；能, 可以；作废字符", "en": [], "enex": [], "ex": ""}, "t": {"w": "t", "p": "ti:", "t": "[计] 表, 终端, 测试, 磁道, 树, 真, 太, 万亿\n[医] 温度, 胸的, 胸廓的, 眼球内压, 眼压, 垓, 千京, 兆兆", "g": "", "note": "", "pos": "[计]/[医]", "zh": "表, 终端, 测试, 磁道, 树, 真, 太, 万亿；温度, 胸的, 胸廓的, 眼球内压, 眼压, 垓, 千京, 兆兆", "en": ["The twentieth letter of the basic modern Latin alphabet."], "enex": [], "ex": ""}, "be": {"w": "be", "p": "bi:", "t": "v. 是, 表示, 在\n[计] 后端, 总线允许", "g": "", "note": "", "pos": "v./[计]", "zh": "是, 表示, 在；后端, 总线允许", "en": [], "enex": [], "ex": ""}, "all": {"w": "all", "p": "ɒ:l", "t": "a. 所有的, 全部的, 一切的\nadv. 全部, 全然\npron. 全部\nn. 全部", "g": "ielts", "note": "", "pos": "a./adv./pron./n.", "zh": "所有的, 全部的, 一切的；全部, 全然；全部；全部", "en": [], "enex": [], "ex": ""}, "time": {"w": "time", "p": "taim", "t": "n. 时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间\nvt. 测定...的时间, 记录...的时间, 计时, 定时\na. 时间的, 记时的, 定时的, 定期的, 分期的\n[计] DOS内部命令:用于显示或设定系统的时间", "g": "ielts", "note": "", "pos": "n./vt./a./[计]", "zh": "时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间；测定...的时间, 记录...的时间, 计时, 定时；时间的, 记时的, 定时的, 定期的, 分期的；DOS内部命令:用于显示或设定系统的时间", "en": ["The inevitable progression into the future with the passing of present and past events."], "enex": ["Time stops for nobody.   the ebb and flow of time"], "ex": "Time flies when you're having fun."}, "but": {"w": "but", "p": "bʌt", "t": "prep. 除了\nconj. 但是\nadv. 仅仅", "g": "", "note": "", "pos": "prep./conj./adv.", "zh": "除了；但是；仅仅", "en": [], "enex": [], "ex": ""}, "babies": {"w": "babies", "p": "", "t": "n. 婴儿（baby的复数）", "g": "", "note": "", "pos": "n.", "zh": "婴儿（baby的复数）", "en": ["plural of baby"], "enex": [], "ex": ""}, "had": {"w": "had", "p": "hæd", "t": "have的过去式和过去分词", "g": "", "note": "", "pos": "", "zh": "have的过去式和过去分词", "en": [], "enex": [], "ex": ""}, "needs": {"w": "needs", "p": "ni:dz", "t": "adv. （只与must连用）必须地", "g": "", "note": "", "pos": "adv.", "zh": "（只与must连用）必须地", "en": ["Either directly or indirectly preceded or followed by an auxiliary verb, often must: of necessity or need; necessarily, indispensably."], "enex": [], "ex": ""}, "after": {"w": "after", "p": "'ɑ:ftә", "t": "prep. 在...之后, 由于\nconj. 在...之后\nadv. 后来", "g": "", "note": "", "pos": "prep./conj./adv.", "zh": "在...之后, 由于；在...之后；后来", "en": [], "enex": [], "ex": ""}, "they": {"w": "they", "p": "ðei", "t": "pron. 他们, 它们", "g": "", "note": "", "pos": "pron.", "zh": "他们, 它们", "en": [], "enex": [], "ex": ""}, "left": {"w": "left", "p": "left", "t": "a. 左边的, 左倾的, 左侧的, 左派的\nadv. 在左面\nn. 左, 左面, 左派\nleave的过去式和过去分词", "g": "ielts", "note": "", "pos": "a./adv./n.", "zh": "左边的, 左倾的, 左侧的, 左派的；在左面；左, 左面, 左派；leave的过去式和过去分词", "en": ["Designating the side of the body toward the west when one is facing north; the side of the body on which the heart is located in most humans; the opposite of right. This arrow points to the reader's left: ←", "Anticlockwise, particularly when describing a change in direction or orientation."], "enex": ["The left side.", "The road up ahead contains a left bend."], "ex": "Rotate the bolt to the left to loosen it."}, "staff": {"w": "staff", "p": "stɑ:f", "t": "n. 全体人员, 工作班子, 棍棒, 杆, 拐杖, 支柱, 权杖\na. 职员的, 雇员的, 参谋的\nvt. 为...配备人员", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./a./vt.", "zh": "全体人员, 工作班子, 棍棒, 杆, 拐杖, 支柱, 权杖；职员的, 雇员的, 参谋的；为...配备人员", "en": ["A long, straight, thick wooden rod or stick, especially one used to assist in walking.", "A series of horizontal lines on which musical notes are written; a stave."], "enex": ["The company employed 10 new members of staff this month."], "ex": "The company has taken on 1600 more highly-paid staff."}, "understood": {"w": "understood", "p": ".ʌndә'stud", "t": "understand的过去式和过去分词", "g": "toefl", "note": "", "pos": "", "zh": "understand的过去式和过去分词", "en": ["Having been comprehended."], "enex": [], "ex": ""}, "these": {"w": "these", "p": "ði:z", "t": "pron. 这些", "g": "", "note": "", "pos": "pron.", "zh": "这些", "en": [], "enex": [], "ex": ""}, "helped": {"w": "helped", "p": "", "t": "v. 帮助（help的过去分词）", "g": "", "note": "", "pos": "v.", "zh": "帮助（help的过去分词）", "en": ["simple past and past participle of help"], "enex": [], "ex": ""}, "lot": {"w": "lot", "p": "lɒt", "t": "n. 运气, 签, 抽签, 份额, 许多, 一堆\nvt. 划分\nvi. 抽签, 抓阄", "g": "", "note": "", "pos": "n./vt./vi.", "zh": "运气, 签, 抽签, 份额, 许多, 一堆；划分；抽签, 抓阄", "en": ["A large quantity or number; a great deal.", "A separate, appropriated portion; a quantized, subdivided set consisting a whole."], "enex": ["win the whole lot (of money); i.e. jackpot", "lots of people think so"], "ex": "a lot of stationery"}, "of": {"w": "of", "p": "ɒv", "t": "prep. 的, 属于", "g": "", "note": "", "pos": "prep.", "zh": "的, 属于", "en": [], "enex": [], "ex": ""}, "parents": {"w": "parents", "p": "", "t": "n. 父母；双亲（parent的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "父母；双亲（parent的复数）", "en": ["plural of parent"], "enex": ["I like hanging out with my parents, but my friends think it's weird."], "ex": ""}, "whose": {"w": "whose", "p": "hu:z", "t": "pron. 谁的", "g": "", "note": "", "pos": "pron.", "zh": "谁的", "en": ["That or those of whom or belonging to whom.", "That or those of whom or belonging to whom."], "enex": ["Several people have lost their suitcases. Whose have you found?", "He asked whose the umbrella was."], "ex": "This car is blocking the way, but Mr Smith, whose it is, will be here shortly."}, "children": {"w": "children", "p": "'tʃildrәn", "t": "pl. 孩子, 孩子们", "g": "ielts", "note": "", "pos": "pl.", "zh": "孩子, 孩子们", "en": ["plural of child", "plural of childer"], "enex": [], "ex": ""}, "were": {"w": "were", "p": "wә:", "t": "be的过去式", "g": "", "note": "", "pos": "", "zh": "be的过去式", "en": [], "enex": [], "ex": ""}, "before": {"w": "before", "p": "bi'fɒ:", "t": "prep. 在...之前\nconj. 在...之前\nadv. 在前", "g": "", "note": "", "pos": "prep./conj./adv.", "zh": "在...之前；在...之前；在前", "en": [], "enex": [], "ex": ""}, "undergoing": {"w": "undergoing", "p": "ˌʌndəˈɡəuɪŋ", "t": "v. 经历, 承受( undergo的现在分词 )", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "v.", "zh": "经历, 承受( undergo的现在分词 )", "en": ["present participle and gerund of undergo"], "enex": [], "ex": ""}, "extensive": {"w": "extensive", "p": "ik'stensiv", "t": "a. 广的, 广泛的, 多方面的\n[经] 广大的, 扩大的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[经]", "zh": "广的, 广泛的, 多方面的；广大的, 扩大的", "en": ["Having a great extent; covering a large area; vast.", "Considerable in amount."], "enex": ["I have done extensive research on the subject."], "ex": "She has extensive experience in teaching young children."}, "training": {"w": "training", "p": "'treiniŋ", "t": "n. 训练, 培养\n[医] 训练", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[医]", "zh": "训练, 培养；训练", "en": ["Action of the verb to train. (Can we add an example for this sense?)", "The activity of imparting and acquiring skills."], "enex": [], "ex": ""}, "using": {"w": "using", "p": "", "t": "[计] 使用", "g": "", "note": "", "pos": "[计]", "zh": "使用", "en": ["present participle and gerund of use"], "enex": [], "ex": ""}, "experiences": {"w": "experiences", "p": "iksˈpiəriənsiz", "t": "n. 经历( experience的名词复数 ); 经验; 亲身经历; 传统", "g": "cet4 cet6 ielts", "note": "", "pos": "n.", "zh": "经历( experience的名词复数 ); 经验; 亲身经历; 传统", "en": ["plural of experience"], "enex": [], "ex": ""}, "skills": {"w": "skills", "p": "", "t": "n. 技术；技能；技巧（skill的复数形式）", "g": "ielts", "note": "", "pos": "n.", "zh": "技术；技能；技巧（skill的复数形式）", "en": ["plural of skill"], "enex": [], "ex": ""}, "to": {"w": "to", "p": "tu:", "t": "prep. 到, 向, 趋于\nadv. 向前", "g": "", "note": "", "pos": "prep./adv.", "zh": "到, 向, 趋于；向前", "en": [], "enex": [], "ex": ""}, "provide": {"w": "provide", "p": "prә'vaid", "t": "vt. 提供, 供应, 规定, 预备\nvi. 作准备, 抚养, 规定", "g": "cet4 cet6 toefl", "note": "", "pos": "vt./vi.", "zh": "提供, 供应, 规定, 预备；作准备, 抚养, 规定", "en": ["To make a living; earn money for necessities.", "To act to prepare for something."], "enex": ["It is difficult to provide for my family working on minimum wage.", "provide against disaster."], "ex": "The contract provides that the work be well done."}, "other": {"w": "other", "p": "'ʌðә", "t": "a. 其他的, 另外的, 从前的\npron. 其他的, 他人, 另外一个", "g": "", "note": "", "pos": "a./pron.", "zh": "其他的, 另外的, 从前的；其他的, 他人, 另外一个", "en": ["See other (determiner) below.", "Second."], "enex": ["Pick up the phone and find out who's on the other end."], "ex": "I get paid every other week."}, "sense": {"w": "sense", "p": "sens", "t": "n. 感应, 感觉, 感官, 意识, 观念, 情理, 知觉, 理智\nvt. 感觉, 觉察, 检测\n[计] 阅读; 检测", "g": "cet4 cet6 ielts", "note": "", "pos": "n./vt./[计]", "zh": "感应, 感觉, 感官, 意识, 观念, 情理, 知觉, 理智；感觉, 觉察, 检测；阅读; 检测", "en": ["Any of the manners by which living beings perceive the physical world: for humans sight, smell, hearing, touch, taste."], "enex": [], "ex": ""}, "relief": {"w": "relief", "p": "ri'li:f", "t": "n. 减轻, 解除, 救济, 安慰, 调剂, 浮雕, 换班, (地势的)起伏\n[医] 缓减, 减轻, 浮雕(绘画中)", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./[医]", "zh": "减轻, 解除, 救济, 安慰, 调剂, 浮雕, 换班, (地势的)起伏；缓减, 减轻, 浮雕(绘画中)", "en": ["The removal of stress or discomfort.", "The feeling associated with the removal of stress or discomfort."], "enex": ["I sighed with relief when I found out that my daughter hadn't got lost, but was waiting for me at home."], "ex": "Good news at last — what a relief!"}, "security": {"w": "security", "p": "si'kjuriti", "t": "n. 安全, 安全性, 防护物, 保安, 可靠性, 担保人, 抵押品, 保证金\n[计] 安全性, 保密性, 安全检查程序", "g": "cet4 cet6 toefl", "note": "", "pos": "n./[计]", "zh": "安全, 安全性, 防护物, 保安, 可靠性, 担保人, 抵押品, 保证金；安全性, 保密性, 安全检查程序", "en": ["The condition of not being threatened, especially physically, psychologically, emotionally, or financially.", "Something that secures."], "enex": ["Chad always carries a gun for his own security.", "The pink blanket gives little Mary lots of security."], "ex": "A warm hug from mum gives a little child a sense of security."}, "studies": {"w": "studies", "p": "", "t": "n. 研究；学习；学业（study的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "研究；学习；学业（study的复数）", "en": ["plural of study"], "enex": [], "ex": ""}, "show": {"w": "show", "p": "ʃәu", "t": "n. 显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相\nvt. 表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领\nvi. 露面, 显现, 演出\n[计] 显示", "g": "", "note": "", "pos": "n./vt./vi./[计]", "zh": "显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相；表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领；露面, 显现, 演出；显示", "en": ["A play, dance, or other entertainment."], "enex": ["There were a thousand people at the show."], "ex": "art show;  dog show"}, "that": {"w": "that", "p": "ðæt", "t": "a. 那, 那个\nconj. 以致, 因为\npron. 那\nadv. 那么, 那样", "g": "", "note": "", "pos": "a./conj./pron./adv.", "zh": "那, 那个；以致, 因为；那；那么, 那样", "en": [], "enex": [], "ex": ""}, "interactions": {"w": "interactions", "p": "ɪntə'rækʃnz", "t": "n. 一起活动( interaction的复数形式 ); 合作; 互相影响; 互动", "g": "cet4 cet6 toefl", "note": "", "pos": "n.", "zh": "一起活动( interaction的复数形式 ); 合作; 互相影响; 互动", "en": ["plural of interaction"], "enex": [], "ex": ""}, "like": {"w": "like", "p": "laik", "t": "a. 相似的, 同样的\nvt. 喜欢, 愿意, 想\nvi. 喜欢, 希望\nn. 爱好, 同样的人(或物)\nprep. 象, 如同\nadv. 可能", "g": "", "note": "", "pos": "a./vt./vi./n./prep./adv.", "zh": "相似的, 同样的；喜欢, 愿意, 想；喜欢, 希望；爱好, 同样的人(或物)；象, 如同；可能", "en": ["Similar."], "enex": ["My partner and I have like minds."], "ex": "The two cats were as like as though they had come from the same litter."}, "holding": {"w": "holding", "p": "'hәuldiŋ", "t": "n. 把持, 支持, 保持\n[法] 租借地, 占有物, 拥有的财产", "g": "ielts", "note": "", "pos": "n./[法]", "zh": "把持, 支持, 保持；租借地, 占有物, 拥有的财产", "en": ["Something that one owns, especially stocks and bonds.", "A determination of law made by a court."], "enex": [], "ex": ""}, "rocking": {"w": "rocking", "p": "'rɒkiŋ", "t": "a. 摇摆的, 摇动的\n[电] 摇移", "g": "cet4 cet6 ielts", "note": "", "pos": "a./[电]", "zh": "摇摆的, 摇动的；摇移", "en": ["Shaking, swaying or moving back and forth.", "Excellent; great."], "enex": [], "ex": ""}, "singing": {"w": "singing", "p": "'siŋiŋ", "t": "n. 歌唱, 歌声\n[计] 振鸣; 蜂鸣", "g": "", "note": "", "pos": "n./[计]", "zh": "歌唱, 歌声；振鸣; 蜂鸣", "en": ["The act of using the voice to produce musical sounds; vocalizing."], "enex": [], "ex": ""}, "reading": {"w": "reading", "p": "'ri:diŋ", "t": "n. 阅读, 知识, 读物\na. 阅读的", "g": "cet4 cet6 ielts", "note": "", "pos": "n./a.", "zh": "阅读, 知识, 读物；阅读的", "en": ["The process of interpreting written language."], "enex": ["The student is behind in his reading by several chapters."], "ex": "That's my reading of the current situation."}, "talking": {"w": "talking", "p": "'tɒ:kiŋ", "t": "a. 说话的, 多嘴的, 富有表情的\nn. 讲话, 谈论", "g": "", "note": "", "pos": "a./n.", "zh": "说话的, 多嘴的, 富有表情的；讲话, 谈论", "en": ["The action of the verb talk."], "enex": [], "ex": ""}, "reduce": {"w": "reduce", "p": "ri'dju:s", "t": "vt. 减少, 分解, 降低, 使衰退, 把...分解, 把...归纳\nvi. 减少, 减肥, 缩小\n[计] 缩小", "g": "cet4 cet6 toefl", "note": "", "pos": "vt./vi./[计]", "zh": "减少, 分解, 降低, 使衰退, 把...分解, 把...归纳；减少, 减肥, 缩小；缩小", "en": ["To bring down the size, quantity, quality, value or intensity of something; to diminish, to lower.", "To lose weight."], "enex": ["to reduce weight, speed, heat, expenses, price, personnel etc."], "ex": "to reduce a sergeant to the ranks"}, "stress": {"w": "stress", "p": "stres", "t": "n. 压力, 紧迫, 强调, 重音, 重点, 应力\nvt. 加压力于, 着重, 重读", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt.", "zh": "压力, 紧迫, 强调, 重音, 重点, 应力；加压力于, 着重, 重读", "en": ["A physical, chemical, infective agent aggressing an organism.", "Aggression toward an organism resulting in a response in an attempt to restore previous conditions."], "enex": [], "ex": ""}, "pain": {"w": "pain", "p": "pein", "t": "n. 痛苦, 疼痛, 辛苦\nvt. 使痛苦, 痛苦\nvi. 作痛, 疼", "g": "cet4 cet6", "note": "", "pos": "n./vt./vi.", "zh": "痛苦, 疼痛, 辛苦；使痛苦, 痛苦；作痛, 疼", "en": ["An ache or bodily suffering, or an instance of this; an unpleasant sensation, resulting from a derangement of functions, disease, or injury by violence; hurt."], "enex": ["The greatest difficulty lies in treating patients with chronic pain."], "ex": "I had to stop running when I started getting pains in my feet."}, "improve": {"w": "improve", "p": "im'pru:v", "t": "vt. 改良, 提高...的价值, 改善, 利用\nvi. 变得更好, 增加", "g": "cet4 cet6", "note": "", "pos": "vt./vi.", "zh": "改良, 提高...的价值, 改善, 利用；变得更好, 增加", "en": ["To make (something) better; to increase the value or productivity (of something).", "To become better."], "enex": ["Painting the woodwork will improve this house.", "Buying more servers would improve performance."], "ex": "I have improved since taking the tablets."}, "overall": {"w": "overall", "p": "'әuvәrɒ:l", "t": "a. 全部的, 全体的, 从头至尾的, 一切在内的\nadv. 从头到尾, 总的说来\nn. 罩衫, 工作服", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./adv./n.", "zh": "全部的, 全体的, 从头至尾的, 一切在内的；从头到尾, 总的说来；罩衫, 工作服", "en": ["All-encompassing, all around."], "enex": [], "ex": ""}, "physical": {"w": "physical", "p": "'fizikl", "t": "a. 身体的, 物质的, 自然的, 物理学的, 好色的\nn. 体格检查", "g": "cet4 cet6 ielts", "note": "", "pos": "a./n.", "zh": "身体的, 物质的, 自然的, 物理学的, 好色的；体格检查", "en": ["Of medicine.\n Pertaining to the field of medicine; medical. .mw-parser-output .defdate{font-size:smaller}\n That practises medicine; pertaining to doctors, physicianly. \n\n Medicinal; good for the health, curative, therapeutic.", "Pertaining to the field of medicine; medical. .mw-parser-output .defdate{font-size:smaller}"], "enex": [], "ex": ""}, "health": {"w": "health", "p": "'helθ", "t": "n. 健康, 卫生, 蓬勃, 健康状态\n[医] 健康", "g": "ielts", "note": "", "pos": "n./[医]", "zh": "健康, 卫生, 蓬勃, 健康状态；健康", "en": ["The state of being free from physical or psychological disease, illness, or malfunction; wellness. .mw-parser-output .defdate{font-size:smaller}", "A state of well-being or balance, often physical but sometimes also mental and social; the overall level of function of an organism from the cellular (micro) level to the social (macro) level."], "enex": ["Her mental health is really affected by stressful environments.", "My grampa still enjoys very good health."], "ex": "The directors are concerned about the financial health of the project."}, "difficult": {"w": "difficult", "p": "'difikәlt", "t": "a. 困难的", "g": "ielts", "note": "", "pos": "a.", "zh": "困难的", "en": ["Hard, not easy, requiring much effort.", "Hard to manage, uncooperative, troublesome."], "enex": ["difficult of accomplishment", "However, the difficult weather conditions will ensure Yunnan has plenty of freshwater."], "ex": "Stop being difficult and eat your broccoli—you know it's good for you."}, "words": {"w": "words", "p": "", "t": "n. 言语；话语；字（word的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "言语；话语；字（word的复数）", "en": ["plural of word"], "enex": ["Words have a longer life than deeds. — Pindar (translated)"], "ex": ""}, "very": {"w": "very", "p": "'veri", "t": "a. 真正的, 恰好的, 十足的, 特有的\nadv. 非常, 完全", "g": "", "note": "", "pos": "a./adv.", "zh": "真正的, 恰好的, 十足的, 特有的；非常, 完全", "en": [], "enex": [], "ex": ""}, "young": {"w": "young", "p": "jʌŋ", "t": "a. 年轻的, 无经验的, 朝气蓬勃的\nn. 青年们, 幼小动物, 崽", "g": "", "note": "", "pos": "a./n.", "zh": "年轻的, 无经验的, 朝气蓬勃的；青年们, 幼小动物, 崽", "en": ["In the early part of growth or life; born not long ago.", "At an early stage of existence or development; having recently come into existence."], "enex": ["a lamb is a young sheep", "these picture books are for young readers"], "ex": "the age of space travel is still young"}, "child": {"w": "child", "p": "tʃaild", "t": "n. 孩子, 产物, 追随者\n[医] 儿童", "g": "ielts", "note": "", "pos": "n./[医]", "zh": "孩子, 产物, 追随者；儿童", "en": ["A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority)."], "enex": ["Go easy on him: he is but a child."], "ex": "Regular chores can be appropriate for children, given age-appropriate limits on difficulty level and time on task."}, "newborn": {"w": "newborn", "p": "'nju:bɒ:n", "t": "n. 婴儿\na. 新生的", "g": "", "note": "", "pos": "n./a.", "zh": "婴儿；新生的", "en": ["A recently born baby."], "enex": [], "ex": ""}, "make": {"w": "make", "p": "meik", "t": "vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行\nvi. 开始, 前进, 增大, 被制造, 被处理\nn. 制造, 构造, 性情", "g": "ielts", "note": "", "pos": "vt./vi./n.", "zh": "制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行；开始, 前进, 增大, 被制造, 被处理；制造, 构造, 性情", "en": ["To create.\nTo build, construct, produce, or originate.", "To build, construct, produce, or originate."], "enex": ["We made a bird feeder for our yard.", "I'll make a man out of him yet."], "ex": "I made a poem for her wedding."}, "someone": {"w": "someone", "p": "'sʌmwʌn", "t": "pron. 有人, 某人", "g": "", "note": "", "pos": "pron.", "zh": "有人, 某人", "en": ["One or some person of unspecified or indefinite identity."], "enex": ["Can someone help me, please?"], "ex": "Can you get me someone more knowledgeable?"}, "feel": {"w": "feel", "p": "fi:l", "t": "vt. 感觉, 觉得, 触摸, 以为\nvi. 有知觉, 摸索, 同情\nn. 感觉, 觉得, 触摸", "g": "ielts", "note": "", "pos": "vt./vi./n.", "zh": "感觉, 觉得, 触摸, 以为；有知觉, 摸索, 同情；感觉, 觉得, 触摸", "en": ["To use or experience the sense of touch.\n To become aware of through the skin; to use the sense of touch on.", "To become aware of through the skin; to use the sense of touch on."], "enex": ["You can feel a heartbeat if you put your fingers on your breast.", "I felt cold and miserable all night."], "ex": "I felt my way through the darkened room."}, "better": {"w": "better", "p": "'betә", "t": "a. 较好的\nadv. 比较好", "g": "ielts", "note": "", "pos": "a./adv.", "zh": "较好的；比较好", "en": ["comparative degree of good and well", "Greater in amount or quantity"], "enex": ["How are you? ~ A little better, thanks.", "The top electric vehicles have a range of 300 kilometres or better."], "ex": "Only one swimmer finished the race with a time better than two minutes."}};
+const CN = {cet4:'四级',cet6:'六级',ielts:'雅思',toefl:'托福'};
+const COLOR = {cet4:'#16a34a',cet6:'#2563eb',ielts:'#ea580c',toefl:'#9333ea'};
+const sheet=document.getElementById('sheet'), backdrop=document.getElementById('backdrop');
+let autoSpk = true;
+let VOICES = [];
+/* voice source: 'local' (default, reliable offline) or 'net' (higher quality
+   when online, chosen manually via the 🎙 chip); persisted per device */
+let useNetVoice = false;
+try{ useNetVoice = localStorage.getItem('ttsMode')==='net'; }catch(e){}
+function loadVoices(){ try{ if('speechSynthesis' in window){ const vs=speechSynthesis.getVoices()||[]; if(vs.length) VOICES=vs; } }catch(e){} }
+if('speechSynthesis' in window){ loadVoices(); try{ speechSynthesis.onvoiceschanged = loadVoices }catch(e){} }
+/* Chrome often returns an empty voice list until voiceschanged fires;
+   the first taps used to race that load and speak with no usable voice
+   (phone Chrome: silent at first, works later). Wait briefly for it. */
+function ensureVoices(cb){
+  loadVoices();
+  if(VOICES.length || !('speechSynthesis' in window)){ cb(); return; }
+  let done=false;
+  const go=()=>{ if(done) return; done=true; loadVoices(); cb(); };
+  try{
+    const h=()=>{ try{ speechSynthesis.removeEventListener('voiceschanged', h); }catch(e){} go(); };
+    speechSynthesis.addEventListener('voiceschanged', h);
+  }catch(e){}
+  setTimeout(go, 700);
+}
+function _bestEnVoice(localOnly){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  let pool = good.length ? good : en;
+  if(localOnly){ pool = pool.filter(v=>v.localService); if(!pool.length) return null; }
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/microsoft/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = pool.find(p); if(f) return f; }
+  return pool[0];
+}
+/* Ordered, de-duplicated fallback candidates. Crucially this includes an
+   EXPLICIT on-device English voice and an explicit any-English voice
+   before the system default: on Chinese Windows the system default is a
+   Chinese voice and Chrome's unnamed default can be the same failing
+   Google network voice as the first pick, so the old single retry with
+   no voice could fail silently a second time. */
+function _voiceCandidates(){
+  const out=[]; const seen={};
+  const push=(v)=>{
+    const k = v ? (v.voiceURI || (v.name+'|'+v.lang)) : '__default__';
+    if(seen[k]) return; seen[k]=1; out.push(v);
+  };
+  push(pickVoice());
+  push(_bestEnVoice(true));
+  push(_bestEnVoice(false));
+  push(null);
+  return out;
+}
+let _fbAudio = null;
+/* Last resort: an online dictionary pronunciation (Youdao, American,
+   reachable in China without a proxy). This covers desktops whose
+   Windows has no English voice installed and whose only English voice
+   is a Google network voice that cannot be reached. */
+function _playFallbackAudio(w, seq){
+  if(seq!==_speakSeq) return;
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: 在线发音（有道美音）';
+    _fbAudio = new Audio('https://dict.youdao.com/dictvoice?audio='+encodeURIComponent(w)+'&type=2');
+    const p=_fbAudio.play();
+    if(p && p.catch) p.catch(()=>{});
+  }catch(e){}
+}
+function _cleanSpeakText(w){
+  return String(w||'').replace(/\s*\.\.\.\s*/g,' ').replace(/\s+/g,' ').trim();
+}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function pickVoice(){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  // skip known robotic voices when a better one exists
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  const pool = good.length ? good : en;
+  // default: on-device voices (network voices can fail silently when offline);
+  // the 🎙 chip lets the user switch to network voices manually
+  const local = pool.filter(v=>v.localService);
+  const net = pool.filter(v=>!v.localService);
+  const use = useNetVoice ? (net.length?net:pool) : (local.length?local:pool);
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/google/i.test(v.name||'') && /^en/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = use.find(p); if(f) return f; }
+  return use[0];
+}
+let _lastU = null;
+let _speakSeq = 0;
+function _voiceLabel(v){
+  return v ? v.name+' ('+v.lang+', '+(v.localService?'本机':'网络')+')' : '系统默认';
+}
+function speak(raw){
+  const w=_cleanSpeakText(raw);
+  if(!w) return;
+  const seq=++_speakSeq;
+  try{ if(_fbAudio){ _fbAudio.pause(); _fbAudio=null; } }catch(e){}
+  if(!('speechSynthesis' in window)){ _playFallbackAudio(w, seq); return; }
+  ensureVoices(()=>{ if(seq===_speakSeq) _speakAttempt(w, _voiceCandidates(), 0, seq); });
+}
+/* Speak with a fallback chain over explicit voice candidates: if a voice
+   errors or never starts (silent network-voice failure), try the next
+   candidate; if every speechSynthesis voice fails, play an online
+   dictionary pronunciation instead. seq guards against stale attempts
+   from an earlier tap. */
+function _speakAttempt(w, cands, n, seq){
+  if(seq!==_speakSeq) return;
+  if(n>=cands.length){ _playFallbackAudio(w, seq); return; }
+  const v=cands[n];
+  const u = new SpeechSynthesisUtterance(w);
+  u.lang='en-US'; u.rate=.85; u.pitch=1; u.volume=1;
+  if(v) u.voice = v;
+  _lastU = u; /* keep a reference: avoids GC-silenced utterances */
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: '+_voiceLabel(v)+(n>0?'（已自动切换）':'');
+  }catch(e){}
+  let started=false, done=false;
+  const finish=(ok)=>{
+    if(done||seq!==_speakSeq) return; done=true; clearTimeout(to); clearTimeout(to2);
+    if(!ok){
+      try{ speechSynthesis.cancel(); }catch(e){}
+      setTimeout(()=>_speakAttempt(w, cands, n+1, seq), 60);
+    }
+  };
+  u.onstart=()=>{ started=true; };
+  u.onend=()=>finish(true);
+  u.onerror=()=>finish(false);
+  const to=setTimeout(()=>{ if(!started) finish(false); }, 1400); /* no-start => failed */
+  const to2=setTimeout(()=>finish(false), 8000); /* started but never ends => failed */
+  /* Only cancel when something is actually queued: a bare cancel() right
+     before speak() silently swallows the utterance on some Chrome builds.
+     The short delay after a real cancel makes the queue reliable
+     (the Android no-sound bug). */
+  try{ if(speechSynthesis.speaking||speechSynthesis.pending) speechSynthesis.cancel(); }catch(e){}
+  try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){}
+  setTimeout(()=>{ try{ if(seq===_speakSeq){ speechSynthesis.speak(u); if(speechSynthesis.paused) speechSynthesis.resume(); } }catch(e){ finish(false); } }, 90);
+  setTimeout(()=>{ try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){} }, 350);
+}
+function showWord(key, surface){
+  const v=VOCAB[key];
+  let html='';
+  if(v){
+    const tags=v.g?v.g.split(' '):[];
+    html=`<div class="row"><div class="cw">${esc(surface||v.w)}</div><div style="display:flex;align-items:center;gap:4px"><button class="spk" data-say="${esc(v.w)}">\uD83D\uDD0A \u6717\u8BFB</button><span class="x" data-close="1">\u2715</span></div></div>
+    <div class="cp">/${esc(v.p)}/</div>
+    ${v.pos?`<div class="csec"><span class="clab">\u8BCD\u6027</span><span>${esc(v.pos)}</span></div>`:''}
+    <div class="csec"><span class="clab">\u4E2D\u6587\u610F\u601D</span><span>${esc(v.zh||v.t)}</span></div>
+    ${v.en&&v.en.length?`<div class="csec"><span class="clab">\u82F1\u8BED\u91CA\u4E49</span>${v.en.map((d,i)=>`<div class="cen">${i+1}. ${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.enex&&v.enex.length?`<div class="csec"><span class="clab">\u642D\u914D\u7528\u6CD5</span>${v.enex.map(d=>`<div class="cen ex">${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.ex?`<div class="csec"><span class="clab">\u4F8B\u53E5</span><div class="cen ex">${esc(v.ex)}</div></div>`:''}
+    ${v.note?`<div class="note">${esc(v.note)}</div>`:''}
+    ${tags.length?`<div class="tags">${tags.map(t=>`<span class="tag" style="background:${COLOR[t]}">${CN[t]}\u8BCD\u6C47</span>`).join('')}</div>`:''}
+    <div><button class="cpy" data-copy="${esc(v.w)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }else{
+    html=`<div class="row"><div class="cw">${esc(surface||key)}</div><span class="x" data-close="1">\u2715</span></div>
+    <div class="ct" style="color:#a8a29e">\u8BCD\u5E93\u6682\u672A\u6536\u5F55\u8FD9\u4E2A\u8BCD\uFF08\u53EF\u80FD\u662F\u4EBA\u540D\u3001\u5730\u540D\u6216\u4E13\u6709\u540D\u8BCD\uFF09\u3002</div>
+    <div><button class="cpy" data-copy="${esc(surface||key)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }
+  document.getElementById('cardBody').innerHTML=html;
+  sheet.classList.add('open');backdrop.classList.add('open');
+}
+function closeSheet(){sheet.classList.remove('open');backdrop.classList.remove('open')}
+function copyWord(w, btn){
+  const ta=document.createElement('textarea');
+  ta.value=w; ta.style.position='fixed'; ta.style.opacity='0';
+  document.body.appendChild(ta); ta.select();
+  let ok=false;
+  try{ ok=document.execCommand('copy') }catch(e){}
+  document.body.removeChild(ta);
+  if(ok && btn){ const old=btn.textContent; btn.textContent='\u5DF2\u590D\u5236 \u2713'; setTimeout(()=>{ btn.textContent=old },1500) }
+}
+function wordOf(el){
+  const v=VOCAB[el.dataset.k];
+  return v ? v.w : (el.dataset.s || el.textContent);
+}
+/* ---- reading speed timer ---- */
+let spd={on:false};
+function spdFmt(ms){const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function spdStop(rec){
+  if(!spd.on)return;
+  clearInterval(spd.int);
+  const secs=(Date.now()-spd.t0)/1000;
+  spd.btn.textContent='\u23F1 \u6D4B\u901F';spd.btn.classList.remove('running');
+  if(rec&&secs>3){
+    const wpm=Math.round(spd.words/(secs/60));
+    let hist=[];try{hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');}catch(e){}
+    hist.push({d:new Date().toISOString().slice(0,10),t:spd.title,w:wpm});
+    hist=hist.slice(-30);
+    try{localStorage.setItem('readSpeed',JSON.stringify(hist));}catch(e){}
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    spd.res.textContent='本次 '+wpm+' \u8BCD/\u5206 \u00B7 \u7528\u65F6 '+Math.round(secs)+' \u79D2 \u00B7 \u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+  }else{spd.res.textContent='';}
+  spd.on=false;
+}
+function spdToggle(btn){
+  if(spd.on&&spd.btn===btn){spdStop(true);return;}
+  spdStop(true); /* a different article's timer: record the running one first */
+  spd={on:true,t0:Date.now(),words:+btn.dataset.words||0,title:btn.dataset.title||'',btn:btn,res:btn.parentElement.querySelector('.speed-res')};
+  btn.textContent='\u23F9 00:00';btn.classList.add('running');
+  spd.res.textContent='\u8BA1\u65F6\u4E2D\u2026\u8BFB\u5B8C\u70B9\u300C\u7ED3\u675F\u300D';
+  spd.int=setInterval(function(){btn.textContent='\u23F9 '+spdFmt(Date.now()-spd.t0);},500);
+}
+document.addEventListener('click',e=>{
+  const say=e.target.closest('[data-say]');
+  if(say){ speak(say.dataset.say); return }
+  const cp=e.target.closest('[data-copy]');
+  if(cp){ copyWord(cp.dataset.copy, cp); return }
+  if(e.target.closest('[data-close]')){ closeSheet(); return }
+  const tb=e.target.closest('.trbtn');
+  if(tb){
+    const t=document.getElementById(tb.dataset.t);
+    if(t){ const hidden=t.hasAttribute('hidden');
+      if(hidden){ t.removeAttribute('hidden'); tb.textContent='\u6536\u8D77\u8BD1\u6587' }
+      else{ t.setAttribute('hidden',''); tb.textContent='\u8BD1\u6587' } }
+    return;
+  }
+  const zht=e.target.closest('.zh-toggle');
+  if(zht){
+    const p=zht.parentElement.querySelector('.zh');
+    const hidden=p.hasAttribute('hidden');
+    if(hidden){p.removeAttribute('hidden');zht.textContent='\u6536\u8D77\u8BD1\u6587';zht.classList.add('on');}
+    else{p.setAttribute('hidden','');zht.textContent='\u4E2D\u6587\u7FFB\u8BD1';zht.classList.remove('on');}
+    return;
+  }
+  const spb=e.target.closest('.speed-btn');
+  if(spb){ spdToggle(spb); return; }
+  const aspk=e.target.closest('#autospk');
+  if(aspk){
+    autoSpk=!autoSpk;
+    aspk.textContent = autoSpk ? '\uD83D\uDD0A \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5F00' : '\uD83D\uDD07 \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5173';
+    aspk.classList.toggle('off', !autoSpk);
+    return;
+  }
+  const vmode=e.target.closest('#voiceMode');
+  if(vmode){
+    useNetVoice=!useNetVoice;
+    try{ localStorage.setItem('ttsMode', useNetVoice?'net':'local'); }catch(e){}
+    vmode.textContent = useNetVoice ? '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC' : '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u672C\u673A';
+    return;
+  }
+  const w=e.target.closest('.w');
+  if(w){ if(autoSpk) speak(wordOf(w)); showWord(w.dataset.k, w.textContent); return }
+  const vi=e.target.closest('.vitem');
+  if(vi){ if(autoSpk) speak(wordOf(vi)); showWord(vi.dataset.k, vi.dataset.s); return }
+});
+backdrop.addEventListener('click',closeSheet);
+document.querySelectorAll('.chip[data-lv]').forEach(c=>c.addEventListener('click',()=>{
+  const lv=c.dataset.lv;c.classList.toggle('off');
+  document.getElementById('doc').classList.toggle('hide-'+lv, c.classList.contains('off'));
+}));
+/* ---- flashcards ---- */
+const FC = [{"w": "infant", "p": "'infәnt", "pos": "n.", "t": "婴儿；儿童；初学者", "ex": "The infant slept soundly in her mother's arms.", "ex_zh": "婴儿在妈妈怀里睡得很香。", "use": "正式书面和新闻报道常用词，比 baby 更正式；日常口语里一般说 baby。", "scenes": [{"scene": "医院走廊里，一位妈妈抱着刚出生几天的宝宝，轻轻地拍着他哄睡。", "tag": "家庭生活", "q": "What is the young mother doing with her new baby in the hospital corridor?", "ex": "The infant slept soundly in her mother's arms.", "ex_zh": "婴儿在妈妈怀里睡得很香。"}, {"scene": "幼儿园门口，一位爸爸抱着几个月大的孩子排队等着接大宝放学。", "tag": "家庭生活", "q": "What did you see the father holding at the kindergarten gate?", "ex": "He was holding a tiny infant in his arms.", "ex_zh": "他怀里抱着一个小小的婴儿。"}], "note": "infant 比 baby 正式，多用于医疗、新闻和法律文本；口语里说 baby 更自然。", "patterns": [{"k": "新生儿护理", "v": "The nurse checks the infant every hour."}, {"k": "婴儿用品", "v": "This shop sells clothes for infants."}], "cn": "可数名词", "trigger": "看到怀里抱着的几个月大的小宝宝时，第一时间想到：infant。", "phrase": false}, {"w": "neonatal", "p": ",ni:әu'neitәl", "pos": "a.", "t": "出生不满一个月的婴儿", "ex": "She works in the neonatal unit of a big hospital.", "ex_zh": "她在一家大医院的新生儿科工作。", "use": "医疗专业词，日常口语几乎不用；出现在医院、新闻和医学文章里。", "scenes": [{"scene": "医院里有一个专门照顾刚出生小宝宝的病房，门口挂着英文牌子，护士们进进出出。", "tag": "职场日常", "q": "Which part of the hospital looks after babies who were just born?", "ex": "She works in the neonatal unit of a big hospital.", "ex_zh": "她在一家大医院的新生儿科工作。"}], "note": "neonatal = neo-（新的）+ natal（出生的）；常和 unit / care / ward 搭配。", "patterns": [{"k": "新生儿病房", "v": "the neonatal intensive care unit (NICU)"}, {"k": "新生儿护理", "v": "neonatal care"}], "cn": "", "trigger": "聊到医院里专门照顾刚出生宝宝的那个科室时，第一时间想到：neonatal。", "phrase": false}, {"w": "comfort", "p": "'kʌmfәt", "pos": "n.", "t": "舒适；安慰；安慰者", "ex": "When I felt sad, my best friend came to comfort me.", "ex_zh": "我难过的时候，好朋友来安慰我。", "use": "日常口语和书面语都常用，语气温暖；既可以作动词（安慰），也可以作名词（安慰、舒适）。", "scenes": [{"scene": "孩子摔了一跤，坐在地上哭，你走过去把他抱起来，轻轻拍着他的背。", "tag": "家庭生活", "q": "What did you do when your child fell down and started to cry?", "ex": "I held him and tried to comfort him.", "ex_zh": "我抱起他，想办法安慰他。"}, {"scene": "好朋友考试没考好，一个人坐在教室角落，你走过去坐在她身边。", "tag": "校园日常", "q": "What did you do when you saw your friend sitting alone after a bad exam?", "ex": "I sat with her and tried to comfort her.", "ex_zh": "我坐在她身边，想办法安慰她。"}, {"scene": "学生上台讲英语紧张得发抖，你走过去小声说别怕，慢慢说。", "tag": "课堂日常", "q": "How did you help the nervous student before he spoke on stage?", "ex": "I comforted him with a few kind words before he went on stage.", "ex_zh": "上台前，我用几句暖心的话安慰了他。"}], "note": "comfort 作动词是「安慰」，作名词是「安慰、舒适」；不要和 comfortable（舒服的）混淆。", "patterns": [{"k": "安慰孩子", "v": "She comforted the crying child."}, {"k": "安慰朋友", "v": "A kind word can comfort a sad friend."}], "cn": "", "trigger": "看到身边的人难过、害怕，想上前给一句暖心话的时候，第一时间想到：comfort。", "phrase": false}, {"w": "cuddle", "p": "'kʌdl", "pos": "n.", "t": "搂抱；拥抱", "ex": "On cold nights, my son loves to cuddle up with me on the sofa.", "ex_zh": "寒冷的夜晚，儿子喜欢和我依偎在沙发上。", "use": "日常口语高频词，语气亲昵温暖；多用于家人、孩子和宠物之间，正式场合不用。", "scenes": [{"scene": "冬天晚上，你和三岁的儿子窝在沙发上，盖着毯子一起看绘本。", "tag": "家庭生活", "q": "What do you and your little son like to do on the sofa on cold nights?", "ex": "On cold nights, my son loves to cuddle up with me on the sofa.", "ex_zh": "寒冷的夜晚，儿子喜欢和我依偎在沙发上。"}, {"scene": "小猫跳上你的膝盖，蜷成一团，呼噜呼噜地睡着了。", "tag": "家庭生活", "q": "What did the little cat do when it jumped onto your legs?", "ex": "The cat cuddled up on my legs and fell asleep.", "ex_zh": "小猫依偎在我的腿上睡着了。"}, {"scene": "孩子做噩梦醒来，跑到你的房间，钻进你的被窝，紧紧挨着你。", "tag": "家庭生活", "q": "What did your child do after waking up from a bad dream at night?", "ex": "He ran to my room and cuddled me all night.", "ex_zh": "他跑到我房间，整晚都依偎着我。"}], "note": "cuddle 比 hug 更亲昵、更持久，常指依偎、搂着不放；cuddle up 是固定搭配。", "patterns": [{"k": "和孩子依偎", "v": "She cuddled her baby and sang a song."}, {"k": "宠物撒娇", "v": "The dog loves to cuddle with its owner."}], "cn": "", "trigger": "孩子、宠物挨着你、贴着你撒娇的时候，第一时间想到：cuddle。", "phrase": false}, {"w": "volunteer", "p": ".vɒlәn'tiә", "pos": "n.", "t": "志愿者", "ex": "Many volunteers help out at the school sports day every year.", "ex_zh": "每年学校运动会都有很多志愿者来帮忙。", "use": "日常口语和新闻报道都常用，中性；既可以作名词（志愿者），也可以作动词（自愿做）。", "scenes": [{"scene": "学校运动会那天，一群家长穿着统一的红马甲，帮着维持秩序、发水、记分。", "tag": "校园日常", "q": "Who helped out at the school sports day?", "ex": "Many volunteers help out at the school sports day every year.", "ex_zh": "每年学校运动会都有很多志愿者来帮忙。"}, {"scene": "社区组织周末去敬老院看望老人，你报名参加，负责陪老人聊天。", "tag": "家庭生活", "q": "What did you do when your community asked for help at the old people's home?", "ex": "I signed up as a volunteer to visit the old people’s home.", "ex_zh": "我报名当志愿者，去敬老院看望老人。"}], "note": "volunteer 既是名词（志愿者）也是动词（自愿做）；作动词时常说 volunteer to do / volunteer for。", "patterns": [{"k": "学校活动", "v": "The school needs more volunteers for the fair."}, {"k": "社区服务", "v": "She works as a volunteer at the library."}], "cn": "可数名词", "trigger": "看到一群人穿着统一马甲、不拿报酬在帮忙的时候，第一时间想到：volunteer。", "phrase": false}, {"w": "intensive", "p": "in'tensiv", "pos": "a.", "t": "加强的；内涵的；集中的", "ex": "He took an intensive English course and improved a lot in one month.", "ex_zh": "他上了一个英语强化班，一个月进步很大。", "use": "新闻和正式书面常用；日常口语里多和 course / care 搭配，表示「强化的、重症的」。", "scenes": [{"scene": "暑假你报了一个英语班，每天上课四小时、作业一堆，一个月下来口语流利了不少。", "tag": "校园日常", "q": "What kind of English course did you take during the summer holiday?", "ex": "He took an intensive English course and improved a lot in one month.", "ex_zh": "他上了一个英语强化班，一个月进步很大。"}, {"scene": "医院里最重的病人住在一个特殊的病房，护士二十四小时守着，家属只能隔着玻璃看。", "tag": "职场日常", "q": "Where do the most seriously ill patients stay in the hospital?", "ex": "The baby was moved to the intensive care unit.", "ex_zh": "宝宝被转进了重症监护室。"}], "note": "intensive = intense（强烈的）+ -ive；常搭配 intensive course / intensive care，不要和 intense（强烈的）混用。", "patterns": [{"k": "强化课程", "v": "an intensive English course"}, {"k": "重症监护", "v": "the intensive care unit (ICU)"}], "cn": "", "trigger": "说到「强化班」「重症监护」这类「加强版」的东西时，第一时间想到：intensive。", "phrase": false}, {"w": "undergo", "p": ".ʌndә'gәu", "pos": "vt.", "t": "遭受；经历；忍受", "ex": "The old bridge will undergo repairs next year.", "ex_zh": "这座旧桥明年要进行维修。", "use": "正式书面和新闻报道常用，语气正式；日常口语里更常说 go through。", "scenes": [{"scene": "小区门口那座旧桥年久失修，政府贴出告示，明年要封闭施工大修。", "tag": "家庭生活", "q": "What will happen to the old bridge next year?", "ex": "The old bridge will undergo repairs next year.", "ex_zh": "这座旧桥明年要进行维修。"}, {"scene": "奶奶膝盖疼得走不了路，医生说要做手术，换一个人工关节。", "tag": "家庭生活", "q": "What did the doctor say your grandma needed for her bad knee?", "ex": "My grandma has to undergo surgery on her knee.", "ex_zh": "奶奶的膝盖要做手术。"}], "note": "undergo 是正式动词，后面跟 surgery / training / a change；过去式是 underwent，口语里常说 go through。", "patterns": [{"k": "接受手术", "v": "He underwent surgery last year."}, {"k": "经历变化", "v": "The town has undergone great changes."}], "cn": "", "trigger": "说到某人做手术、某物大修、某地大变样这种「经历一件大事」的时候，第一时间想到：undergo。", "phrase": false}, {"w": "extensive", "p": "ik'stensiv", "pos": "a.", "t": "广的；广泛的；多方面的", "ex": "She has extensive experience in teaching young children.", "ex_zh": "她在教小孩子方面有丰富的经验。", "use": "正式书面和新闻报道常用；日常口语里更常说 a lot of。", "scenes": [{"scene": "新来的英语老师带过十年小学，课堂上办法特别多，孩子们都很喜欢她。", "tag": "校园日常", "q": "How would you describe the new teacher's background in teaching?", "ex": "She has extensive experience in teaching young children.", "ex_zh": "她在教小孩子方面有丰富的经验。"}, {"scene": "为了写论文，你在图书馆泡了一个月，查了几十本书和文章。", "tag": "校园日常", "q": "How much reading did you do for your paper?", "ex": "I did extensive reading before I started writing.", "ex_zh": "动笔之前，我做了大量的阅读。"}], "note": "extensive 强调「范围广、数量大」，常搭配 experience / reading / research；不要和 expensive（贵的）混淆。", "patterns": [{"k": "丰富经验", "v": "extensive experience in teaching"}, {"k": "大量阅读", "v": "extensive reading"}], "cn": "", "trigger": "说到「丰富的经验」「大量的阅读」这种「多到数不清」的时候，第一时间想到：extensive。", "phrase": false}, {"w": "relief", "p": "ri'li:f", "pos": "n.", "t": "减轻；解除；救济；安慰；调剂；浮雕；换班；(地势的)起伏", "ex": "Good news at last — what a relief!", "ex_zh": "终于听到好消息了——真是如释重负啊！", "use": "日常口语和新闻报道都常用；口语里常说 what a relief! 表示「松了口气」。", "scenes": [{"scene": "你等了一整天，晚上终于接到电话：检查结果没问题，一切正常。", "tag": "家庭生活", "q": "How did you feel when you heard the test results were fine?", "ex": "Good news at last — what a relief!", "ex_zh": "终于听到好消息了——真是如释重负啊！"}, {"scene": "孩子发烧 39 度，你喂了退烧药，半小时后体温慢慢降下来了。", "tag": "家庭生活", "q": "What did you feel when your child's temperature finally went down?", "ex": "When his temperature went down, I felt such relief.", "ex_zh": "体温降下来的时候，我感到一阵宽慰。"}], "note": "relief 是不可数名词；常说 a sense of relief / what a relief；不要说 a relief。", "patterns": [{"k": "松了口气", "v": "What a relief!"}, {"k": "压力缓解", "v": "a sense of relief"}], "cn": "不可数名词", "trigger": "等到好消息、看到危险过去，长长地舒一口气的时候，第一时间想到：relief。", "phrase": false}, {"w": "security", "p": "si'kjuriti", "pos": "n.", "t": "安全；安全性；防护物；保安；可靠性；担保人；抵押品；保证金", "ex": "A warm hug from mum gives a little child a sense of security.", "ex_zh": "妈妈温暖的拥抱能给小孩子安全感。", "use": "日常口语和正式书面都常用；a sense of security 是固定搭配，表示「安全感」。", "scenes": [{"scene": "孩子第一次上幼儿园，哭着不肯进门，你蹲下来抱了抱他，他才慢慢松开手。", "tag": "家庭生活", "q": "What did your hug give your child on his first day at kindergarten?", "ex": "A warm hug from mum gives a little child a sense of security.", "ex_zh": "妈妈温暖的拥抱能给小孩子安全感。"}, {"scene": "晚上家里只有你和孩子，你把门锁好、灯打开，孩子安心地睡着了。", "tag": "家庭生活", "q": "What made your child sleep well at night when it was just the two of you at home?", "ex": "A locked door and a warm light give my child a sense of security.", "ex_zh": "锁好的门和暖暖的灯光给了孩子安全感。"}], "note": "security 本身是「安全」，a sense of security 是「安全感」；不要和 safe（安全的，形容词）混淆。", "patterns": [{"k": "孩子的安全感", "v": "a sense of security"}, {"k": "工作稳定", "v": "job security"}], "cn": "不可数名词", "trigger": "孩子紧紧挨着你、终于安心睡着的时候，第一时间想到：security。", "phrase": false}, {"w": "interaction", "p": ".intәr'ækʃәn", "pos": "n.", "t": "交互作用；交感", "ex": "Daily interaction with your child helps him learn to talk.", "ex_zh": "每天和孩子互动，有助于他学会说话。", "use": "日常口语和教育类文章都常用，中性；正式场合也常见，比 talk 更书面一点。", "scenes": [{"scene": "你每天晚上陪儿子搭积木、讲故事，他一边玩一边学说话，话越来越多。", "tag": "家庭生活", "q": "What helps your little son learn to talk?", "ex": "Daily interaction with your child helps him learn to talk.", "ex_zh": "每天和孩子互动，有助于他学会说话。"}, {"scene": "课堂上你让学生两人一组，用英语互相问问题，教室里一下子热闹起来。", "tag": "课堂日常", "q": "What happened when you asked the students to work in pairs and ask each other questions in English?", "ex": "Pair work creates more interaction in the classroom.", "ex_zh": "两人一组的小组活动能增加课堂上的互动。"}], "note": "interaction 常和 with / between 搭配；动词是 interact（互动），形容词是 interactive（互动的）。", "patterns": [{"k": "亲子互动", "v": "daily interaction with your child"}, {"k": "课堂互动", "v": "interaction between students"}], "cn": "可数 & 不可数：可数时指「一次互动/交流」；不可数时指「互动（行为）」", "trigger": "说到陪孩子玩、课堂上学生互相说话这种「你来我往」的时候，第一时间想到：interaction。", "phrase": false}, {"w": "rock", "p": "rɒk", "pos": "n.", "t": "岩石；岩礁；石头；基石；暗礁；摇动；摇滚乐", "ex": "She rocked the baby gently until he fell asleep.", "ex_zh": "她轻轻地摇着宝宝，直到他睡着。", "use": "日常口语高频词；rock a baby 是固定搭配，表示「轻摇哄睡」，也可以说摇椅、摇晃。", "scenes": [{"scene": "宝宝哭闹不睡，你抱起他，在房间里慢慢走着、轻轻晃着，他渐渐闭上了眼睛。", "tag": "家庭生活", "q": "What did you do to help the crying baby fall asleep?", "ex": "She rocked the baby gently until he fell asleep.", "ex_zh": "她轻轻地摇着宝宝，直到他睡着。"}, {"scene": "奶奶坐在老摇椅上，一边轻轻晃着，一边给孙子讲过去的故事。", "tag": "家庭生活", "q": "What was grandma doing in her old chair while she told stories?", "ex": "Grandma rocked slowly in her chair as she told stories.", "ex_zh": "奶奶坐在椅子上轻轻地摇着，一边讲故事。"}, {"scene": "风很大，窗外那棵小树被吹得左右摆动，你担心它会被吹断。", "tag": "家庭生活", "q": "What happened to the small tree outside your window in the strong wind?", "ex": "The strong wind rocked the small tree from side to side.", "ex_zh": "大风把窗外的小树吹得左右摇晃。"}], "note": "rock 作动词是「摇晃」，作名词是「岩石、摇滚乐」；rock the baby 是「轻摇哄睡」的固定说法。", "patterns": [{"k": "哄宝宝睡觉", "v": "rock the baby to sleep"}, {"k": "轻轻摇晃", "v": "rock the chair slowly"}], "cn": "", "trigger": "抱着宝宝轻轻晃、坐在摇椅上慢慢摇的时候，第一时间想到：rock。", "phrase": false}, {"w": "a sense of relief", "p": "", "pos": "短语", "t": "如释重负的感觉；宽慰感", "ex": "When the test was over, I felt a great sense of relief.", "ex_zh": "考试结束后，我感到如释重负。", "use": "日常口语和新闻报道都常用，语气自然；relief 前面常和 a sense of / a feeling of 搭配。", "scenes": [{"scene": "期末考试终于考完了，你走出考场，长长地舒了一口气，肩膀一下子松了下来。", "tag": "校园日常", "q": "How did you feel right after the exam was over?", "ex": "When the test was over, I felt a great sense of relief.", "ex_zh": "考试结束后，我感到如释重负。"}, {"scene": "孩子发烧一夜，你一夜没睡好，早上量体温，终于降下来了。", "tag": "家庭生活", "q": "What did you feel when you saw your child's temperature go down in the morning?", "ex": "Seeing the number go down gave me such a sense of relief.", "ex_zh": "看到体温降下来了，我心里一下子踏实了。"}], "note": "注意 relief 前面常加 a sense of / a feeling of；不要说 a relief feeling。", "patterns": [{"k": "考试/任务结束", "v": "I felt a great sense of relief."}, {"k": "坏消息解除", "v": "It was a huge sense of relief to hear the good news."}], "cn": "", "trigger": "考完试走出考场、听到好消息那一刻，长舒一口气的时候，第一时间想到：a sense of relief。", "phrase": true}, {"w": "be away from", "p": "", "pos": "短语", "t": "离开；不在（某地）", "ex": "My parents are away from home this weekend, so I have to cook for myself.", "ex_zh": "我爸妈这周末不在家，所以我得自己做饭。", "use": "日常口语高频短语，中性；既可以说人不在某地，也可以说某物离开某处。", "scenes": [{"scene": "周末爸妈出门了，家里只剩你一个人，冰箱里只有鸡蛋和面条。", "tag": "家庭生活", "q": "Where are your parents this weekend?", "ex": "My parents are away from home this weekend, so I have to cook for myself.", "ex_zh": "我爸妈这周末不在家，所以我得自己做饭。"}, {"scene": "你出差三天，家里的猫托给邻居照顾，邻居每天给你发小视频。", "tag": "家庭生活", "q": "What happened to your cat while you were not at home for three days?", "ex": "I was away from home for three days, so my neighbour looked after my cat.", "ex_zh": "我出差三天不在家，邻居帮我照顾猫。"}, {"scene": "你去外地出差一周，家里的花没人浇水。", "tag": "家庭生活", "q": "What happened to your plants after you spent a week in another city?", "ex": "I was away from home for a week, and my plants almost died.", "ex_zh": "我一周不在家，家里的花差点枯死了。"}], "note": "away from 后面跟地点；不要和 far from 混用，away from 强调「不在那儿」，far from 强调「距离远」。", "patterns": [{"k": "人不在家", "v": "She is away from home this week."}, {"k": "出差/旅行", "v": "He will be away from the office for two days."}], "cn": "", "trigger": "说到某人这几天不在家、不在办公室的时候，第一时间想到：be away from。", "phrase": true}, {"w": "undergo extensive training", "p": "", "pos": "短语", "t": "接受大量的培训；经过系统训练", "ex": "New teachers have to undergo extensive training before they start work.", "ex_zh": "新老师上岗前要接受大量的培训。", "use": "正式书面和新闻报道常用，语气正式；日常口语里更常说 get a lot of training。", "scenes": [{"scene": "新来的年轻老师第一学期不能单独上课，每天跟着老教师听课、备课、写教案。", "tag": "职场日常", "q": "What did the new teachers have to do before they could teach on their own?", "ex": "New teachers have to undergo extensive training before they start work.", "ex_zh": "新老师上岗前要接受大量的培训。"}, {"scene": "医院新招了一批护士，上岗前先学急救、练操作、跟班实习了整整两个月。", "tag": "职场日常", "q": "What happened before the new nurses were allowed to work in the hospital?", "ex": "The new nurses underwent extensive training before they started work.", "ex_zh": "新护士上岗前接受了大量的培训。"}], "note": "undergo 是正式动词，后面常跟 training / surgery / a change；口语里少用。", "patterns": [{"k": "上岗前培训", "v": "They underwent extensive training before starting work."}, {"k": "掌握新技能", "v": "She underwent months of training to become a pilot."}], "cn": "", "trigger": "聊到某人上岗前那段又长又系统的培训时，第一时间想到：undergo extensive training。", "phrase": true}, {"w": "reduce stress", "p": "", "pos": "短语", "t": "减轻压力；减压", "ex": "A short walk after lunch really helps me reduce stress.", "ex_zh": "午饭后散一小会儿步，真的能帮我减压。", "use": "日常口语和健康类文章都常用，中性；正式场合也可用，比 relax 更具体。", "scenes": [{"scene": "连续上了三节课，你觉得脑子发胀，趁课间去操场走了两圈，回来轻松多了。", "tag": "课堂日常", "q": "What did you do during the break to feel better after three lessons in a row?", "ex": "A short walk between lessons helps me reduce stress.", "ex_zh": "课间散一小会儿步，能帮我减压。"}, {"scene": "孩子晚上睡不着，翻来覆去，你给他轻轻哼了首歌，他慢慢安静下来。", "tag": "家庭生活", "q": "What happened to your child after you sang him a soft song at bedtime?", "ex": "Singing a soft song helps reduce stress before bedtime.", "ex_zh": "睡前哼一首轻柔的歌，有助于减压。"}, {"scene": "周末你约了朋友去公园野餐，晒晒太阳、聊聊天，整个人都放松了。", "tag": "家庭生活", "q": "How did you feel after a relaxing weekend picnic with your friends?", "ex": "Spending time with friends really helps me reduce stress.", "ex_zh": "和朋友待在一起，真的很能帮我减压。"}], "note": "reduce 后面常跟 stress / pressure / pain；不要说 reduce down，reduce 本身就是「减少」。", "patterns": [{"k": "运动减压", "v": "Running helps me reduce stress."}, {"k": "音乐减压", "v": "Listening to music can reduce stress."}], "cn": "", "trigger": "觉得累了、紧绷了，去散步、听歌、见朋友之后松了一口气的时候，第一时间想到：reduce stress。", "phrase": true}, {"w": "all the time", "p": "", "pos": "短语", "t": "一直；总是", "ex": "My son asks me questions all the time — he is so curious!", "ex_zh": "我儿子总是不停地问我问题——他太好奇了！", "use": "日常口语高频短语，语气随意；书面语里少用，正式场合可用 always 代替。", "scenes": [{"scene": "三岁的儿子一整天嘴不停：这是什么？为什么？妈妈你看！", "tag": "家庭生活", "q": "What does your little son do during the whole day?", "ex": "My son asks me questions all the time — he is so curious!", "ex_zh": "我儿子总是不停地问我问题——他太好奇了！"}, {"scene": "你家楼下的小狗一听到动静就叫，邻居开玩笑说它是个小喇叭。", "tag": "家庭生活", "q": "What does the little dog downstairs do when it hears any sound?", "ex": "The little dog barks all the time when it hears a sound.", "ex_zh": "楼下的小狗一听到动静就叫个不停。"}], "note": "all the time 意思是「一直、总是」，不要和 all time（不对）混淆；常放在句尾。", "patterns": [{"k": "孩子总问问题", "v": "He asks questions all the time."}, {"k": "习惯性动作", "v": "She checks her phone all the time."}], "cn": "", "trigger": "说到某人总是不停地做同一件事的时候，第一时间想到：all the time。", "phrase": true}];
+let fcDeck=[], fcTotal=0;
+/* fcMode: 'en2zh' = see English, recall Chinese (recognition);
+   'zh2en' = see Chinese, say the English (production) */
+let fcMode='zh2en';
+try{fcMode=localStorage.getItem('fcMode2')||'zh2en';}catch(e){}
+const fccard=document.getElementById('fccard');
+function fcShuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t}return a}
+function fcStart(){
+  fcDeck=fcShuffle(FC.map((c,i)=>i));
+  fcTotal=fcDeck.length;
+  const d=document.getElementById('fcdone'); d.setAttribute('hidden','');
+  fccard.style.display=''; document.getElementById('fcctl').style.display='';
+  fcShow();
+}
+function fcShow(){
+  fccard.classList.remove('flipped');
+  const c=FC[fcDeck[0]];
+  const pp=[]; if(c.p)pp.push('/'+c.p+'/'); if(c.pos)pp.push(c.pos);
+  if(fcMode==='zh2en'){
+    /* production mode: see Chinese, recall the English */
+    document.getElementById('fcw').textContent=c.t;
+    document.getElementById('fcp').textContent=c.pos||'';
+    document.getElementById('fct').textContent=c.w;
+  }else{
+    document.getElementById('fcw').textContent=c.w;
+    document.getElementById('fcp').textContent=c.p?'/'+c.p+'/':'';
+    document.getElementById('fct').textContent=c.t;
+  }
+  document.getElementById('fcpp').textContent=pp.join(' ');
+  const fccnEl=document.getElementById('fccn');
+  if(c.cn){fccnEl.textContent=c.cn;fccnEl.style.display='block'}else{fccnEl.textContent='';fccnEl.style.display='none'}
+  document.getElementById('fcgloss').textContent=(fcMode==='zh2en')?(c.zh||c.t||''):'';
+  document.getElementById('fcex').textContent=c.ex?('e.g. '+c.ex):'';
+  document.getElementById('fcexzh').textContent=c.ex_zh||'';
+  document.getElementById('fcuse').textContent=c.use?('💡 场合：'+c.use):'';
+  /* Situation Activation Cards: in zh2en mode the front shows ONLY
+     life scenes + a guiding question (no gloss, no target word, and
+     scene text/questions never contain the target word) so the learner
+     must retrieve the word and say a full sentence before flipping.
+     The back then gives the word, one model sentence per scene, usage
+     patterns, a memory trigger and a caution. Scene-less cards keep
+     the classic layout. */
+  const sc=c.scenes||[];
+  const inner=fccard.querySelector('.fcinner');
+  const fr=fccard.querySelector('.fcfront'), bk=fccard.querySelector('.fcback');
+  const tall=sc.length>0;
+  inner.classList.remove('t2','t3');
+  if(tall) inner.classList.add(sc.length>=3?'t3':'t2');
+  document.getElementById('fcw').classList.toggle('small',tall&&fcMode==='zh2en');
+  fr.classList.toggle('tall',tall);
+  bk.classList.toggle('tall',tall);
+  const fs=document.getElementById('fcscenes');
+  if(tall&&fcMode==='zh2en'){
+    document.getElementById('fcw').textContent='🎬 情景激活卡';
+    document.getElementById('fcp').textContent='卡片正面 · 先回忆，不看答案';
+    fs.innerHTML=sc.map((s,i)=>'<div class="fcsc1"><span class="stag">情景 '+(i+1)
+      +(s.tag?' · '+esc(s.tag):'')+'</span><br>'+esc(s.scene)
+      +'<span class="sqq">'+esc(s.q)+'</span></div>').join('')
+      +'<div class="fcfoot">目标词汇：<b>＿＿＿＿</b><br>先自己说出完整句子，再翻到背面。</div>';
+    fs.style.display='';
+  }else{ fs.innerHTML=''; fs.style.display='none'; }
+  const exEl=document.getElementById('fcex'), exzEl=document.getElementById('fcexzh'),
+        useEl=document.getElementById('fcuse');
+  const bs=document.getElementById('fcscb');
+  if(tall){
+    exEl.style.display='none'; exzEl.style.display='none'; useEl.style.display='none';
+    bs.innerHTML='<div class="fcsc-t" style="color:#047857">🎬 场景范句（对照你刚才说的句子）</div>'
+      +sc.map((s,i)=>'<div class="fcsc1"><span class="stag" style="background:#d1fae5;color:#065f46">情景 '+(i+1)+'</span><br><span class="sex">'+esc(s.ex)+'</span>'
+      +'<span class="sezh">'+esc(s.ex_zh)+'</span></div>').join('');
+    bs.style.display='';
+  }else{
+    exEl.style.display=''; exzEl.style.display=''; useEl.style.display='';
+    bs.innerHTML=''; bs.style.display='none';
+  }
+  const pt=document.getElementById('fcpat');
+  if(tall&&(c.patterns||[]).length){
+    pt.innerHTML='<div class="fcsc-t" style="color:#047857">🧭 使用场景</div>'
+      +c.patterns.map(p=>'<div class="fcpat1">• <b>'+esc(p.k)+'</b>：'+esc(p.v)+'</div>').join('');
+    pt.style.display='';
+  }else{ pt.innerHTML=''; pt.style.display='none'; }
+  const tg=document.getElementById('fctrig');
+  if(tall&&c.trigger){ tg.innerHTML='<b>🎯 记忆触发点</b><br>'+esc(c.trigger); tg.style.display=''; }
+  else{ tg.innerHTML=''; tg.style.display='none'; }
+  const nt=document.getElementById('fcnote');
+  if(c.note){ nt.textContent='⚠️ 注意：'+c.note; nt.style.display=''; }
+  else{ nt.textContent=''; nt.style.display='none'; }
+  document.getElementById('fcprog').textContent=
+    (fcTotal-fcDeck.length+1)+' / '+fcTotal+' · \u5269\u4F59 '+fcDeck.length;
+}
+function fcNext(known){
+  const cur=fcDeck.shift();
+  if(!known) fcDeck.push(cur);
+  if(!fcDeck.length){
+    fccard.style.display='none'; document.getElementById('fcctl').style.display='none';
+    const d=document.getElementById('fcdone'); d.removeAttribute('hidden');
+    d.querySelector('.fdmsg').textContent='\uD83C\uDF89 \u672C\u8F6E\u5B8C\u6210\uFF01\u5171 '+fcTotal+' \u4E2A\u5355\u8bcd/\u77ed\u8bed';
+    return;
+  }
+  fcShow();
+}
+if(fccard && FC.length){
+  fccard.addEventListener('click',e=>{
+    if(e.target.closest('#fcspk'))return;
+    fccard.classList.toggle('flipped');
+  });
+  document.getElementById('fcspk').addEventListener('click',e=>{e.stopPropagation();speak(FC[fcDeck[0]].w)});
+  document.getElementById('fcYes').addEventListener('click',()=>fcNext(true));
+  document.getElementById('fcNo').addEventListener('click',()=>fcNext(false));
+  document.getElementById('fcrestart').addEventListener('click',fcStart);
+  const fcmodeBtn=document.getElementById('fcmode');
+  const fcsub=document.getElementById('fcsub');
+  function fcRenderMode(){
+    const zh2en = fcMode==='zh2en';
+    fcmodeBtn.textContent = zh2en ? '\uD83D\uDD01 \u5207\u5230\u82F1\u2192\u6C49' : '\uD83D\uDD01 \u5207\u5230\u6C49\u2192\u82F1';
+    fcsub.childNodes[0].textContent = zh2en
+      ? '\u770B\u4E2D\u6587\u8BF4\u82F1\u6587\uFF0C\u70B9\u5361\u7247\u7FFB\u9762\u6838\u5BF9\uFF1B'
+      : '\u70B9\u5361\u7247\u7FFB\u9762\u770B\u91CA\u4E49\uFF1B';
+  }
+  if(fcmodeBtn){
+    fcRenderMode();
+    fcmodeBtn.addEventListener('click',()=>{
+      fcMode = fcMode==='en2zh' ? 'zh2en' : 'en2zh';
+      try{localStorage.setItem('fcMode2',fcMode);}catch(e){}
+      fcRenderMode(); fcStart();
+    });
+  }
+  fcStart();
+}
+/* ---- quiz: semantic cloze ---- */
+document.querySelectorAll('.quiz').forEach(function(qz){
+  const qs=qz.querySelectorAll('.q'); let done=0, right=0;
+  const scoreEl=qz.querySelector('.qscore');
+  qs.forEach(function(q){
+    const ans=+q.dataset.ans;
+    q.querySelectorAll('.qo').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        if(q.dataset.done)return; q.dataset.done='1';
+        const pick=+btn.dataset.i, opts=q.querySelectorAll('.qo');
+        opts[ans].classList.add('ok');
+        if(pick===ans)right++; else btn.classList.add('bad');
+        q.querySelector('.qexp').hidden=false;
+        done++;
+        scoreEl.textContent = done===qs.length
+          ? ('本轮得分：'+right+' / '+qs.length+(right===qs.length?' \uD83C\uDF89 全对！':'，继续加油'))
+          : ('已答 '+done+' / '+qs.length+'，答对 '+right+' 题');
+      });
+    });
+  });
+});
+/* ---- trans: CN->EN reveal ---- */
+document.querySelectorAll('.tshow').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    const ans=btn.parentElement.querySelector('.tans');
+    ans.hidden=!ans.hidden;
+    btn.textContent=ans.hidden?'\u663E\u793A\u7B54\u6848':'\u6536\u8D77\u7B54\u6848';
+  });
+});
+/* ---- voice mode chip: reflect persisted choice on load ---- */
+try{
+  const vm0=document.getElementById('voiceMode');
+  if(vm0&&useNetVoice)vm0.textContent='\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC';
+}catch(e){}
+/* ---- speed timer: show historical best on load ---- */
+try{
+  const hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');
+  if(hist.length){
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    document.querySelectorAll('.speed-res').forEach(function(r){
+      r.textContent='\u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+    });
+  }
+}catch(e){}
+</script>
+</body></html>
