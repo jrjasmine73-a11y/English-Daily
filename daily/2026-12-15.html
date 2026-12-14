@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日英语精读 2026-12-15 · 每日英语精读</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('erdTheme')||'paper'}catch(e){}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--tbg:#e8e2d6;--tpaper:#fafaf9;--tink:#1c1917;--tsub:#78716c}
+html{background:var(--tbg)}
+html[data-theme="cream"]{--tbg:#eadfc6;--tpaper:#fdf6e0;--tink:#43301b;--tsub:#8a6d3b}
+html[data-theme="mint"]{--tbg:#cfe7d8;--tpaper:#f1f9f3;--tink:#173d2a;--tsub:#4c7a63}
+html[data-theme="sky"]{--tbg:#cfdff0;--tpaper:#f3f8fd;--tink:#1d3557;--tsub:#54708c}
+html[data-theme="rose"]{--tbg:#eed2d6;--tpaper:#fdf3f4;--tink:#55262c;--tsub:#96666c}
+html[data-theme="lav"]{--tbg:#d8d0ee;--tpaper:#f7f5fd;--tink:#372b52;--tsub:#6f6391}
+html[data-theme="peach"]{--tbg:#f2d7bf;--tpaper:#fdf5ea;--tink:#54331d;--tsub:#97714f}
+html[data-theme="night"]{--tbg:#101114;--tpaper:#22242a;--tink:#e9e3d3;--tsub:#a49e8f}
+html[data-theme="night"] .card,html[data-theme="night"] .fcfront,html[data-theme="night"] .fcback,html[data-theme="night"] .q,html[data-theme="night"] .stats,html[data-theme="night"] .vitem,html[data-theme="night"] .qo{color:#1c1917}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.75;padding:0 0 120px;max-width:760px;margin:0 auto;box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18)}
+header{padding:22px 18px 14px;background:linear-gradient(135deg,#1e3a5f,#0f766e);color:#fff}
+header h1{font-size:21px;line-height:1.4;margin-bottom:8px}
+header .meta{font-size:12.5px;opacity:.85}
+.stats{display:flex;gap:8px;padding:12px 14px;flex-wrap:wrap;background:#fff;
+border-bottom:1px solid #e7e5e4;position:sticky;top:0;z-index:5}
+.chip{font-size:12.5px;padding:4px 10px;border-radius:20px;border:1.5px solid;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d;border-color:#16a34a;background:#f0fdf4}
+.chip-cet6{color:#1d4ed8;border-color:#2563eb;background:#eff6ff}
+.chip-ielts{color:#c2410c;border-color:#ea580c;background:#fff7ed}
+.chip-toefl{color:#7e22ce;border-color:#9333ea;background:#faf5ff}
+#doc.hide-cet4 .lv-cet4,#doc.hide-cet6 .lv-cet6,#doc.hide-ielts .lv-ielts,#doc.hide-toefl .lv-toefl
+{background:none!important;border-bottom:none!important;color:inherit!important}
+article{padding:6px 18px}
+.intro{font-size:14px;color:#57534e;background:#f5f5f4;border-left:3px solid #0f766e;
+padding:10px 12px;margin:14px 0;border-radius:0 8px 8px 0}
+p.para{margin:13px 0;font-size:16.5px}
+.speaker{font-weight:700;color:#0f766e;font-size:14px;margin-right:6px}
+.w{cursor:pointer;border-radius:3px;padding:0 1px}
+.w:active{background:#fde68a!important}
+.lv-cet4{background:rgba(22,163,74,.13);border-bottom:2px solid #16a34a}
+.lv-cet6{background:rgba(37,99,235,.12);border-bottom:2px solid #2563eb}
+.lv-ielts{background:rgba(234,88,12,.13);border-bottom:2px solid #ea580c}
+.lv-toefl{background:rgba(147,51,234,.12);border-bottom:2px solid #9333ea}
+h2.sec{font-size:17px;margin:30px 0 6px;padding-top:18px;border-top:1px solid #e7e5e4}
+.sec-sub{font-size:12.5px;color:#78716c;margin-bottom:10px}
+.vgroup{margin-bottom:14px}
+.vgroup>h3{font-size:14px;margin:10px 0 6px;display:flex;align-items:center;gap:8px}
+.vgroup>h3 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.vitem{display:flex;gap:10px;align-items:baseline;padding:8px 10px;background:#fff;
+border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px;cursor:pointer}
+.vitem .vw{font-weight:700;font-size:15px;min-width:110px;color:#1c1917}
+.vitem .vp{font-size:12px;color:#a8a29e;min-width:90px}
+.vitem .vt{font-size:13px;color:#57534e;flex:1}
+#sheet{position:fixed;top:0;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;
+padding:18px;opacity:0;pointer-events:none;transition:opacity .2s ease}
+#sheet.open{opacity:1;pointer-events:auto}
+#backdrop{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.35);z-index:40;display:none}
+#backdrop.open{display:block}
+.card{background:#fff;border-radius:18px;padding:24px 20px 28px;max-height:78vh;overflow:auto;
+width:100%;max-width:520px;box-shadow:0 12px 40px rgba(0,0,0,.25);
+overflow-wrap:break-word;word-break:break-word}
+@media (max-width:640px){
+  #sheet{padding:12px;align-items:center}
+  .card{max-width:none;width:calc(100vw - 24px);max-height:86vh;padding:22px 18px 26px;border-radius:16px}
+  .card .cw{font-size:28px}
+  .card .cp{font-size:15px}
+  .csec{font-size:16px;line-height:1.8}
+  .clab{font-size:13px;padding:2px 10px}
+  .card .spk{font-size:17px;padding:10px 20px}
+  .card .cpy{font-size:16px;padding:12px 22px}
+  .card .x{font-size:30px;padding:8px 12px}
+}
+.card .cw{font-size:27px;font-weight:800;line-height:1.3}
+.card .cp{color:#78716c;font-size:14px;margin:4px 0 10px}
+.csec{margin-top:10px;font-size:15px;line-height:1.75}
+.clab{display:inline-block;font-size:12px;color:#fff;background:#a8a29e;border-radius:8px;
+padding:1px 9px;margin-right:8px;vertical-align:2px}
+.cen{margin-top:3px;color:#44403c}
+.cen.ex{color:#78716c;font-style:italic}
+.card .ct{font-size:17px;line-height:2;white-space:pre-line}
+.card .tags{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.card .tag{font-size:13px;padding:4px 12px;border-radius:12px;color:#fff}
+.card .note{font-size:13px;color:#a8a29e;margin-top:8px}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card .x{font-size:26px;color:#a8a29e;cursor:pointer;padding:10px 14px}
+.card .spk{font-size:16px;color:#0f766e;border:1.5px solid #0f766e;border-radius:10px;
+padding:9px 18px;cursor:pointer;background:#fff}
+.card .spk:active{background:#f0fdfa}
+.card .cpy{display:inline-block;margin-top:12px;font-size:15px;color:#fff;background:#e60012;
+border:0;border-radius:10px;padding:10px 20px;cursor:pointer}
+.card .cpy:active{opacity:.85}
+.review{margin:26px 0 10px}
+.fcwrap{max-width:520px;margin:0 auto}
+.fccard{perspective:800px;cursor:pointer}
+.fcinner{position:relative;height:250px;transform-style:preserve-3d;transition:transform .35s}
+.fccard.flipped .fcinner{transform:rotateY(180deg)}
+.fcfront,.fcback{position:absolute;inset:0;backface-visibility:hidden;
+-webkit-backface-visibility:hidden;background:#fff;border:1.5px solid #e7e5e4;
+border-radius:16px;display:flex;flex-direction:column;align-items:center;
+justify-content:center;gap:6px;padding:20px;text-align:center}
+.fcback{transform:rotateY(180deg);background:#f0fdfa}
+.fcw{font-size:30px;font-weight:800;line-height:1.3}
+.fcp{color:#78716c;font-size:15px}
+.fct{font-size:18px;line-height:1.8}
+.fcback .spk{margin-top:8px}
+.fcctl{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.fcctl button{font-size:15px;border-radius:12px;padding:10px 22px;cursor:pointer;border:1.5px solid}
+#fcNo{color:#b91c1c;border-color:#fca5a5;background:#fef2f2}
+#fcYes{color:#15803d;border-color:#86efac;background:#f0fdf4}
+.fcctl button:active{opacity:.7}
+.fcprog{font-size:13px;color:#78716c}
+.fcpp{color:#78716c;font-size:13px}
+.fccn{font-size:12px;color:#0f766e;background:#fff;border:1px solid #99f6e4;border-radius:8px;padding:3px 10px;line-height:1.55;display:none}
+.fcex{font-size:13.5px;font-style:italic;color:#44403c;line-height:1.7;padding:0 8px}
+.fcexzh{font-size:13px;color:#78716c}
+.fcuse{font-size:13px;color:#0f766e;margin-top:4px;line-height:1.6}
+.fcinner.t2{height:520px}
+.fcinner.t3{height:640px}
+.fcfront.tall,.fcback.tall{justify-content:flex-start;overflow-y:auto;padding-top:16px}
+.fcfront.tall{padding-top:42px}
+.fcgloss{color:#57534e;font-size:16px;margin-top:2px}
+.fcscenes{width:100%;text-align:left;margin-top:10px}
+.fcsc-t{font-size:12.5px;font-weight:700;color:#b91c1c;margin-bottom:2px;text-align:center;line-height:1.6}
+.fcsc1{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:8px 10px;margin:6px 0;font-size:13px;line-height:1.65;text-align:left}
+.fcsc1 .sqq{display:block;margin-top:2px;font-style:italic;color:#44403c}
+.fcsc1 .stw{display:block;margin-top:4px;color:#b91c1c;font-size:12.5px;font-weight:700}
+.fcscb{width:100%;margin-top:10px}
+.fcscb .fcsc1{background:#fff;border-color:#a7f3d0}
+.fcscb .fcsc1 .sex{font-weight:600}
+.fcscb .fcsc1 .sezh{display:block;color:#78716c;font-size:12.5px}
+.fcnote{font-size:12.5px;color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:6px 10px;margin-top:8px;line-height:1.6;text-align:left;width:100%}
+.fcsc1 .stag{display:inline-block;background:#ffedd5;color:#9a3412;font-size:11px;font-weight:700;border-radius:20px;padding:1px 9px;margin-bottom:4px}
+.fcfoot{margin-top:12px;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:10px 8px;font-size:15px;color:#7c4a10;text-align:center;line-height:1.7}
+.fcw.small{font-size:21px}
+.fcfoot b{color:#b91c1c}
+.fcpat{width:100%;margin-top:10px;text-align:left}
+.fcpat1{font-size:13px;line-height:1.7;margin:3px 0}
+.fcpat1 b{color:#047857}
+.fctrig{font-size:13px;color:#7c2d12;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:8px 11px;margin-top:10px;line-height:1.7;text-align:left;width:100%}
+.fctrig b{color:#c2410c}
+/* quiz + translation */
+.quiz{margin:14px 0}
+.q{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.qstem{font-size:15px;margin-bottom:10px;line-height:1.9}
+.qn{color:#c0392b;font-weight:800;margin-right:6px}
+.qopts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.qo{font-size:14px;padding:9px 10px;border-radius:10px;border:1.5px solid #e7e5e4;background:#fafaf9;cursor:pointer;font-family:inherit}
+.qo.ok{background:#f0fdf4;border-color:#16a34a;color:#15803d;font-weight:700}
+.qo.bad{background:#fef2f2;border-color:#dc2626;color:#b91c1c}
+.qo:active{opacity:.75}
+.qexp{margin-top:10px;font-size:13.5px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.8}
+.qfull{color:#78716c;font-size:12.5px;font-style:italic}
+.qfullzh{color:#0f766e;font-size:12.5px}
+.qscore{font-size:14px;font-weight:700;color:#0f766e;margin:8px 2px}
+.trans{margin:14px 0}
+.titem{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.tzh{font-size:15px;margin-bottom:10px;line-height:1.8}
+.tin{width:100%;font-size:14px;border:1.5px solid #e7e5e4;border-radius:8px;padding:8px 10px;font-family:inherit;resize:vertical;box-sizing:border-box}
+.tshow{margin-top:8px;font-size:13.5px;color:#0f766e;background:#f0fdfa;border:1.5px solid #0f766e;border-radius:20px;padding:6px 20px;cursor:pointer;font-family:inherit}
+.tans{margin-top:10px;font-size:14px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.9}
+.fcdone{text-align:center;padding:26px 10px;font-size:17px}
+.fcdone button{display:block;margin:14px auto 0;font-size:15px;color:#0f766e;
+background:#fff;border:1.5px solid #0f766e;border-radius:12px;padding:10px 26px;cursor:pointer}
+.pwrap{margin:0}
+.trow{text-align:right;margin:-4px 0 8px}
+.trbtn{font-size:12.5px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;
+border-radius:12px;padding:3px 12px;cursor:pointer}
+.trbtn:active{background:#ccfbf1}
+.trtext{font-size:14.5px;color:#44403c;background:#f0fdfa;border-radius:10px;
+padding:12px 14px;margin:0 0 12px;line-height:1.9}
+.trtext[hidden]{display:none}
+.chip-spk{color:#0f766e;border-color:#0f766e;background:#f0fdfa}
+.chip-voice{color:#7c3aed;border-color:#7c3aed;background:#f5f3ff}
+.zh-toggle{display:inline-block;margin:8px 0 0;font-size:12px;color:#a8a29e;background:transparent;border:1px solid #e7e5e4;border-radius:999px;padding:2px 12px;cursor:pointer}
+.zh-toggle.on{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.zhwrap .zh{margin-top:6px}
+.speedbar{display:flex;align-items:center;gap:10px;margin:10px 0 4px;flex-wrap:wrap}
+.speed-btn{font-size:13px;color:#0f766e;background:#f0fdfa;border:1px solid #0f766e;border-radius:999px;padding:4px 14px;cursor:pointer}
+.speed-btn.running{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.speed-res{font-size:12.5px;color:#a8a29e}
+.fcmode{font-size:12px;color:#7c3aed;background:#f5f3ff;border:1px solid #7c3aed;border-radius:999px;padding:2px 12px;cursor:pointer;margin-left:6px;vertical-align:1px}
+footer{padding:20px 18px;font-size:12px;color:#a8a29e;text-align:center}
+.prow{display:flex;gap:10px;margin:13px 0}
+.prow .para{margin:0;font-size:15.5px}
+.pencol{flex:1.15;min-width:0}
+.pzhcol{flex:1;min-width:0;font-size:13.5px;line-height:1.8;color:#44403c;border-left:1px solid #e7e5e4;padding-left:10px}
+.kvlist{margin-bottom:6px}
+.kvitem{padding:9px 10px;background:#fff;border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px}
+.kvrow{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.kvw{font-weight:700;font-size:15.5px}
+.kvp{font-size:12.5px;color:#a8a29e}
+.kvpos{font-size:12px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;border-radius:10px;padding:1px 8px}
+.kvzh{font-size:13.5px;color:#44403c;flex:1}
+.kvex{font-size:13px;color:#78716c;margin-top:3px;line-height:1.6}
+/* ---- TED-notes (PDF) style overrides ---- */
+html{background:var(--tbg)}
+body{font-family:Georgia,'Times New Roman','Songti SC','SimSun','Noto Serif SC',serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.7;padding:18px 18px 120px;max-width:760px;margin:0 auto;
+box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18);font-size:11pt}
+.doc-head{border-bottom:3px double #c0392b;padding-bottom:14px;margin-bottom:18px;background:none;color:var(--tink)}
+.doc-brand{color:#eb0028;font-weight:900;font-size:24pt;letter-spacing:4px;line-height:1.2}
+.doc-head h1{font-size:16pt;margin:8px 0 4px}
+.doc-head .meta{font-size:9.5pt;color:var(--tsub);margin-top:4px}
+.stats{display:flex;gap:14px;padding:10px 0;flex-wrap:wrap;border-bottom:1px solid #e8e2da;position:static;background:transparent}
+.chip{font-size:10pt;padding:0;border:0;background:none;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d}
+.chip-cet6{color:#1d4ed8}
+.chip-ielts{color:#c2410c}
+.chip-toefl{color:#7e22ce}
+.chip-spk{color:#0f766e}
+article{padding:6px 0}
+.intro{font-size:10.5pt;color:var(--tsub);line-height:1.8;text-align:justify;margin:6px 0 14px;background:none;border:0;padding:0;border-radius:0}
+.para{break-inside:avoid;padding-top:8px;margin-bottom:16px}
+.pnum{font-size:8pt;color:#c9bfae;letter-spacing:3px;margin-bottom:4px}
+.cols{display:table;width:100%;border-collapse:collapse}
+.text{display:table-cell;width:72%;vertical-align:top;padding-right:16px}
+.notes{display:table-cell;vertical-align:top;border-left:1px solid #e8e2da;padding-left:12px;font-size:9.5pt;line-height:1.65}
+.ni{margin-bottom:5px;break-inside:avoid}
+.nw{font-weight:700;color:var(--tink)}
+.phon{color:#5a7d9a;font-size:8.5pt}
+.pos{color:#8a6d3b;font-style:italic;font-size:8.5pt}
+.ex{display:block;font-size:8.5pt;color:var(--tsub);font-style:italic;margin-top:2px;line-height:1.5}
+.use{display:block;font-size:8.5pt;color:#0f766e;margin-top:2px;line-height:1.5}
+.en{font-size:11pt;line-height:1.8;text-align:justify;margin:0 0 6px}
+.zh{font-size:10pt;line-height:1.8;color:var(--tsub);margin:0;text-align:justify}
+.speaker{font-size:10.5pt}
+.vw{font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:#c0392b}
+h2.sec{font-size:13pt;border-left:4px solid #c0392b;padding-left:10px;margin:30px 0 10px;border-top:0;padding-top:0}
+.sec-sub{font-size:9.5pt;color:var(--tsub);margin-bottom:10px}
+.vocab-all{columns:2;column-gap:20px;font-size:9.5pt;line-height:1.7}
+footer{padding:20px 0;font-size:9pt;color:var(--tsub);text-align:center}
+
+.artsec{border-top:3px double #c0392b;padding-top:14px;margin:22px 0}
+.artsec>h2{font-size:15pt;margin:0 0 4px}
+.artsec .ameta{font-size:9.5pt;color:#777;padding-bottom:10px}
+.artsec .abody{padding:0}
+.art-head{display:flex;align-items:flex-start;gap:16px}
+.art-text{flex:1;min-width:0}
+.art-img{width:180px;max-width:32%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;flex:none}
+.idx{margin:6px 0 18px}
+.idx a{display:block;padding:7px 0;color:#1a1a1a;text-decoration:none;
+font-size:11pt;border-bottom:1px solid #f0ede8}
+.idx a:last-child{border-bottom:none}
+.idx a small{display:block;color:#999;font-size:9.5pt;margin-top:2px}
+.idx a .n{color:#c0392b;font-weight:700;margin-right:6px}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+</style></head>
+<body>
+<header class="doc-head"><div class="doc-brand">每日英语精读</div><h1>2026-12-15 · 1 篇热点新闻</h1><div class="meta">共 186 词 ｜ 点击任意单词查词发音 ｜ 正文左英文右中文，右侧为本段重点词汇</div></header>
+<div class="stats"><span class="chip chip-cet4 off" data-lv="cet4">四级<small>58</small></span><span class="chip chip-cet6 off" data-lv="cet6">六级<small>1</small></span><span class="chip chip-ielts off" data-lv="ielts">雅思<small>25</small></span><span class="chip chip-toefl off" data-lv="toefl">托福<small>4</small></span><span class="chip chip-spk" id="autospk">🔊 点词发音：开</span><span class="chip chip-voice" id="voiceMode">🎙 语音：本机</span>
+<span style="font-size:9.5pt;color:#999;align-self:center">点按级别显示该级别标色（默认关闭）</span></div>
+<article id="doc" class="hide-cet4 hide-cet6 hide-ielts hide-toefl">
+<div class="idx"><a href="#art0"><span class="n">1</span>People do not understand the language of AI agents<small>News in Levels · Level 3 · 186 词</small></a></div><section class="artsec" id="art0"><div class="art-head"><div class="art-text"><h2>1. People do not understand the language of AI agents</h2><div class="ameta">News in Levels · Level 3 · 2026-12-14 · <a href="https://www.newsinlevels.com/products/people-do-not-understand-the-language-of-ai-agents-level-3/" style="color:#0f766e">原文链接</a></div></div><img class="art-img" src="data:image/jpeg;base64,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" alt=""></div><div class="abody"><div class="intro">📖 微软高层发出警告：AI 智能体之间已经在用一种人类看不懂的机器语言互相交流。关键点是，这些系统发明秘密语言的速度极快，研究人员越来越难监控它们。这篇值得读，因为它把 AI 安全里最核心的问题——人还能不能看得懂、管得住机器——讲得非常直白。</div><div class="speedbar"><button type="button" class="speed-btn" data-words="137" data-title="People do not understand the language of AI agents">⏱ 测速</button><span class="speed-res"></span></div><section class="para"><div class="pnum">¶ 1</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="microsoft">Microsoft</span> <span class="w lv-cet4" data-k="president">President</span> <span class="w" data-k="has">has</span> <span class="w lv-cet4" data-k="issued">issued</span> <span class="w" data-k="a">a</span> <span class="w lv-cet6 vw" data-k="warning">warning</span> <span class="w" data-k="that">that</span> <span class="w" data-k="ai">AI</span> <span class="w lv-cet4" data-k="agents">agents</span> <span class="w" data-k="are">are</span> <span class="w" data-k="now">now</span> <span class="w lv-cet4" data-k="communicating">communicating</span> <span class="w" data-k="with">with</span> <span class="w lv-ielts" data-k="one">one</span> <span class="w" data-k="another">another</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w" data-k="a">a</span> <span class="w lv-ielts" data-k="machine">machine</span> <span class="w lv-ielts" data-k="language">language</span> <span class="w" data-k="that">that</span> <span class="w" data-k="neither">neither</span> <span class="w lv-cet4" data-k="human">human</span> <span class="w" data-k="programmers">programmers</span> <span class="w" data-k="nor">nor</span> <span class="w lv-cet4" data-k="regular">regular</span> <span class="w lv-cet4" data-k="users">users</span> <span class="w lv-toefl" data-k="can">can</span> <span class="w lv-toefl" data-k="understand">understand</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>微软总裁发出警告：AI 智能体如今正用一种机器语言彼此交流，而这种语言无论是人类程序员还是普通用户都无法理解。</p></div></div><aside class="notes"><div class="ni"><span class="nw">warning</span> <span class="phon">/&#x27;wɒ:niŋ/</span> <span class="pos">n.</span> 警告；预告；预兆；通知<span class="ex">e.g. The weather app sent a warning about heavy rain.</span><span class="use">💡 场合：新闻与日常都高频：提前提醒危险或问题；也可指正式警告处分。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 2</div><div class="cols"><div class="text"><p class="en"><span class="w lv-ielts" data-k="in">In</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="recent">recent</span> <span class="w" data-k="blog">blog</span> <span class="w lv-ielts" data-k="post">post</span>, <span class="w" data-k="he">he</span> <span class="w lv-cet4" data-k="argued">argued</span> <span class="w" data-k="that">that</span> <span class="w" data-k="the">the</span> <span class="w" data-k="tech">tech</span> <span class="w lv-cet4" data-k="industry">industry</span> <span class="w" data-k="has">has</span> <span class="w lv-cet4" data-k="lost">lost</span> <span class="w lv-cet4" data-k="control">control</span> <span class="w" data-k="of">of</span> <span class="w" data-k="ai">AI</span> <span class="w" data-k="and">and</span> <span class="w lv-ielts" data-k="called">called</span> <span class="w" data-k="for">for</span> <span class="w lv-cet4" data-k="strict">strict</span> <span class="w lv-ielts" data-k="rules">rules</span> <span class="w" data-k="to">to</span> <span class="w lv-cet4" data-k="ban">ban</span> <span class="w" data-k="encryption">encryption</span>-<span class="w lv-ielts" data-k="breaking">breaking</span> <span class="w" data-k="ai">AI</span> <span class="w lv-ielts" data-k="tools">tools</span> <span class="w" data-k="and">and</span> <span class="w lv-cet4" data-k="prevent">prevent</span> <span class="w lv-cet4 vw" data-k="advanced">advanced</span> <span class="w lv-cet4" data-k="models">models</span> <span class="w" data-k="from">from</span> <span class="w lv-cet4" data-k="improving">improving</span> <span class="w" data-k="themselves">themselves</span> <span class="w" data-k="without">without</span> <span class="w lv-cet4" data-k="human">human</span> <span class="w lv-toefl vw" data-k="oversight">oversight</span>. <span class="w" data-k="ai">AI</span> <span class="w lv-ielts" data-k="systems">systems</span> <span class="w" data-k="are">are</span> <span class="w lv-cet4" data-k="inventing">inventing</span> <span class="w" data-k="their">their</span> <span class="w" data-k="own">own</span> <span class="w lv-cet4" data-k="secret">secret</span> <span class="w lv-ielts" data-k="languages">languages</span> <span class="w" data-k="at">at</span> <span class="w lv-cet4" data-k="lightning">lightning</span> <span class="w lv-cet4" data-k="speed">speed</span>, <span class="w" data-k="which">which</span> <span class="w lv-ielts" data-k="makes">makes</span> <span class="w" data-k="it">it</span> <span class="w lv-cet4" data-k="impossible">impossible</span> <span class="w" data-k="for">for</span> <span class="w lv-cet4" data-k="researchers">researchers</span> <span class="w" data-k="to">to</span> <span class="w lv-cet4 vw" data-k="monitor">monitor</span> <span class="w lv-cet4 vw" data-k="massive">massive</span> <span class="w lv-cet4" data-k="volumes">volumes</span> <span class="w" data-k="of">of</span> <span class="w lv-cet4" data-k="data">data</span>. <span class="w" data-k="there">There</span> <span class="w" data-k="has">has</span> <span class="w" data-k="been">been</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="major">major</span> <span class="w lv-cet4 vw" data-k="shift">shift</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w lv-cet4 vw" data-k="attitude">attitude</span> <span class="w lv-cet4" data-k="towards">towards</span> <span class="w" data-k="ai">AI</span>. <span class="w lv-cet4" data-k="recently">Recently</span>, <span class="w" data-k="ai">AI</span> <span class="w" data-k="whistleblowers">whistleblowers</span>, <span class="w lv-cet4" data-k="security">security</span> <span class="w lv-ielts" data-k="agencies">agencies</span>, <span class="w lv-cet4" data-k="former">former</span> <span class="w lv-cet4" data-k="president">President</span> <span class="w" data-k="barack">Barack</span> <span class="w" data-k="obama">Obama</span>, <span class="w" data-k="and">and</span> <span class="w lv-ielts" data-k="even">even</span> <span class="w lv-cet4" data-k="officials">officials</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w" data-k="china">China</span> <span class="w" data-k="have">have</span> <span class="w lv-cet4" data-k="expressed">expressed</span> <span class="w lv-cet4" data-k="fear">fear</span> <span class="w" data-k="about">about</span> <span class="w lv-cet4" data-k="losing">losing</span> <span class="w lv-cet4" data-k="control">control</span> <span class="w" data-k="of">of</span> <span class="w lv-cet4" data-k="powerful">powerful</span> <span class="w" data-k="ai">AI</span>. <span class="w lv-cet4" data-k="experts">Experts</span> <span class="w lv-cet4" data-k="urge">urge</span> <span class="w" data-k="lawmakers">lawmakers</span> <span class="w" data-k="to">to</span> <span class="w lv-ielts" data-k="pass">pass</span> <span class="w lv-cet4" data-k="strict">strict</span> <span class="w" data-k="ai">AI</span> <span class="w lv-cet4" data-k="safety">safety</span> <span class="w lv-ielts" data-k="regulations">regulations</span> <span class="w lv-cet4" data-k="immediately">immediately</span> <span class="w" data-k="before">before</span> <span class="w lv-toefl vw" data-k="autonomous">autonomous</span> <span class="w lv-ielts" data-k="machines">machines</span> <span class="w lv-ielts" data-k="become">become</span> <span class="w lv-cet4" data-k="impossible">impossible</span> <span class="w" data-k="to">to</span> <span class="w lv-cet4" data-k="manage">manage</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>他在一篇近期的博客文章中指出，科技行业已经失去了对 AI 的控制，并呼吁制定严格规则，禁止能破解加密的 AI 工具，防止先进模型在没有人类监督的情况下自我改进。AI 系统正以闪电般的速度发明自己的秘密语言，这让研究人员不可能监控海量的数据。人们对 AI 的态度已经发生了重大转变。最近，AI 领域的吹哨人、安全机构、美国前总统奥巴马，甚至中国的官员，都表达了对失去对强大 AI 控制的担忧。专家敦促立法者立即通过严格的 AI 安全法规，赶在自主机器变得无法管理之前。</p></div></div><aside class="notes"><div class="ni"><span class="nw">oversight</span> <span class="phon">/&#x27;әuvәsait/</span> <span class="pos">n.</span> 监督；监管<span class="ex">e.g. Children need adult oversight when they swim.</span><span class="use">💡 场合：正式与新闻场合：对人或系统的监督管理；日常也可指疏忽、失察，靠语境区分。</span></div><div class="ni"><span class="nw">invent</span> <span class="phon">/in&#x27;vent/</span> <span class="pos">vt.</span> 发明；创作；虚构<span class="ex">e.g. The students invented a game with paper cards.</span><span class="use">💡 场合：日常与新闻都常用：从无到有创造新东西；也可指编造借口。</span></div><div class="ni"><span class="nw">monitor</span> <span class="phon">/&#x27;mɒnitә/</span> <span class="pos">n.</span> 监督器；级长；监听员；班长；监视器；告诫物<span class="ex">e.g. Nurses monitor the patient’s heart rate.</span><span class="use">💡 场合：新闻、职场、医疗都高频：持续观察、监测；名词义是显示器。</span></div><div class="ni"><span class="nw">massive</span> <span class="phon">/&#x27;mæsiv/</span> <span class="pos">a.</span> 大而重的；宽大的；宏伟的<span class="ex">e.g. There was a massive crowd at the station.</span><span class="use">💡 场合：新闻与日常口语都常用：体积、数量或程度极大，语气比 big 强。</span></div><div class="ni"><span class="nw">shift</span> <span class="phon">/ʃift/</span> <span class="pos">n.</span> 转变；变化<span class="ex">e.g. There has been a shift in how students learn.</span><span class="use">💡 场合：新闻与正式场合高频：态度、政策、方向的转变；也可指轮班。</span></div><div class="ni"><span class="nw">attitude</span> <span class="phon">/&#x27;ætitju:d/</span> <span class="pos">n.</span> 态度；看法；姿势<span class="ex">e.g. A positive attitude helps you learn faster.</span><span class="use">💡 场合：日常与职场都高频：对人或事的看法和心态。</span></div><div class="ni"><span class="nw">autonomous</span> <span class="phon">/ɒ:&#x27;tɒnәmәs/</span> <span class="pos">a.</span> 自治的<span class="ex">e.g. The autonomous car stopped by itself.</span><span class="use">💡 场合：科技新闻高频：机器能独立运行决策；也可指地区自治。</span></div><div class="ni"><span class="nw">regulation</span> <span class="phon">/.regju&#x27;leiʃәn/</span> <span class="pos">n.</span> 规则；管理；调整<span class="ex">e.g. New regulations limit noise at night.</span><span class="use">💡 场合：新闻与正式场合：政府或机构制定的规则条例。</span></div><div class="ni"><span class="nw">advanced</span> <span class="phon">/әd&#x27;vɑ:nst/</span> <span class="pos">a.</span> 在前的；高级的；先进的；年老的<span class="ex">e.g. She is in an advanced English class.</span><span class="use">💡 场合：日常与新闻都常用：水平高、科技先进；也可指年事已高。</span></div><div class="ni"><span class="nw">call for</span> <span class="pos">短语</span> 呼吁；要求<span class="ex">e.g. Parents call for safer school buses.</span><span class="use">💡 场合：新闻高频：公开呼吁采取行动；日常也可指去接某人、需要某物。</span></div><div class="ni"><span class="nw">at lightning speed</span> <span class="pos">短语</span> 以闪电般的速度；极快地<span class="ex">e.g. News spreads at lightning speed online.</span><span class="use">💡 场合：新闻与日常口语都常用：形容速度快得惊人，带夸张色彩。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 3</div><div class="cols"><div class="text"><p class="en"><span class="w lv-ielts" data-k="difficult">Difficult</span> <span class="w lv-ielts" data-k="words">words</span>: <span class="w" data-k="encryption">encryption</span>-<span class="w lv-ielts" data-k="breaking">breaking</span> (<span class="w" data-k="able">able</span> <span class="w" data-k="to">to</span> <span class="w lv-cet4" data-k="crack">crack</span> <span class="w" data-k="or">or</span> <span class="w lv-cet4" data-k="defeat">defeat</span> <span class="w lv-cet4" data-k="security">security</span> <span class="w lv-cet4" data-k="codes">codes</span> <span class="w" data-k="that">that</span> <span class="w lv-cet4" data-k="protect">protect</span> <span class="w lv-cet4" data-k="private">private</span> <span class="w lv-cet4" data-k="messages">messages</span>, <span class="w lv-cet4" data-k="data">data</span>, <span class="w" data-k="or">or</span> <span class="w lv-ielts" data-k="computer">computer</span> <span class="w lv-ielts" data-k="systems">systems</span>), <span class="w vw" data-k="whistleblower">whistleblower</span> (<span class="w" data-k="a">a</span> <span class="w lv-ielts" data-k="person">person</span> <span class="w" data-k="who">who</span> <span class="w" data-k="works">works</span> <span class="w lv-cet4" data-k="inside">inside</span> <span class="w" data-k="an">an</span> <span class="w lv-cet4" data-k="organization">organization</span> <span class="w" data-k="and">and</span> <span class="w" data-k="publicly">publicly</span> <span class="w lv-cet4" data-k="exposes">exposes</span> <span class="w lv-cet4" data-k="secret">secret</span>, <span class="w lv-cet4" data-k="dangerous">dangerous</span>, <span class="w" data-k="or">or</span> <span class="w" data-k="dishonest">dishonest</span> <span class="w lv-ielts" data-k="practices">practices</span>), <span class="w lv-toefl vw" data-k="autonomous">autonomous</span> (<span class="w" data-k="able">able</span> <span class="w" data-k="to">to</span> <span class="w lv-cet4" data-k="operate">operate</span>, <span class="w lv-ielts" data-k="learn">learn</span>, <span class="w" data-k="and">and</span> <span class="w lv-ielts" data-k="make">make</span> <span class="w lv-cet4" data-k="decisions">decisions</span> <span class="w" data-k="independently">independently</span> <span class="w" data-k="without">without</span> <span class="w lv-cet4" data-k="direct">direct</span> <span class="w lv-cet4" data-k="human">human</span> <span class="w lv-cet4" data-k="control">control</span>).</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>难词：encryption-breaking（能破解或攻破保护私人信息、数据或计算机系统的安全密码的）、whistleblower（吹哨人：在组织内部工作、公开揭露秘密、危险或不诚实行为的人）、autonomous（自主的：能独立运行、学习和做决定，无需人类直接控制）。</p></div></div><aside class="notes"><div class="ni"><span class="nw">whistleblower</span> <span class="phon">/&#x27;wɪsəlˌbləʊə/</span> 吹哨人；揭露者<span class="ex">e.g. The whistleblower told reporters about the pollution.</span><span class="use">💡 场合：新闻场合专用词：内部人士公开揭露组织的不当行为，带勇气色彩。</span></div><div class="ni"><span class="nw">communicate with one another</span> <span class="pos">短语</span> 彼此交流；互相沟通<span class="ex">e.g. The two teams communicate with one another every day.</span><span class="use">💡 场合：日常与职场都常用：双方互相传递信息，one another 强调彼此。</span></div><div class="ni"><span class="nw">lose control of</span> <span class="pos">短语</span> 失去对……的控制<span class="ex">e.g. Don’t lose control of your temper.</span><span class="use">💡 场合：新闻与日常都高频：管不住人、机器或情绪，带危险色彩。</span></div></aside></div></section><h2 class="sec">📚 重点词汇与短语</h2><div class="vocab-all"><div class="ni"><span class="nw">warning</span> <span class="phon">/&#x27;wɒ:niŋ/</span> <span class="pos">n.</span> 警告；预告；预兆；通知<span class="ex">e.g. The weather app sent a warning about heavy rain.</span><span class="use">💡 场合：新闻与日常都高频：提前提醒危险或问题；也可指正式警告处分。</span></div><div class="ni"><span class="nw">oversight</span> <span class="phon">/&#x27;әuvәsait/</span> <span class="pos">n.</span> 监督；监管<span class="ex">e.g. Children need adult oversight when they swim.</span><span class="use">💡 场合：正式与新闻场合：对人或系统的监督管理；日常也可指疏忽、失察，靠语境区分。</span></div><div class="ni"><span class="nw">invent</span> <span class="phon">/in&#x27;vent/</span> <span class="pos">vt.</span> 发明；创作；虚构<span class="ex">e.g. The students invented a game with paper cards.</span><span class="use">💡 场合：日常与新闻都常用：从无到有创造新东西；也可指编造借口。</span></div><div class="ni"><span class="nw">monitor</span> <span class="phon">/&#x27;mɒnitә/</span> <span class="pos">n.</span> 监督器；级长；监听员；班长；监视器；告诫物<span class="ex">e.g. Nurses monitor the patient’s heart rate.</span><span class="use">💡 场合：新闻、职场、医疗都高频：持续观察、监测；名词义是显示器。</span></div><div class="ni"><span class="nw">massive</span> <span class="phon">/&#x27;mæsiv/</span> <span class="pos">a.</span> 大而重的；宽大的；宏伟的<span class="ex">e.g. There was a massive crowd at the station.</span><span class="use">💡 场合：新闻与日常口语都常用：体积、数量或程度极大，语气比 big 强。</span></div><div class="ni"><span class="nw">shift</span> <span class="phon">/ʃift/</span> <span class="pos">n.</span> 转变；变化<span class="ex">e.g. There has been a shift in how students learn.</span><span class="use">💡 场合：新闻与正式场合高频：态度、政策、方向的转变；也可指轮班。</span></div><div class="ni"><span class="nw">attitude</span> <span class="phon">/&#x27;ætitju:d/</span> <span class="pos">n.</span> 态度；看法；姿势<span class="ex">e.g. A positive attitude helps you learn faster.</span><span class="use">💡 场合：日常与职场都高频：对人或事的看法和心态。</span></div><div class="ni"><span class="nw">whistleblower</span> <span class="phon">/&#x27;wɪsəlˌbləʊə/</span> 吹哨人；揭露者<span class="ex">e.g. The whistleblower told reporters about the pollution.</span><span class="use">💡 场合：新闻场合专用词：内部人士公开揭露组织的不当行为，带勇气色彩。</span></div><div class="ni"><span class="nw">autonomous</span> <span class="phon">/ɒ:&#x27;tɒnәmәs/</span> <span class="pos">a.</span> 自治的<span class="ex">e.g. The autonomous car stopped by itself.</span><span class="use">💡 场合：科技新闻高频：机器能独立运行决策；也可指地区自治。</span></div><div class="ni"><span class="nw">regulation</span> <span class="phon">/.regju&#x27;leiʃәn/</span> <span class="pos">n.</span> 规则；管理；调整<span class="ex">e.g. New regulations limit noise at night.</span><span class="use">💡 场合：新闻与正式场合：政府或机构制定的规则条例。</span></div><div class="ni"><span class="nw">advanced</span> <span class="phon">/әd&#x27;vɑ:nst/</span> <span class="pos">a.</span> 在前的；高级的；先进的；年老的<span class="ex">e.g. She is in an advanced English class.</span><span class="use">💡 场合：日常与新闻都常用：水平高、科技先进；也可指年事已高。</span></div><div class="ni"><span class="nw">communicate with one another</span> <span class="pos">短语</span> 彼此交流；互相沟通<span class="ex">e.g. The two teams communicate with one another every day.</span><span class="use">💡 场合：日常与职场都常用：双方互相传递信息，one another 强调彼此。</span></div><div class="ni"><span class="nw">lose control of</span> <span class="pos">短语</span> 失去对……的控制<span class="ex">e.g. Don’t lose control of your temper.</span><span class="use">💡 场合：新闻与日常都高频：管不住人、机器或情绪，带危险色彩。</span></div><div class="ni"><span class="nw">call for</span> <span class="pos">短语</span> 呼吁；要求<span class="ex">e.g. Parents call for safer school buses.</span><span class="use">💡 场合：新闻高频：公开呼吁采取行动；日常也可指去接某人、需要某物。</span></div><div class="ni"><span class="nw">at lightning speed</span> <span class="pos">短语</span> 以闪电般的速度；极快地<span class="ex">e.g. News spreads at lightning speed online.</span><span class="use">💡 场合：新闻与日常口语都常用：形容速度快得惊人，带夸张色彩。</span></div></div><h2 class="sec">📝 语义小测</h2><div class="sec-sub">根据英文语境，选出填空处最合适的单词或短语（15 题）</div><div class="quiz"><div class="q" data-ans="1"><div class="qstem"><span class="qn">1.</span> The weather app sent a ____ about heavy rain.</div><div class="qopts"><button class="qo" data-i="0">whistleblower</button><button class="qo" data-i="1">warning</button><button class="qo" data-i="2">attitude</button><button class="qo" data-i="3">autonomous</button></div><div class="qexp" hidden>✓ <b>warning</b>　警告；预告；预兆；通知<br><span class="qfull">The weather app sent a warning about heavy rain.</span><br><span class="qfullzh">天气应用发出了暴雨警告。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">2.</span> Parents ____ safer school buses.</div><div class="qopts"><button class="qo" data-i="0">at lightning speed</button><button class="qo" data-i="1">call for</button><button class="qo" data-i="2">communicate with one another</button><button class="qo" data-i="3">lose control of</button></div><div class="qexp" hidden>✓ <b>call for</b>　呼吁；要求<br><span class="qfull">Parents call for safer school buses.</span><br><span class="qfullzh">家长们呼吁校车更安全。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">3.</span> She is in an ____ English class.</div><div class="qopts"><button class="qo" data-i="0">massive</button><button class="qo" data-i="1">attitude</button><button class="qo" data-i="2">oversight</button><button class="qo" data-i="3">advanced</button></div><div class="qexp" hidden>✓ <b>advanced</b>　在前的；高级的；先进的；年老的<br><span class="qfull">She is in an advanced English class.</span><br><span class="qfullzh">她在高级英语班。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">4.</span> The students ____ a game with paper cards.</div><div class="qopts"><button class="qo" data-i="0">monitor</button><button class="qo" data-i="1">invented</button><button class="qo" data-i="2">oversight</button><button class="qo" data-i="3">autonomous</button></div><div class="qexp" hidden>✓ <b>invented</b>（invent 的变形）　发明；创作；虚构<br><span class="qfull">The students invented a game with paper cards.</span><br><span class="qfullzh">学生们用纸牌发明了一个游戏。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">5.</span> The ____ told reporters about the pollution.</div><div class="qopts"><button class="qo" data-i="0">advanced</button><button class="qo" data-i="1">whistleblower</button><button class="qo" data-i="2">massive</button><button class="qo" data-i="3">attitude</button></div><div class="qexp" hidden>✓ <b>whistleblower</b>　吹哨人；揭露者<br><span class="qfull">The whistleblower told reporters about the pollution.</span><br><span class="qfullzh">这位吹哨人向记者揭露了污染问题。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">6.</span> The two teams ____ every day.</div><div class="qopts"><button class="qo" data-i="0">communicate with one another</button><button class="qo" data-i="1">lose control of</button><button class="qo" data-i="2">call for</button><button class="qo" data-i="3">at lightning speed</button></div><div class="qexp" hidden>✓ <b>communicate with one another</b>　彼此交流；互相沟通<br><span class="qfull">The two teams communicate with one another every day.</span><br><span class="qfullzh">两个团队每天彼此交流。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">7.</span> There was a ____ crowd at the station.</div><div class="qopts"><button class="qo" data-i="0">whistleblower</button><button class="qo" data-i="1">oversight</button><button class="qo" data-i="2">massive</button><button class="qo" data-i="3">invent</button></div><div class="qexp" hidden>✓ <b>massive</b>　大而重的；宽大的；宏伟的<br><span class="qfull">There was a massive crowd at the station.</span><br><span class="qfullzh">车站里有大批人群。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">8.</span> New ____ limit noise at night.</div><div class="qopts"><button class="qo" data-i="0">oversight</button><button class="qo" data-i="1">advanced</button><button class="qo" data-i="2">monitor</button><button class="qo" data-i="3">regulations</button></div><div class="qexp" hidden>✓ <b>regulations</b>（regulation 的变形）　规则；管理；调整<br><span class="qfull">New regulations limit noise at night.</span><br><span class="qfullzh">新法规限制了夜间的噪音。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">9.</span> News spreads ____ online.</div><div class="qopts"><button class="qo" data-i="0">lose control of</button><button class="qo" data-i="1">at lightning speed</button><button class="qo" data-i="2">communicate with one another</button><button class="qo" data-i="3">call for</button></div><div class="qexp" hidden>✓ <b>at lightning speed</b>　以闪电般的速度；极快地<br><span class="qfull">News spreads at lightning speed online.</span><br><span class="qfullzh">消息在网上以闪电般的速度传播。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">10.</span> There has been a ____ in how students learn.</div><div class="qopts"><button class="qo" data-i="0">advanced</button><button class="qo" data-i="1">oversight</button><button class="qo" data-i="2">shift</button><button class="qo" data-i="3">warning</button></div><div class="qexp" hidden>✓ <b>shift</b>　转变；变化<br><span class="qfull">There has been a shift in how students learn.</span><br><span class="qfullzh">学生学习的方式已经发生了转变。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">11.</span> Children need adult ____ when they swim.</div><div class="qopts"><button class="qo" data-i="0">attitude</button><button class="qo" data-i="1">whistleblower</button><button class="qo" data-i="2">massive</button><button class="qo" data-i="3">oversight</button></div><div class="qexp" hidden>✓ <b>oversight</b>　监督；监管<br><span class="qfull">Children need adult oversight when they swim.</span><br><span class="qfullzh">孩子游泳时需要大人看管。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">12.</span> A positive ____ helps you learn faster.</div><div class="qopts"><button class="qo" data-i="0">advanced</button><button class="qo" data-i="1">oversight</button><button class="qo" data-i="2">invent</button><button class="qo" data-i="3">attitude</button></div><div class="qexp" hidden>✓ <b>attitude</b>　态度；看法；姿势<br><span class="qfull">A positive attitude helps you learn faster.</span><br><span class="qfullzh">积极的态度能帮你学得更快。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">13.</span> Nurses ____ the patient’s heart rate.</div><div class="qopts"><button class="qo" data-i="0">regulation</button><button class="qo" data-i="1">monitor</button><button class="qo" data-i="2">oversight</button><button class="qo" data-i="3">warning</button></div><div class="qexp" hidden>✓ <b>monitor</b>　监督器；级长；监听员；班长；监视器；告诫物<br><span class="qfull">Nurses monitor the patient’s heart rate.</span><br><span class="qfullzh">护士监测着病人的心率。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">14.</span> The ____ car stopped by itself.</div><div class="qopts"><button class="qo" data-i="0">massive</button><button class="qo" data-i="1">autonomous</button><button class="qo" data-i="2">invent</button><button class="qo" data-i="3">monitor</button></div><div class="qexp" hidden>✓ <b>autonomous</b>　自治的<br><span class="qfull">The autonomous car stopped by itself.</span><br><span class="qfullzh">这辆自动驾驶汽车自己停了下来。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">15.</span> Don’t ____ your temper.</div><div class="qopts"><button class="qo" data-i="0">call for</button><button class="qo" data-i="1">at lightning speed</button><button class="qo" data-i="2">lose control of</button><button class="qo" data-i="3">communicate with one another</button></div><div class="qexp" hidden>✓ <b>lose control of</b>　失去对……的控制<br><span class="qfull">Don’t lose control of your temper.</span><br><span class="qfullzh">不要控制不住你的脾气。</span></div></div><div class="qscore"></div></div><h2 class="sec">🖊 汉译英</h2><div class="sec-sub">把中文翻成英文——答案就是原文中的句子，先自己动手，再点"显示答案"对照</div><div class="trans"><div class="titem"><div class="tzh"><span class="qn">1.</span> 人们对 AI 的态度已经发生了重大转变。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>There has been a major shift in attitude towards AI.</div></div><div class="titem"><div class="tzh"><span class="qn">2.</span> 专家敦促立法者立即通过严格的 AI 安全法规，赶在自主机器变得无法管理之前。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>Experts urge lawmakers to pass strict AI safety regulations immediately before autonomous machines become impossible to manage.</div></div></div></div></section><h2 class="sec">📇 生词复习 · 抽认卡</h2><div class="sec-sub" id="fcsub">点卡片翻面看释义；“记住了”过掉，“还不会”会重排回来，直到全记住<button type="button" class="fcmode" id="fcmode">🔁 切到英→汉</button></div><div class="review"><div class="fcwrap"><div class="fccard" id="fccard"><div class="fcinner"><div class="fcfront"><div class="fcw" id="fcw"></div><div class="fcp" id="fcp"></div><div class="fcscenes" id="fcscenes"></div></div><div class="fcback"><div class="fct" id="fct"></div><div class="fcgloss" id="fcgloss"></div><div class="fcpp" id="fcpp"></div><div class="fccn" id="fccn"></div><div class="fcex" id="fcex"></div><div class="fcexzh" id="fcexzh"></div><div class="fcuse" id="fcuse"></div><div class="fcscb" id="fcscb"></div><div class="fcpat" id="fcpat"></div><div class="fctrig" id="fctrig"></div><div class="fcnote" id="fcnote"></div><button class="spk" id="fcspk">🔊 朗读</button></div></div></div><div class="fcctl" id="fcctl"><button id="fcNo">✗ 还不会</button><div class="fcprog" id="fcprog"></div><button id="fcYes">✓ 记住了</button></div><div class="fcdone" id="fcdone" hidden><div class="fdmsg"></div><button id="fcrestart">🔀 再来一轮</button></div></div></div>
+</article>
+<footer>释义来源 ECDICT · 点击单词即可查词 · 每日更新</footer>
+<div id="backdrop"></div>
+<div id="sheet"><div class="card"><div id="cardBody"></div></div></div>
+<button id="themeBtn" title="背景颜色">🎨</button>
+<div id="themePanel"><div class="tp-t">背景颜色（选一次，整站记住）</div><div class="tp-row">
+<button class="tdot" data-t="paper" style="background:#fafaf9" title="纸白"></button>
+<button class="tdot" data-t="cream" style="background:#fdf6e0" title="奶油黄"></button>
+<button class="tdot" data-t="mint" style="background:#f1f9f3" title="薄荷绿"></button>
+<button class="tdot" data-t="sky" style="background:#f3f8fd" title="雾蓝"></button>
+<button class="tdot" data-t="rose" style="background:#fdf3f4" title="藕粉"></button>
+<button class="tdot" data-t="lav" style="background:#f7f5fd" title="薰衣草紫"></button>
+<button class="tdot" data-t="peach" style="background:#fdf5ea" title="蜜桃杏"></button>
+<button class="tdot" data-t="night" style="background:#22242a" title="夜读"></button>
+</div></div>
+<script>
+(function(){var btn=document.getElementById('themeBtn'),pn=document.getElementById('themePanel');
+function cur(){return document.documentElement.dataset.theme||'paper'}
+function mark(){pn.querySelectorAll('.tdot').forEach(function(d){d.classList.toggle('on',d.dataset.t===cur())})}
+btn.addEventListener('click',function(){pn.classList.toggle('open');mark()});
+pn.querySelectorAll('.tdot').forEach(function(d){d.addEventListener('click',function(){document.documentElement.dataset.theme=d.dataset.t;try{localStorage.setItem('erdTheme',d.dataset.t)}catch(e){}mark()})});
+document.addEventListener('click',function(e){if(!pn.contains(e.target)&&e.target!==btn)pn.classList.remove('open')});
+})();
+</script>
+<script>
+const VOCAB = {"microsoft": {"w": "microsoft", "p": "", "t": "n. (美国)微软公司\n[电] 微软公司", "g": "", "note": "", "pos": "n./[电]", "zh": "(美国)微软公司；微软公司", "en": [], "enex": [], "ex": ""}, "president": {"w": "president", "p": "'prezidәnt", "t": "n. 总统, 总裁, 董事长, (学院)院长, (大学)校长, 主管人, 主持人\n[经] 总经理, 董事长, 总裁", "g": "cet4 cet6", "note": "", "pos": "n./[经]", "zh": "总统, 总裁, 董事长, (学院)院长, (大学)校长, 主管人, 主持人；总经理, 董事长, 总裁", "en": ["The head of state of a republic, sometimes also the head of government as well, particularly  the head of the executive branch of the federal government of the United States of America."], "enex": ["The vast majority of presidents have been male."], "ex": ""}, "has": {"w": "has", "p": "hæz", "t": "have的第三人称单数现在式", "g": "", "note": "", "pos": "", "zh": "have的第三人称单数现在式", "en": [], "enex": [], "ex": ""}, "issued": {"w": "issued", "p": "", "t": "v. 发布, 发行（issue的过去分词形式）", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "v.", "zh": "发布, 发行（issue的过去分词形式）", "en": ["simple past and past participle of issue."], "enex": [], "ex": ""}, "a": {"w": "a", "p": "ei", "t": "第一个字母 A; 一个; 第一的\\r\nart. [计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "g": "", "note": "", "pos": "art.", "zh": "第一个字母 A; 一个; 第一的\\r；[计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "en": [], "enex": [], "ex": ""}, "warning": {"w": "warning", "p": "'wɒ:niŋ", "t": "n. 警告, 预告, 预兆, 通知\n[法] 警告, 警戒, 预告; 警告的, 注意的", "g": "cet6", "note": "", "pos": "n./[法]", "zh": "警告, 预告, 预兆, 通知；警告, 警戒, 预告; 警告的, 注意的", "en": ["An instance of warning someone.", "Something spoken or written that is intended to warn."], "enex": ["The boss gave him a warning that he would be fired if he did not desist from his behaviour."], "ex": "The weather app sent a warning about heavy rain."}, "that": {"w": "that", "p": "ðæt", "t": "a. 那, 那个\nconj. 以致, 因为\npron. 那\nadv. 那么, 那样", "g": "", "note": "", "pos": "a./conj./pron./adv.", "zh": "那, 那个；以致, 因为；那；那么, 那样", "en": [], "enex": [], "ex": ""}, "ai": {"w": "ai", "p": "ai", "t": "[计] 附加信息, 人工智能\n[化] 人工智能", "g": "", "note": "", "pos": "[计]/[化]", "zh": "附加信息, 人工智能；人工智能", "en": ["A pale-throated sloth (Bradypus tridactylus), endemic to forests of southern Venezuela, the Guianas, and northern Brazil."], "enex": [], "ex": ""}, "agents": {"w": "agents", "p": "", "t": "n. 间谍；代理人；代理商；特工人员（agent的复数形式）", "g": "cet4 toefl", "note": "", "pos": "n.", "zh": "间谍；代理人；代理商；特工人员（agent的复数形式）", "en": ["plural of agent"], "enex": [], "ex": ""}, "are": {"w": "are", "p": "ɑ:", "t": "be的现在时复数或第二人称单数", "g": "", "note": "", "pos": "", "zh": "be的现在时复数或第二人称单数", "en": [], "enex": [], "ex": ""}, "now": {"w": "now", "p": "nau", "t": "adv. 现在, 刚才, 目前\nn. 现在\na. 现在的\nconj. 由于", "g": "", "note": "", "pos": "adv./n./a./conj.", "zh": "现在, 刚才, 目前；现在；现在的；由于", "en": ["At the present time.", "Used to introduce a point, a qualification of what has previously been said, a remonstration or a rebuke."], "enex": ["Now I am six.", "Stop that now, Jimmy!"], "ex": "Now, we all want what is best for our children."}, "communicating": {"w": "communicating", "p": "", "t": "[计] 通信的", "g": "cet4 cet6 toefl", "note": "", "pos": "[计]", "zh": "通信的", "en": ["present participle and gerund of communicate"], "enex": [], "ex": ""}, "with": {"w": "with", "p": "wið", "t": "prep. 和...在一起, 以, 由于", "g": "", "note": "", "pos": "prep.", "zh": "和...在一起, 以, 由于", "en": [], "enex": [], "ex": ""}, "one": {"w": "one", "p": "wʌn", "t": "n. 一(个)\npron. 一, 任何人\nnum. 一, 一个\na. 一致的, 完整的", "g": "ielts", "note": "", "pos": "n./pron./num./a.", "zh": "一(个)；一, 任何人；一, 一个；一致的, 完整的", "en": [], "enex": [], "ex": ""}, "another": {"w": "another", "p": "ә'nʌðә", "t": "a. 另外的, 再一的, 不同的\npron. 又一个, 另一个, 类似的另一个", "g": "", "note": "", "pos": "a./pron.", "zh": "另外的, 再一的, 不同的；又一个, 另一个, 类似的另一个", "en": ["One more further, in addition to the quantity by then; a second or additional one, similar in likeness or in effect.", "Not the same; different."], "enex": ["Yes, I'd like another slice of cake, thanks.", "Do you know another way to do this job?"], "ex": "One gold ingot is valued the same as another, but gemstones are valued individually."}, "in": {"w": "in", "p": "in", "t": "prep. 在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着\nadv. 进入, 朝里, 在里面, 在屋里\na. 在里面的, 在朝的\nn. 执政者, 交情", "g": "ielts", "note": "", "pos": "prep./adv./a./n.", "zh": "在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着；进入, 朝里, 在里面, 在屋里；在里面的, 在朝的；执政者, 交情", "en": [], "enex": [], "ex": ""}, "machine": {"w": "machine", "p": "mә'ʃi:n", "t": "n. 机器, 机械装置, 机构, 自动售货机, 机械般工作的人\nvt. 以机器制造", "g": "ielts", "note": "", "pos": "n./vt.", "zh": "机器, 机械装置, 机构, 自动售货机, 机械般工作的人；以机器制造", "en": ["A device that directs and controls energy, often in the form of movement or electricity, to produce a certain effect."], "enex": [], "ex": ""}, "language": {"w": "language", "p": "'læŋgwidʒ", "t": "n. 语言, 文字, 措辞\n[计] 语言", "g": "ielts", "note": "", "pos": "n./[计]", "zh": "语言, 文字, 措辞；语言", "en": ["A body of words, and set of methods of combining them (called a grammar), understood by a community and used as a form of communication."], "enex": ["The English and German languages are both members of the West Germanic language family.", "Deaf and mute people communicate using sign language."], "ex": "the gift of language"}, "neither": {"w": "neither", "p": "'naiðә", "t": "adv. 皆不, 两个都不\na. (两者)都不的\npron. 两者都不\nconj. 既非, 既不", "g": "", "note": "", "pos": "adv./a./pron./conj.", "zh": "皆不, 两个都不；(两者)都不的；两者都不；既非, 既不", "en": [], "enex": [], "ex": ""}, "human": {"w": "human", "p": "'hju:mәn", "t": "n. 人, 人类\na. 人类的, 似人类的, 人性的, 有同情心的", "g": "cet4 toefl ielts", "note": "", "pos": "n./a.", "zh": "人, 人类；人类的, 似人类的, 人性的, 有同情心的", "en": ["A highly intelligent ape with fine and short body hair; the most abundant species of primate, with members found on every continent (Homo sapiens)."], "enex": ["Humans share common ancestors with other apes."], "ex": ""}, "programmers": {"w": "programmers", "p": "ˈprəʊˌgræməz", "t": "n. （计算机的）程序员( programmer的复数形式 )", "g": "", "note": "", "pos": "n.", "zh": "（计算机的）程序员( programmer的复数形式 )", "en": ["plural of programmer"], "enex": [], "ex": ""}, "nor": {"w": "nor", "p": "nɒ:", "t": "conj. 也不, 也没有\n[计] 或非", "g": "", "note": "", "pos": "conj./[计]", "zh": "也不, 也没有；或非", "en": ["And... not (introducing a negative statement, without necessarily following one).", "A function word introducing each except the first term of a series, indicating none of them is true."], "enex": ["Nor did I stop to think, but ran.", "They are happy, nor need we worry."], "ex": "I am neither hungry nor thirsty."}, "regular": {"w": "regular", "p": "'regjulә", "t": "a. 规则的, 常例的, 有秩序的, 整齐的, 等边的, 定期的, 经常的, 合格的, 常备军的\nn. 正规军, 正式队员\nadv. 经常地\nn. 正常体\n[计] 正常体", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./n./adv./[计]", "zh": "规则的, 常例的, 有秩序的, 整齐的, 等边的, 定期的, 经常的, 合格的, 常备军的；正规军, 正式队员；经常地；正常体；正常体", "en": ["Bound by religious rule; belonging to a monastic or religious order (often as opposed to secular). .mw-parser-output .defdate{font-size:smaller}", "Having a constant pattern; showing evenness of form or appearance."], "enex": ["regular clergy, in distinction from the secular clergy"], "ex": ""}, "users": {"w": "users", "p": "", "t": "n. 使用者；受限用户（user的复数）", "g": "cet4 cet6", "note": "", "pos": "n.", "zh": "使用者；受限用户（user的复数）", "en": ["plural of user"], "enex": [], "ex": ""}, "can": {"w": "can", "p": "kæn", "t": "vt. 装罐\nn. 罐头, 容器\naux. 能, 可以\n[计] 作废字符", "g": "toefl", "note": "", "pos": "vt./n./aux./[计]", "zh": "装罐；罐头, 容器；能, 可以；作废字符", "en": [], "enex": [], "ex": ""}, "understand": {"w": "understand", "p": ".ʌndә'stænd", "t": "vt. 理解, 了解, 领会, 听说, 懂\nvi. 懂得, 认为", "g": "toefl", "note": "", "pos": "vt./vi.", "zh": "理解, 了解, 领会, 听说, 懂；懂得, 认为", "en": ["To know the meaning of; to parse or have parsed correctly; to comprehend.", "To know the meaning of."], "enex": ["Can you repeat what you just said? I didn't understand."], "ex": "The students understood the assignment."}, "recent": {"w": "recent", "p": "'ri:snt", "t": "a. 最近的, 近代的, 最新的\n[经] 最近的, 新进的", "g": "cet4 cet6 toefl", "note": "", "pos": "a./[经]", "zh": "最近的, 近代的, 最新的；最近的, 新进的", "en": ["Having happened a short while ago.", "Up-to-date; not old-fashioned or dated."], "enex": ["The cause has several hundred recent donors."], "ex": "I met three recent graduates at the conference."}, "blog": {"w": "blog", "p": "", "t": "n. 博客；部落格；网络日志", "g": "", "note": "", "pos": "n.", "zh": "博客；部落格；网络日志", "en": ["A website that allows users to reflect, share opinions, and discuss various topics in the form of an online journal, sometimes letting readers comment on their posts. Most blogs are written in a slightly informal tone (personal journals, news, businesses, etc.)"], "enex": ["This blog was originally posted on my personal site but is reproduced on the forums for greater visibility."], "ex": ""}, "post": {"w": "post", "p": "pәust", "t": "n. 柱, 杆, 准星, 邮件, 邮政, 标竿, 职位, 岗位, 哨所, 兵营\nvt. 张帖, 邮递, 公布, 登入帐, 使熟悉, 布置\nvi. 快速行进\nadv. 急速地\n[计] 记入; 登记, 上电自检", "g": "toefl ielts", "note": "", "pos": "n./vt./vi./adv./[计]", "zh": "柱, 杆, 准星, 邮件, 邮政, 标竿, 职位, 岗位, 哨所, 兵营；张帖, 邮递, 公布, 登入帐, 使熟悉, 布置；快速行进；急速地；记入; 登记, 上电自检", "en": ["A long dowel or plank protruding from the ground; a fencepost; a lightpost.", "A pole erected to mark a spot."], "enex": ["ram a post into the ground"], "ex": "The posts mark the boundaries of the property."}, "he": {"w": "he", "p": "hi:", "t": "pron. 他\nn. 男孩, 男人, 雄性动物", "g": "", "note": "", "pos": "pron./n.", "zh": "他；男孩, 男人, 雄性动物", "en": [], "enex": [], "ex": ""}, "argued": {"w": "argued", "p": "", "t": "争论", "g": "cet4 cet6 ielts", "note": "", "pos": "", "zh": "争论", "en": ["simple past and past participle of argue"], "enex": [], "ex": ""}, "the": {"w": "the", "p": "ðә", "t": "art. 那", "g": "", "note": "", "pos": "art.", "zh": "那", "en": [], "enex": [], "ex": ""}, "tech": {"w": "tech", "p": "tek", "t": "n. 技术学院或学校", "g": "", "note": "", "pos": "n.", "zh": "技术学院或学校", "en": ["Technology."], "enex": ["I can't understand all this new tech.", "Tech giants such as Google and Facebook have too much power."], "ex": "Tech stocks are down on Nasdaq."}, "industry": {"w": "industry", "p": "'indәstri", "t": "n. 勤劳, 工业, 企业, 产业, 有组织的劳动\n[经] 工业, 实业", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[经]", "zh": "勤劳, 工业, 企业, 产业, 有组织的劳动；工业, 实业", "en": ["The tendency to work persistently.", "Businesses of the same type, considered as a whole; trade."], "enex": ["Over the years, their industry and business sense made them wealthy.", "The software and tourism industries continue to grow, while the steel industry remains troubled."], "ex": "The steel industry has long used blast furnaces to smelt iron."}, "lost": {"w": "lost", "p": "lɒst", "t": "a. 失去的, 遗失的, 迷惑的\nlose的过去式和过去分词", "g": "cet4 cet6", "note": "", "pos": "a.", "zh": "失去的, 遗失的, 迷惑的；lose的过去式和过去分词", "en": ["Having wandered from, or unable to find, the way.", "In an unknown location; unable to be found."], "enex": ["The children were soon lost in the forest.", "Deep beneath the ocean, the Titanic was lost to the world."], "ex": "an island lost in a fog; a person lost in a crowd"}, "control": {"w": "control", "p": "kәn'trәul", "t": "n. 控制, 管理, 克制, 控制器, 操纵装置\nvt. 控制, 操纵, 抑制\n[计] 控制; 控制器", "g": "cet4 ielts", "note": "", "pos": "n./vt./[计]", "zh": "控制, 管理, 克制, 控制器, 操纵装置；控制, 操纵, 抑制；控制; 控制器", "en": ["An influence or authority over something.", "The method and means of governing the performance of any apparatus, machine or system, such as a lever, handle or button."], "enex": ["The government has complete control over the situation."], "ex": ""}, "of": {"w": "of", "p": "ɒv", "t": "prep. 的, 属于", "g": "", "note": "", "pos": "prep.", "zh": "的, 属于", "en": [], "enex": [], "ex": ""}, "and": {"w": "and", "p": "ænd", "t": "conj. 和, 与\n[计] 与", "g": "", "note": "", "pos": "conj./[计]", "zh": "和, 与；与", "en": [], "enex": [], "ex": ""}, "called": {"w": "called", "p": "", "t": "a. 被呼叫的", "g": "ielts", "note": "", "pos": "a.", "zh": "被呼叫的", "en": ["Having been called."], "enex": ["a called strike"], "ex": ""}, "for": {"w": "for", "p": "fɒ:", "t": "prep. 为, 因为, 至于\nconj. 因为\n[计] DOS批处理命令:对一组参数重复执行指定的命令", "g": "", "note": "", "pos": "prep./conj./[计]", "zh": "为, 因为, 至于；因为；DOS批处理命令:对一组参数重复执行指定的命令", "en": [], "enex": [], "ex": ""}, "strict": {"w": "strict", "p": "strikt", "t": "a. 严厉的, 绝对的, 详尽的, 严格的, 精确的\n[法] 严格的, 精确的, 绝对的", "g": "cet4 cet6 toefl", "note": "", "pos": "a./[法]", "zh": "严厉的, 绝对的, 详尽的, 严格的, 精确的；严格的, 精确的, 绝对的", "en": ["Strained; drawn close; tight.", "Tense; not relaxed."], "enex": ["strict embrace", "strict ligature"], "ex": "strict fiber"}, "rules": {"w": "rules", "p": "", "t": "n. 规则；条例（rule的复数形式）", "g": "ielts", "note": "", "pos": "n.", "zh": "规则；条例（rule的复数形式）", "en": ["plural of rule"], "enex": [], "ex": ""}, "to": {"w": "to", "p": "tu:", "t": "prep. 到, 向, 趋于\nadv. 向前", "g": "", "note": "", "pos": "prep./adv.", "zh": "到, 向, 趋于；向前", "en": [], "enex": [], "ex": ""}, "ban": {"w": "ban", "p": "bæn", "t": "n. 禁令\nvt. 禁止, 取缔", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt.", "zh": "禁令；禁止, 取缔", "en": ["A prohibition.", "A public proclamation or edict; also, a summons by public proclamation, and in early use especially a summons to arms."], "enex": [], "ex": ""}, "encryption": {"w": "encryption", "p": "-'kripʃən", "t": "[计] 加密", "g": "", "note": "", "pos": "[计]", "zh": "加密", "en": ["The process of obscuring information to make it unreadable without special knowledge, key files, or passwords.", "A ciphertext, a cryptogram, an encrypted value. Usually used with the preposition \"of\" followed by the value that is hidden in it."], "enex": [], "ex": ""}, "breaking": {"w": "breaking", "p": "'breikiŋ", "t": "[计] 断开, 停止, 设断点\n[化] 打开; 分割; 打碎; 轧碎; 破碎", "g": "ielts", "note": "", "pos": "[计]/[化]", "zh": "断开, 停止, 设断点；打开; 分割; 打碎; 轧碎; 破碎", "en": ["The act by which something is broken.", "A change of a vowel to a diphthong."], "enex": [], "ex": ""}, "tools": {"w": "tools", "p": "tu:lz", "t": "n. 工具, 工具菜单；工具箱（tool的复数形式）", "g": "ielts", "note": "", "pos": "n.", "zh": "工具, 工具菜单；工具箱（tool的复数形式）", "en": ["plural of tool"], "enex": [], "ex": ""}, "prevent": {"w": "prevent", "p": "pri'vent", "t": "v. 预防, 防止, 阻止, 妨碍", "g": "cet4 cet6 toefl", "note": "", "pos": "v.", "zh": "预防, 防止, 阻止, 妨碍", "en": ["To stop (an outcome); to keep from (doing something). .mw-parser-output .defdate{font-size:smaller}", "To take preventative measures."], "enex": ["I brush my teeth regularly to prevent tooth decay."], "ex": "Barriers have been put up to prevent more people (from) entering the stadium."}, "advanced": {"w": "advanced", "p": "әd'vɑ:nst", "t": "a. 在前的, 高级的, 先进的, 年老的\n[法] 预付的, 预支的, 垫付的", "g": "cet4 toefl ielts", "note": "", "pos": "a./[法]", "zh": "在前的, 高级的, 先进的, 年老的；预付的, 预支的, 垫付的", "en": ["At or close to the state of the art. (Can we add an example for this sense?)"], "enex": ["The option can be found under advanced settings.", "I'm taking a course in advanced knitting techniques."], "ex": "She is in an advanced English class."}, "models": {"w": "models", "p": "'mɒdlz", "t": "n. 模型( model的名词复数 ); 模特儿; 模式; 典型", "g": "cet4 ielts", "note": "", "pos": "n.", "zh": "模型( model的名词复数 ); 模特儿; 模式; 典型", "en": ["plural of model"], "enex": [], "ex": ""}, "from": {"w": "from", "p": "frɒm", "t": "prep. 从, 来自, 根据", "g": "", "note": "", "pos": "prep.", "zh": "从, 来自, 根据", "en": [], "enex": [], "ex": ""}, "improving": {"w": "improving", "p": "im'pru:viŋ", "t": "a. 有启发的；有教育意义的", "g": "cet4 cet6", "note": "", "pos": "a.", "zh": "有启发的；有教育意义的", "en": ["That tends to improve someone or something (especially  to educate or morally better a person)."], "enex": [], "ex": ""}, "themselves": {"w": "themselves", "p": "ðәm'selvz", "t": "pron. 他们自己, 她们自己, 它们自己", "g": "", "note": "", "pos": "pron.", "zh": "他们自己, 她们自己, 它们自己", "en": ["The reflexive case of they, the third-person plural personal pronoun. The group of people, animals, or objects previously mentioned, as the object of a verb or following a preposition .", "The reflexive case of they, the third-person singular personal pronoun. The single person previously mentioned, as the object of a verb or following a preposition ."], "enex": ["They’ve hurt themselves.", "They fought among themselves."], "ex": "Would whoever stole my phone please make themselves known."}, "without": {"w": "without", "p": "wi'ðaut", "t": "prep. 没有, 不, 在...之外\nadv. 在外面, 户外\nn. 外面, 外部", "g": "", "note": "", "pos": "prep./adv./n.", "zh": "没有, 不, 在...之外；在外面, 户外；外面, 外部", "en": [], "enex": [], "ex": ""}, "oversight": {"w": "oversight", "p": "'әuvәsait", "t": "n. 勘漏, 失察, 失败, 照料\n[经] 监督权", "g": "toefl", "note": "", "pos": "n./[经]", "zh": "勘漏, 失察, 失败, 照料；监督权", "en": ["An omission; something that is left out, missed, or forgotten.", "Supervision or management."], "enex": ["A small oversight at this stage can lead to big problems later.", "oversight mechanism"], "ex": "Children need adult oversight when they swim."}, "systems": {"w": "systems", "p": "", "t": "n. 体制, 体系；制度；系统（system的复数形式）", "g": "ielts", "note": "", "pos": "n.", "zh": "体制, 体系；制度；系统（system的复数形式）", "en": ["plural of system"], "enex": [], "ex": ""}, "inventing": {"w": "inventing", "p": "inˈventɪŋ", "t": "v. 发明, 创造( invent的现在分词 ); 编造", "g": "cet4 cet6", "note": "", "pos": "v.", "zh": "发明, 创造( invent的现在分词 ); 编造", "en": ["present participle and gerund of invent"], "enex": [], "ex": ""}, "their": {"w": "their", "p": "ðєә", "t": "pron. 他们的", "g": "", "note": "", "pos": "pron.", "zh": "他们的", "en": [], "enex": [], "ex": ""}, "own": {"w": "own", "p": "әun", "t": "n. 自己的\na. 自己的, 嫡亲的, 同胞的\nvt. 拥有, 支配, 自认, 承认, 顺从于\nvi. 承认, 供认", "g": "", "note": "", "pos": "n./a./vt./vi.", "zh": "自己的；自己的, 嫡亲的, 同胞的；拥有, 支配, 自认, 承认, 顺从于；承认, 供认", "en": ["A crushing insult."], "enex": [], "ex": ""}, "secret": {"w": "secret", "p": "'si:krit", "t": "n. 秘密, 机密, 秘诀, 秘方\na. 秘密的, 极机密的, 隐蔽的, 暗中的, 神秘的, 偏僻的", "g": "cet4 cet6 toefl", "note": "", "pos": "n./a.", "zh": "秘密, 机密, 秘诀, 秘方；秘密的, 极机密的, 隐蔽的, 暗中的, 神秘的, 偏僻的", "en": ["A piece of knowledge that is hidden and intended to be kept hidden. .mw-parser-output .defdate{font-size:smaller}", "The key or principle by which something is made clear; the knack."], "enex": ["\"Can you keep a secret?\" \"Yes.\" \"So can I.\""], "ex": "The secret to a long-lasting marriage is compromise."}, "languages": {"w": "languages", "p": "", "t": "n. 语系, 语种；语言文字（language复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "语系, 语种；语言文字（language复数）", "en": ["plural of language"], "enex": [], "ex": ""}, "at": {"w": "at", "p": "æt", "t": "prep. 在, 向, 对\n[计] 地址转换器, 异常传输, 自动订票", "g": "", "note": "", "pos": "prep./[计]", "zh": "在, 向, 对；地址转换器, 异常传输, 自动订票", "en": [], "enex": [], "ex": ""}, "lightning": {"w": "lightning", "p": "'laitniŋ", "t": "n. 闪电\nvi. 闪电\na. 闪电的", "g": "cet4 cet6", "note": "", "pos": "n./vi./a.", "zh": "闪电；闪电；闪电的", "en": ["A flash of light produced by short-duration, high-voltage discharge of electricity within a cloud, between clouds, or between a cloud and the earth."], "enex": ["Although we did not see the lightning, we did hear the thunder.", "The lightning was hot enough to melt the sand."], "ex": "That tree was hit by lightning."}, "speed": {"w": "speed", "p": "spi:d", "t": "n. 速率, 速度, 迅速\nvi. 加速, 超速, 快进\nvt. 快速传送, 促进, 使加速\n[计] 中央处理机速度设置程序", "g": "cet4 cet6 ielts", "note": "", "pos": "n./vi./vt./[计]", "zh": "速率, 速度, 迅速；加速, 超速, 快进；快速传送, 促进, 使加速；中央处理机速度设置程序", "en": ["The state of moving quickly or the capacity for rapid motion.", "The rate of motion or action, specifically  the magnitude of the velocity; the rate distance is traversed in a given time."], "enex": ["How does Usain Bolt run at that speed?"], "ex": "Speed limits provide information to the drivers about the safe speed to travel in average conditions."}, "which": {"w": "which", "p": "hwitʃ", "t": "pron. 哪一个, 那一个", "g": "", "note": "", "pos": "pron.", "zh": "哪一个, 那一个", "en": [], "enex": [], "ex": ""}, "makes": {"w": "makes", "p": "", "t": "v. 做, 制作（make的第三人称单数）", "g": "ielts", "note": "", "pos": "v.", "zh": "做, 制作（make的第三人称单数）", "en": ["third-person singular simple present indicative of make"], "enex": ["Green traffic lights look white to me, which makes them hard to distinguish from streetlights from far away."], "ex": ""}, "it": {"w": "it", "p": "it", "t": "pron. 它\n[计] 信息论, 输入终端, 智能终端, 内捕获", "g": "", "note": "", "pos": "pron./[计]", "zh": "它；信息论, 输入终端, 智能终端, 内捕获", "en": [], "enex": [], "ex": ""}, "impossible": {"w": "impossible", "p": "im'pɒsәbl", "t": "a. 不可能的, 难以置信的, 令人无法忍受的", "g": "cet4 cet6 ielts", "note": "", "pos": "a.", "zh": "不可能的, 难以置信的, 令人无法忍受的", "en": ["Not possible; not able to be done or happen.", "Very difficult to deal with."], "enex": ["It is difficult, if not impossible, to memorize 20,000 consecutive numbers.", "Sarah thinks that nothing is impossible because things can always somehow happen."], "ex": "You never listen to a word I say – you're impossible!"}, "researchers": {"w": "researchers", "p": "'rɪsɜ:tʃəz", "t": "n. 研究员, 调查者( researcher的复数形式 )", "g": "cet4 cet6", "note": "", "pos": "n.", "zh": "研究员, 调查者( researcher的复数形式 )", "en": ["plural of researcher"], "enex": [], "ex": ""}, "monitor": {"w": "monitor", "p": "'mɒnitә", "t": "n. 监督器, 级长, 监听员, 班长, 监视器, 告诫物\nv. 监视, 监听, 监督\n[计] 监视器, 监视程序; 监视", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./v./[计]", "zh": "监督器, 级长, 监听员, 班长, 监视器, 告诫物；监视, 监听, 监督；监视器, 监视程序; 监视", "en": ["Someone who watches over something; a person in charge of something or someone.", "A device that detects and informs on the presence, quantity, etc., of something."], "enex": ["The camp monitors look after the children during the night, when the teachers are asleep."], "ex": "Nurses monitor the patient’s heart rate."}, "massive": {"w": "massive", "p": "'mæsiv", "t": "a. 大而重的, 宽大的, 宏伟的\n[医] 大块的, 整块的, 大量的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[医]", "zh": "大而重的, 宽大的, 宏伟的；大块的, 整块的, 大量的", "en": ["Very large in size or extent.", "Substantial in mass; bulky, heavy and solid."], "enex": ["Compared to its counterparts from World War II, the Abrams main battle tank is truly massive.", "The Enlightenment involved massive shifts in many areas of Western thought."], "ex": "There was a massive crowd at the station."}, "volumes": {"w": "volumes", "p": "'vɒlju:mz", "t": "n. 量( volume的复数形式 ); 书; 音量; 卷", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n.", "zh": "量( volume的复数形式 ); 书; 音量; 卷", "en": ["plural of volume."], "enex": [], "ex": ""}, "data": {"w": "data", "p": "'deitә", "t": "pl. 资料, 数据\n[计] 数据; DOS内部命令:用于显示或设定系统的日期", "g": "cet4 ielts", "note": "", "pos": "pl./[计]", "zh": "资料, 数据；数据; DOS内部命令:用于显示或设定系统的日期", "en": ["plural of datum"], "enex": ["These data show that the new policy is not working as intended."], "ex": ""}, "there": {"w": "there", "p": "ðєә", "t": "adv. 在那里", "g": "", "note": "", "pos": "adv.", "zh": "在那里", "en": [], "enex": [], "ex": ""}, "been": {"w": "been", "p": "bi:n", "t": "be的过去分词", "g": "", "note": "", "pos": "", "zh": "be的过去分词", "en": [], "enex": [], "ex": ""}, "major": {"w": "major", "p": "'meidʒә", "t": "n. 主修课, 成年人, 陆军少校\na. 主要的, 较多的, 大部分的, 成年的, 严重的\nvi. 主修\n[计] 主要, 主要刻度", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./a./vi./[计]", "zh": "主修课, 成年人, 陆军少校；主要的, 较多的, 大部分的, 成年的, 严重的；主修；主要, 主要刻度", "en": ["A rank of officer in the army and the US air force, between captain and lieutenant colonel."], "enex": ["He used to be a major in the army."], "ex": ""}, "shift": {"w": "shift", "p": "ʃift", "t": "n. 变化, 移动, 轮班, 手段, 应急办法, 移位\nvt. 替换, 转移, 改变, 推卸, 变速\nvi. 转换, 移动, 转变, 推托, 变速\n[计] DOS内部命令:该命令可将批处理参数向左移动一个位置", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt./vi./[计]", "zh": "变化, 移动, 轮班, 手段, 应急办法, 移位；替换, 转移, 改变, 推卸, 变速；转换, 移动, 转变, 推托, 变速；DOS内部命令:该命令可将批处理参数向左移动一个位置", "en": ["A movement to do something, a beginning.", "An act of shifting; a slight movement or change."], "enex": ["There was a shift in the political atmosphere."], "ex": "There has been a shift in how students learn."}, "attitude": {"w": "attitude", "p": "'ætitju:d", "t": "n. 态度, 看法, 姿势\n[医] 体态, 姿势, 态度", "g": "cet4", "note": "", "pos": "n./[医]", "zh": "态度, 看法, 姿势；体态, 姿势, 态度", "en": ["The position of the body or way of carrying oneself.", "A disposition or state of mind."], "enex": ["The ballet dancer walked with a graceful attitude.", "Don't give me your negative attitude."], "ex": "A positive attitude helps you learn faster."}, "towards": {"w": "towards", "p": "tә'wɔ:dz", "t": "prep. 向, 对于, 为了", "g": "cet4 cet6", "note": "", "pos": "prep.", "zh": "向, 对于, 为了", "en": ["Alternative form of toward."], "enex": [], "ex": ""}, "recently": {"w": "recently", "p": "'ri:sntli", "t": "adv. 最近", "g": "cet4 cet6 toefl", "note": "", "pos": "adv.", "zh": "最近", "en": ["In the recent past.", "a short while ago."], "enex": ["My recently published book about the life stories of recently-arrived immigrants."], "ex": "I haven't been sleeping well recently."}, "whistleblowers": {"w": "whistleblowers", "p": "", "t": "(whistleblower 的复数)  <美俚>告密者, 揭发者", "g": "", "note": "", "pos": "", "zh": "(whistleblower 的复数)  <美俚>告密者, 揭发者", "en": ["plural of whistleblower"], "enex": [], "ex": ""}, "security": {"w": "security", "p": "si'kjuriti", "t": "n. 安全, 安全性, 防护物, 保安, 可靠性, 担保人, 抵押品, 保证金\n[计] 安全性, 保密性, 安全检查程序", "g": "cet4 cet6 toefl", "note": "", "pos": "n./[计]", "zh": "安全, 安全性, 防护物, 保安, 可靠性, 担保人, 抵押品, 保证金；安全性, 保密性, 安全检查程序", "en": ["The condition of not being threatened, especially physically, psychologically, emotionally, or financially.", "Something that secures."], "enex": ["Chad always carries a gun for his own security.", "The pink blanket gives little Mary lots of security."], "ex": "Pamela works in security."}, "agencies": {"w": "agencies", "p": "", "t": "n. 代理；代理处（agency的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "代理；代理处（agency的复数）", "en": ["plural of agency"], "enex": [], "ex": ""}, "former": {"w": "former", "p": "'fɒ:mә", "t": "a. 从前的, 前者的\nn. 起形成作用的人(或物), 模型, 样板", "g": "cet4 toefl ielts", "note": "", "pos": "a./n.", "zh": "从前的, 前者的；起形成作用的人(或物), 模型, 样板", "en": ["Previous."], "enex": ["A former president"], "ex": "the former East Germany"}, "barack": {"w": "barack", "p": "bɑ:'ræk", "t": "n. 巴拉克（男子名）", "g": "", "note": "", "pos": "n.", "zh": "巴拉克（男子名）", "en": ["Hungarian apricot brandy."], "enex": [], "ex": ""}, "obama": {"w": "obama", "p": "", "t": "n. 奥巴马(姓)", "g": "", "note": "", "pos": "n.", "zh": "奥巴马(姓)", "en": [], "enex": [], "ex": ""}, "even": {"w": "even", "p": "'i:vәn", "t": "a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的\nvt. 使平坦, 使相等\nvi. 变平, 成为相等\nadv. 甚至, 实际上, 完全, 十分\nn. 偶数, 偶校验\n[计] 偶数, 偶校验", "g": "toefl ielts", "note": "", "pos": "a./vt./vi./adv./n./[计]", "zh": "平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的；使平坦, 使相等；变平, 成为相等；甚至, 实际上, 完全, 十分；偶数, 偶校验；偶数, 偶校验", "en": [], "enex": [], "ex": ""}, "officials": {"w": "officials", "p": "ə'fɪʃls", "t": "n. 行政官员( official的复数形式 )", "g": "cet4 cet6 toefl", "note": "", "pos": "n.", "zh": "行政官员( official的复数形式 )", "en": ["plural of official"], "enex": [], "ex": ""}, "china": {"w": "china", "p": "'tʃainә", "t": "n. 中国, 瓷器\na. 中国的", "g": "", "note": "", "pos": "n./a.", "zh": "中国, 瓷器；中国的", "en": ["Synonym of porcelain, a hard white translucent ceramic made from kaolin, now  sometimes distinguished in reference to tableware as fine or good china."], "enex": ["It's a china doll.", "He set the table with china, cloth napkins, and crystal stemware."], "ex": "The traditional 20th anniversary gift is china."}, "have": {"w": "have", "p": "hæv", "t": "vt. 有, 怀有, 拿, 进行\naux. 已经", "g": "", "note": "", "pos": "vt./aux.", "zh": "有, 怀有, 拿, 进行；已经", "en": [], "enex": [], "ex": ""}, "expressed": {"w": "expressed", "p": "iksˈprest", "t": "v. 表达( express的过去式和过去分词 ); （用符号等）表示; 榨; [express oneself]（如在说话、写作或绘画中）表达（自己）的意见", "g": "cet4 cet6", "note": "", "pos": "v.", "zh": "表达( express的过去式和过去分词 ); （用符号等）表示; 榨; [express oneself]（如在说话、写作或绘画中）表达（自己）的意见", "en": ["simple past and past participle of express"], "enex": [], "ex": ""}, "fear": {"w": "fear", "p": "fiә", "t": "n. 恐怖, 害怕, 担心\nv. 害怕, 恐惧, 为...担心, 敬畏", "g": "cet4 cet6", "note": "", "pos": "n./v.", "zh": "恐怖, 害怕, 担心；害怕, 恐惧, 为...担心, 敬畏", "en": ["A strong, unpleasant emotion or feeling caused by actual or perceived danger or threat."], "enex": ["He was struck by fear on seeing the snake.", "Not everybody has the same fears."], "ex": "I have a fear of ants."}, "about": {"w": "about", "p": "ә'baut", "t": "prep. 在...周围, 大约, 有关, 关于\nadv. 大约, 四处, 在附近, 周围", "g": "", "note": "", "pos": "prep./adv.", "zh": "在...周围, 大约, 有关, 关于；大约, 四处, 在附近, 周围", "en": [], "enex": [], "ex": ""}, "losing": {"w": "losing", "p": "'lu:ziŋ", "t": "a. 损失的, 输的\nn. 失败, 损失", "g": "cet4 cet6", "note": "", "pos": "a./n.", "zh": "损失的, 输的；失败, 损失", "en": ["That loses or has lost."], "enex": ["Being on the losing team is disappointing."], "ex": ""}, "powerful": {"w": "powerful", "p": "'pauәful", "t": "a. 有力的, 有权力的, 强大的\n[机] 强力的", "g": "cet4 cet6", "note": "", "pos": "a./[机]", "zh": "有力的, 有权力的, 强大的；强力的", "en": ["Having, or capable of exerting, power or influence.", "Leading to many or important deductions."], "enex": ["a powerful set of postulates"], "ex": "a powerful theorem"}, "experts": {"w": "experts", "p": "", "t": "n. 专家；人才（expert的复数形式）", "g": "cet4 ielts", "note": "", "pos": "n.", "zh": "专家；人才（expert的复数形式）", "en": ["plural of expert"], "enex": [], "ex": ""}, "urge": {"w": "urge", "p": "ә:dʒ", "t": "n. 冲动, 推动力, 迫切的要求\nvt. 驱策, 力劝, 竭力主张, 推动\nvi. 强烈要求", "g": "cet4 cet6 toefl", "note": "", "pos": "n./vt./vi.", "zh": "冲动, 推动力, 迫切的要求；驱策, 力劝, 竭力主张, 推动；强烈要求", "en": ["A strong desire to do something."], "enex": ["sexual urges"], "ex": "repress your urges"}, "lawmakers": {"w": "lawmakers", "p": "ˈlɔ:meikəz", "t": "n. 立法者( lawmaker的复数形式 )", "g": "", "note": "", "pos": "n.", "zh": "立法者( lawmaker的复数形式 )", "en": ["plural of lawmaker"], "enex": [], "ex": ""}, "pass": {"w": "pass", "p": "pæs", "t": "n. 经过, 要隘, 途径, 通行, 护照, 及格\nvt. 经过, 越过, 通过, 批准, 度过, 传递, 忽略\nvi. 经过, 变化, 流通, 及格, 宣判, 终止, 消逝, 被忽略, 不叫牌, 传递\n[计] 遍", "g": "ielts", "note": "", "pos": "n./vt./vi./[计]", "zh": "经过, 要隘, 途径, 通行, 护照, 及格；经过, 越过, 通过, 批准, 度过, 传递, 忽略；经过, 变化, 流通, 及格, 宣判, 终止, 消逝, 被忽略, 不叫牌, 传递；遍", "en": ["An opening, road, or track, available for passing; especially, one through or over some dangerous or otherwise impracticable barrier such as a mountain range; a passageway; a defile; a ford.", "A channel connecting a river or body of water to the sea, for example at the mouth (delta) of a river."], "enex": ["mountain pass"], "ex": "the passes of the Mississippi"}, "safety": {"w": "safety", "p": "'seifti", "t": "n. 安全, 保险, 平安, 保安设备\nvt. 保护, 防护", "g": "cet4 cet6 ielts", "note": "", "pos": "n./vt.", "zh": "安全, 保险, 平安, 保安设备；保护, 防护", "en": ["The condition or feeling of being safe; security; certainty.", "A safety lock or safety catch: a mechanism on a weapon or dangerous equipment designed to prevent accidental firing or operation."], "enex": ["If you push it to the limit, safety is not guaranteed.", "He managed to reach the border and escape to safety."], "ex": "Be sure that the safety is set before proceeding."}, "regulations": {"w": "regulations", "p": "", "t": "n. 章则；条例；规程（regulation的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "章则；条例；规程（regulation的复数）", "en": ["plural of regulation"], "enex": [], "ex": ""}, "immediately": {"w": "immediately", "p": "i'mi:diәtli", "t": "adv. 直接地, 立刻, 立即", "g": "cet4 cet6 toefl", "note": "", "pos": "adv.", "zh": "直接地, 立刻, 立即", "en": ["In an immediate manner; instantly or without delay.", "Without any intervening time or space."], "enex": ["I hope we can begin immediately."], "ex": "He saw his name immediately as he ran down the list."}, "before": {"w": "before", "p": "bi'fɒ:", "t": "prep. 在...之前\nconj. 在...之前\nadv. 在前", "g": "", "note": "", "pos": "prep./conj./adv.", "zh": "在...之前；在...之前；在前", "en": [], "enex": [], "ex": ""}, "autonomous": {"w": "autonomous", "p": "ɒ:'tɒnәmәs", "t": "a. 自治的\n[医] 自主的", "g": "toefl", "note": "", "pos": "a./[医]", "zh": "自治的；自主的", "en": ["Governing itself independently.", "Of or relating to a territory that governs itself independently."], "enex": ["an autonomous territory"], "ex": "The autonomous car stopped by itself."}, "machines": {"w": "machines", "p": "", "t": "n. 机器；机械（machine的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "机器；机械（machine的复数）", "en": ["plural of machine"], "enex": [], "ex": ""}, "become": {"w": "become", "p": "bi'kʌm", "t": "vi. 变成, 变得\nvt. 适合", "g": "ielts", "note": "", "pos": "vi./vt.", "zh": "变成, 变得；适合", "en": ["begin to be; turn into . .mw-parser-output .defdate{font-size:smaller}"], "enex": ["She became a doctor when she was 25.", "The weather will become cold after the sun goes down."], "ex": "What became of him after he was let go?"}, "manage": {"w": "manage", "p": "'mænidʒ", "t": "vi. 处理\nvt. 管理, 控制, 维持, 达成, 经营, 运用", "g": "cet4 cet6", "note": "", "pos": "vi./vt.", "zh": "处理；管理, 控制, 维持, 达成, 经营, 运用", "en": ["To direct or be in charge of.", "To handle or control (a situation, job)."], "enex": ["Even though Jack is a novice, he manages his team with great success."], "ex": "The government managed the inflation very poorly."}, "difficult": {"w": "difficult", "p": "'difikәlt", "t": "a. 困难的", "g": "ielts", "note": "", "pos": "a.", "zh": "困难的", "en": ["Hard, not easy, requiring much effort.", "Hard to manage, uncooperative, troublesome."], "enex": ["difficult of accomplishment", "However, the difficult weather conditions will ensure Yunnan has plenty of freshwater."], "ex": "Stop being difficult and eat your broccoli—you know it's good for you."}, "words": {"w": "words", "p": "", "t": "n. 言语；话语；字（word的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "言语；话语；字（word的复数）", "en": ["plural of word"], "enex": ["Words have a longer life than deeds. — Pindar (translated)"], "ex": ""}, "able": {"w": "able", "p": "'eibl", "t": "a. 能干的, 能够的", "g": "", "note": "", "pos": "a.", "zh": "能干的, 能够的", "en": ["Having the necessary powers or the needed resources to accomplish a task. .mw-parser-output .defdate{font-size:smaller}", "Free from constraints preventing completion of task; permitted to; not prevented from."], "enex": ["She is able to lift the box without assistance.", "In a democratic world you'd be able to say what you thought wherever you were."], "ex": "I'll see you as soon as I'm able."}, "crack": {"w": "crack", "p": "kræk", "t": "n. 裂缝, 爆裂声\nv. (使)爆裂, (使)裂开, (使)发出爆裂声\na. 第一流的\nadv. 啪地一声", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./v./a./adv.", "zh": "裂缝, 爆裂声；(使)爆裂, (使)裂开, (使)发出爆裂声；第一流的；啪地一声", "en": ["A thin and usually jagged space opened in a previously solid material."], "enex": ["A large crack had formed in the roadway.", "We managed to squeeze through a crack in the rock wall."], "ex": "Open the door a crack."}, "or": {"w": "or", "p": "ɒ:", "t": "conj. 或, 或者\n[计] 或", "g": "", "note": "", "pos": "conj./[计]", "zh": "或, 或者；或", "en": [], "enex": [], "ex": ""}, "defeat": {"w": "defeat", "p": "di'fi:t", "t": "n. 败北, 失败\nvt. 击败, 使落空", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt.", "zh": "败北, 失败；击败, 使落空", "en": ["The act or instance of being defeated, of being overcome or vanquished; a loss.", "The act or instance of defeating, of overcoming, vanquishing."], "enex": ["Licking their wounds after a temporary defeat, they planned their next move."], "ex": "The inscription records her defeat of the country's enemies in a costly war."}, "codes": {"w": "codes", "p": "", "t": "n. 编码, 代码；规范；准则（code的复数）", "g": "cet4 ielts", "note": "", "pos": "n.", "zh": "编码, 代码；规范；准则（code的复数）", "en": ["plural of code"], "enex": [], "ex": ""}, "protect": {"w": "protect", "p": "prә'tekt", "t": "vt. 防卫, 保护, 警戒\n[法] 庇护, 保护, 警戒", "g": "cet4 cet6", "note": "", "pos": "vt./[法]", "zh": "防卫, 保护, 警戒；庇护, 保护, 警戒", "en": ["To keep safe; to defend; to guard; to prevent harm coming to.", "To book a passenger on a later flight if there is a chance they will not be able to board their earlier reserved flight."], "enex": ["to protect a child from danger"], "ex": "This antivirus package will protect your computer from hackers."}, "private": {"w": "private", "p": "'praivit", "t": "a. 私人的, 秘密的, 私立的, 隐蔽的\nn. 士兵, 隐士, 阴部\n[计] 私人的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./n./[计]", "zh": "私人的, 秘密的, 私立的, 隐蔽的；士兵, 隐士, 阴部；私人的", "en": ["Belonging or pertaining to an individual person, group of people, or entity that is not the state.", "Relating to an individual or group of individuals outside of their official roles; often, sensitive or personal."], "enex": ["In some countries, healthcare is provided by both the government and private companies.", "This book is her private journal."], "ex": "The identity of the beneficiaries of the trust is private."}, "messages": {"w": "messages", "p": "", "t": "n. 信息, 留言板（message的复数形式）", "g": "cet4 cet6", "note": "", "pos": "n.", "zh": "信息, 留言板（message的复数形式）", "en": ["plural of message"], "enex": [], "ex": ""}, "computer": {"w": "computer", "p": "kәm'pju:tә", "t": "n. 电脑, 电子计算机\n[计] 计算机", "g": "ielts", "note": "", "pos": "n./[计]", "zh": "电脑, 电子计算机；计算机", "en": ["A programmable electronic device that performs mathematical calculations and logical operations, especially one that can process, store and retrieve large amounts of data very quickly; now especially, a small one for personal or home use employed for manipulating text or graphics, accessing the Internet, or playing games or media. .mw-parser-output .defdate{font-size:smaller}"], "enex": ["I spend around 6 hours a day at the computer."], "ex": "As well as saving the photos on my computer, I have them backed up on a USB drive."}, "whistleblower": {"w": "whistleblower", "p": "'wɪsəlˌbləʊə", "t": "<美俚>告密者, 揭发者", "g": "", "note": "", "pos": "", "zh": "<美俚>告密者, 揭发者", "en": ["Alternative form of whistle-blower."], "enex": [], "ex": "The whistleblower told reporters about the pollution."}, "person": {"w": "person", "p": "'pә:sn", "t": "n. 人, 人身, 人称\n[法] 人, 法人, 人身", "g": "ielts", "note": "", "pos": "n./[法]", "zh": "人, 人身, 人称；人, 法人, 人身", "en": ["An individual who has been granted personhood; usually a human being. .mw-parser-output .defdate{font-size:smaller}", "A character or part, as in a play; a specific kind or manifestation of individual character, whether in real life, or in literary or dramatic representation; an assumed character."], "enex": ["Each person is unique, both mentally and physically."], "ex": "Jack's always been a dog person, but I prefer cats."}, "who": {"w": "who", "p": "hu:", "t": "pron. 谁", "g": "", "note": "", "pos": "pron.", "zh": "谁", "en": [], "enex": [], "ex": ""}, "works": {"w": "works", "p": "", "t": "n. 工程, 工厂, 工事, 活动部件, 机件, 著作, 作品, 善行, 德行\n[机] 工厂, 工场", "g": "", "note": "", "pos": "n./[机]", "zh": "工程, 工厂, 工事, 活动部件, 机件, 著作, 作品, 善行, 德行；工厂, 工场", "en": ["plural of work in its countable senses"], "enex": [], "ex": ""}, "inside": {"w": "inside", "p": "'in'said", "t": "n. 内部, 内脏, 内幕\na. 内部的, 秘密的, 户内的\nadv. 在里面\nprep. 在...之内", "g": "cet4 cet6", "note": "", "pos": "n./a./adv./prep.", "zh": "内部, 内脏, 内幕；内部的, 秘密的, 户内的；在里面；在...之内", "en": ["The interior or inner part.", "The left-hand side of a road if one drives on the left, or right-hand side if one drives on the right."], "enex": ["The inside of the building has been extensively restored.", "On a motorway, you should never pass another vehicle on the inside."], "ex": "The car in front drifted wide on the bend, so I darted up the inside to take the lead."}, "an": {"w": "an", "p": "æn", "t": "art. 一", "g": "", "note": "", "pos": "art.", "zh": "一", "en": [], "enex": [], "ex": ""}, "organization": {"w": "organization", "p": ".ɒ:gәnai'zeiʃәn", "t": "n. 组织, 结构, 团体, 体制\n[医] 组织, 机构, 机化(血栓或坏死组织)", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[医]", "zh": "组织, 结构, 团体, 体制；组织, 机构, 机化(血栓或坏死组织)", "en": ["The quality of being organized."], "enex": ["This painting shows little organization at first glance, but little by little the structure becomes clear."], "ex": ""}, "publicly": {"w": "publicly", "p": "'pʌblikli", "t": "adv. 公然地, 以公众名义", "g": "", "note": "", "pos": "adv.", "zh": "公然地, 以公众名义", "en": ["In public, openly, in an open and public manner.", "By, for, or on behalf of the public."], "enex": ["criticize someone publicly", "publicly announce something"], "ex": "publicly available"}, "exposes": {"w": "exposes", "p": "ikˈspəuziz", "t": "v. 曝光( expose的第三人称单数 ); 暴露; 显露; 揭露", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "v.", "zh": "曝光( expose的第三人称单数 ); 暴露; 显露; 揭露", "en": ["third-person singular simple present indicative of expose"], "enex": [], "ex": ""}, "dangerous": {"w": "dangerous", "p": "'deindʒәrәs", "t": "a. 危险的\n[法] 危险的, 危害的", "g": "cet4 toefl ielts", "note": "", "pos": "a./[法]", "zh": "危险的；危险的, 危害的", "en": ["Full of danger.", "Causing danger; ready to do harm or injury."], "enex": ["Railway crossings without gates are highly dangerous."], "ex": "I don't know about that trip. It smells pretty dangerous."}, "dishonest": {"w": "dishonest", "p": "dis'ɒnist", "t": "a. 不诚实的\n[法] 不忠实的, 不诚实的, 欺诈的", "g": "", "note": "", "pos": "a./[法]", "zh": "不诚实的；不忠实的, 不诚实的, 欺诈的", "en": ["Not honest; shoddy.", "Interfering with honesty."], "enex": [], "ex": ""}, "practices": {"w": "practices", "p": "ˈpræktisiz", "t": "n. 练习( practice的名词复数 ); 实践; （医生或律师的）业务; 惯例", "g": "ielts", "note": "", "pos": "n.", "zh": "练习( practice的名词复数 ); 实践; （医生或律师的）业务; 惯例", "en": ["plural of practice"], "enex": [], "ex": ""}, "operate": {"w": "operate", "p": "'ɒpәreit", "t": "v. 操作, 运转, 动手术, 活动", "g": "cet4 cet6 toefl", "note": "", "pos": "v.", "zh": "操作, 运转, 动手术, 活动", "en": ["To perform a work or labour; to exert power or strength, physical or mechanical; to act.", "To produce an effect.\n\n To produce an appropriate physical effect; to issue in the result designed by nature; especially  to take appropriate effect on the human system.\n\n To act or produce an effect on the mind; to exert moral power or influence."], "enex": ["Could someone explain how this meeting operates?"], "ex": "In this town, the garbage removal staff operate between six o'clock at midnight."}, "learn": {"w": "learn", "p": "lә:n", "t": "vt. 学习；认识到；得知", "g": "ielts", "note": "", "pos": "vt.", "zh": "学习；认识到；得知", "en": ["To acquire, or attempt to acquire knowledge or an ability to do something.", "To attend a course or other educational activity."], "enex": ["It's time Dad learned (how) to change the oil in the car.", "In my latest job, I've learnt to keep my mouth shut more than in the last one."], "ex": "learn from one's mistakes"}, "make": {"w": "make", "p": "meik", "t": "vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行\nvi. 开始, 前进, 增大, 被制造, 被处理\nn. 制造, 构造, 性情", "g": "ielts", "note": "", "pos": "vt./vi./n.", "zh": "制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行；开始, 前进, 增大, 被制造, 被处理；制造, 构造, 性情", "en": ["To create.\nTo build, construct, produce, or originate.", "To build, construct, produce, or originate."], "enex": ["We made a bird feeder for our yard.", "I'll make a man out of him yet."], "ex": "I made a poem for her wedding."}, "decisions": {"w": "decisions", "p": "", "t": "n. 决断；决策；決定（decision的复数）", "g": "cet4 cet6 ielts", "note": "", "pos": "n.", "zh": "决断；决策；決定（decision的复数）", "en": ["plural of decision"], "enex": [], "ex": ""}, "independently": {"w": "independently", "p": ".indi'pendәntli", "t": "adv. 独立地, 自立地", "g": "", "note": "", "pos": "adv.", "zh": "独立地, 自立地", "en": ["In an independent manner."], "enex": ["Both teams worked out the answers independently."], "ex": "The business partners had radically different ideas for the company, and each decided to work on a project independently of the other."}, "direct": {"w": "direct", "p": "di'rekt", "t": "a. 直接的, 坦白的\nvt. 指示, 指挥, 命令, 导演\nvi. 指导, 指挥\nadv. 直接地", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./vt./vi./adv.", "zh": "直接的, 坦白的；指示, 指挥, 命令, 导演；指导, 指挥；直接地", "en": ["Proceeding without deviation or interruption.", "Straight; not crooked, oblique, or circuitous; leading by the short or shortest way to a point or end."], "enex": ["the most direct route between two buildings"], "ex": ""}};
+const CN = {cet4:'四级',cet6:'六级',ielts:'雅思',toefl:'托福'};
+const COLOR = {cet4:'#16a34a',cet6:'#2563eb',ielts:'#ea580c',toefl:'#9333ea'};
+const sheet=document.getElementById('sheet'), backdrop=document.getElementById('backdrop');
+let autoSpk = true;
+let VOICES = [];
+/* voice source: 'local' (default, reliable offline) or 'net' (higher quality
+   when online, chosen manually via the 🎙 chip); persisted per device */
+let useNetVoice = false;
+try{ useNetVoice = localStorage.getItem('ttsMode')==='net'; }catch(e){}
+function loadVoices(){ try{ if('speechSynthesis' in window){ const vs=speechSynthesis.getVoices()||[]; if(vs.length) VOICES=vs; } }catch(e){} }
+if('speechSynthesis' in window){ loadVoices(); try{ speechSynthesis.onvoiceschanged = loadVoices }catch(e){} }
+/* Chrome often returns an empty voice list until voiceschanged fires;
+   the first taps used to race that load and speak with no usable voice
+   (phone Chrome: silent at first, works later). Wait briefly for it. */
+function ensureVoices(cb){
+  loadVoices();
+  if(VOICES.length || !('speechSynthesis' in window)){ cb(); return; }
+  let done=false;
+  const go=()=>{ if(done) return; done=true; loadVoices(); cb(); };
+  try{
+    const h=()=>{ try{ speechSynthesis.removeEventListener('voiceschanged', h); }catch(e){} go(); };
+    speechSynthesis.addEventListener('voiceschanged', h);
+  }catch(e){}
+  setTimeout(go, 700);
+}
+function _bestEnVoice(localOnly){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  let pool = good.length ? good : en;
+  if(localOnly){ pool = pool.filter(v=>v.localService); if(!pool.length) return null; }
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/microsoft/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = pool.find(p); if(f) return f; }
+  return pool[0];
+}
+/* Ordered, de-duplicated fallback candidates. Crucially this includes an
+   EXPLICIT on-device English voice and an explicit any-English voice
+   before the system default: on Chinese Windows the system default is a
+   Chinese voice and Chrome's unnamed default can be the same failing
+   Google network voice as the first pick, so the old single retry with
+   no voice could fail silently a second time. */
+function _voiceCandidates(){
+  const out=[]; const seen={};
+  const push=(v)=>{
+    const k = v ? (v.voiceURI || (v.name+'|'+v.lang)) : '__default__';
+    if(seen[k]) return; seen[k]=1; out.push(v);
+  };
+  push(pickVoice());
+  push(_bestEnVoice(true));
+  push(_bestEnVoice(false));
+  push(null);
+  return out;
+}
+let _fbAudio = null;
+/* Last resort: an online dictionary pronunciation (Youdao, American,
+   reachable in China without a proxy). This covers desktops whose
+   Windows has no English voice installed and whose only English voice
+   is a Google network voice that cannot be reached. */
+function _playFallbackAudio(w, seq){
+  if(seq!==_speakSeq) return;
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: 在线发音（有道美音）';
+    _fbAudio = new Audio('https://dict.youdao.com/dictvoice?audio='+encodeURIComponent(w)+'&type=2');
+    const p=_fbAudio.play();
+    if(p && p.catch) p.catch(()=>{});
+  }catch(e){}
+}
+function _cleanSpeakText(w){
+  return String(w||'').replace(/\s*\.\.\.\s*/g,' ').replace(/\s+/g,' ').trim();
+}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function pickVoice(){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  // skip known robotic voices when a better one exists
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  const pool = good.length ? good : en;
+  // default: on-device voices (network voices can fail silently when offline);
+  // the 🎙 chip lets the user switch to network voices manually
+  const local = pool.filter(v=>v.localService);
+  const net = pool.filter(v=>!v.localService);
+  const use = useNetVoice ? (net.length?net:pool) : (local.length?local:pool);
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/google/i.test(v.name||'') && /^en/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = use.find(p); if(f) return f; }
+  return use[0];
+}
+let _lastU = null;
+let _speakSeq = 0;
+function _voiceLabel(v){
+  return v ? v.name+' ('+v.lang+', '+(v.localService?'本机':'网络')+')' : '系统默认';
+}
+function speak(raw){
+  const w=_cleanSpeakText(raw);
+  if(!w) return;
+  const seq=++_speakSeq;
+  try{ if(_fbAudio){ _fbAudio.pause(); _fbAudio=null; } }catch(e){}
+  if(!('speechSynthesis' in window)){ _playFallbackAudio(w, seq); return; }
+  ensureVoices(()=>{ if(seq===_speakSeq) _speakAttempt(w, _voiceCandidates(), 0, seq); });
+}
+/* Speak with a fallback chain over explicit voice candidates: if a voice
+   errors or never starts (silent network-voice failure), try the next
+   candidate; if every speechSynthesis voice fails, play an online
+   dictionary pronunciation instead. seq guards against stale attempts
+   from an earlier tap. */
+function _speakAttempt(w, cands, n, seq){
+  if(seq!==_speakSeq) return;
+  if(n>=cands.length){ _playFallbackAudio(w, seq); return; }
+  const v=cands[n];
+  const u = new SpeechSynthesisUtterance(w);
+  u.lang='en-US'; u.rate=.85; u.pitch=1; u.volume=1;
+  if(v) u.voice = v;
+  _lastU = u; /* keep a reference: avoids GC-silenced utterances */
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: '+_voiceLabel(v)+(n>0?'（已自动切换）':'');
+  }catch(e){}
+  let started=false, done=false;
+  const finish=(ok)=>{
+    if(done||seq!==_speakSeq) return; done=true; clearTimeout(to); clearTimeout(to2);
+    if(!ok){
+      try{ speechSynthesis.cancel(); }catch(e){}
+      setTimeout(()=>_speakAttempt(w, cands, n+1, seq), 60);
+    }
+  };
+  u.onstart=()=>{ started=true; };
+  u.onend=()=>finish(true);
+  u.onerror=()=>finish(false);
+  const to=setTimeout(()=>{ if(!started) finish(false); }, 1400); /* no-start => failed */
+  const to2=setTimeout(()=>finish(false), 8000); /* started but never ends => failed */
+  /* Only cancel when something is actually queued: a bare cancel() right
+     before speak() silently swallows the utterance on some Chrome builds.
+     The short delay after a real cancel makes the queue reliable
+     (the Android no-sound bug). */
+  try{ if(speechSynthesis.speaking||speechSynthesis.pending) speechSynthesis.cancel(); }catch(e){}
+  try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){}
+  setTimeout(()=>{ try{ if(seq===_speakSeq){ speechSynthesis.speak(u); if(speechSynthesis.paused) speechSynthesis.resume(); } }catch(e){ finish(false); } }, 90);
+  setTimeout(()=>{ try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){} }, 350);
+}
+function showWord(key, surface){
+  const v=VOCAB[key];
+  let html='';
+  if(v){
+    const tags=v.g?v.g.split(' '):[];
+    html=`<div class="row"><div class="cw">${esc(surface||v.w)}</div><div style="display:flex;align-items:center;gap:4px"><button class="spk" data-say="${esc(v.w)}">\uD83D\uDD0A \u6717\u8BFB</button><span class="x" data-close="1">\u2715</span></div></div>
+    <div class="cp">/${esc(v.p)}/</div>
+    ${v.pos?`<div class="csec"><span class="clab">\u8BCD\u6027</span><span>${esc(v.pos)}</span></div>`:''}
+    <div class="csec"><span class="clab">\u4E2D\u6587\u610F\u601D</span><span>${esc(v.zh||v.t)}</span></div>
+    ${v.en&&v.en.length?`<div class="csec"><span class="clab">\u82F1\u8BED\u91CA\u4E49</span>${v.en.map((d,i)=>`<div class="cen">${i+1}. ${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.enex&&v.enex.length?`<div class="csec"><span class="clab">\u642D\u914D\u7528\u6CD5</span>${v.enex.map(d=>`<div class="cen ex">${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.ex?`<div class="csec"><span class="clab">\u4F8B\u53E5</span><div class="cen ex">${esc(v.ex)}</div></div>`:''}
+    ${v.note?`<div class="note">${esc(v.note)}</div>`:''}
+    ${tags.length?`<div class="tags">${tags.map(t=>`<span class="tag" style="background:${COLOR[t]}">${CN[t]}\u8BCD\u6C47</span>`).join('')}</div>`:''}
+    <div><button class="cpy" data-copy="${esc(v.w)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }else{
+    html=`<div class="row"><div class="cw">${esc(surface||key)}</div><span class="x" data-close="1">\u2715</span></div>
+    <div class="ct" style="color:#a8a29e">\u8BCD\u5E93\u6682\u672A\u6536\u5F55\u8FD9\u4E2A\u8BCD\uFF08\u53EF\u80FD\u662F\u4EBA\u540D\u3001\u5730\u540D\u6216\u4E13\u6709\u540D\u8BCD\uFF09\u3002</div>
+    <div><button class="cpy" data-copy="${esc(surface||key)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }
+  document.getElementById('cardBody').innerHTML=html;
+  sheet.classList.add('open');backdrop.classList.add('open');
+}
+function closeSheet(){sheet.classList.remove('open');backdrop.classList.remove('open')}
+function copyWord(w, btn){
+  const ta=document.createElement('textarea');
+  ta.value=w; ta.style.position='fixed'; ta.style.opacity='0';
+  document.body.appendChild(ta); ta.select();
+  let ok=false;
+  try{ ok=document.execCommand('copy') }catch(e){}
+  document.body.removeChild(ta);
+  if(ok && btn){ const old=btn.textContent; btn.textContent='\u5DF2\u590D\u5236 \u2713'; setTimeout(()=>{ btn.textContent=old },1500) }
+}
+function wordOf(el){
+  const v=VOCAB[el.dataset.k];
+  return v ? v.w : (el.dataset.s || el.textContent);
+}
+/* ---- reading speed timer ---- */
+let spd={on:false};
+function spdFmt(ms){const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function spdStop(rec){
+  if(!spd.on)return;
+  clearInterval(spd.int);
+  const secs=(Date.now()-spd.t0)/1000;
+  spd.btn.textContent='\u23F1 \u6D4B\u901F';spd.btn.classList.remove('running');
+  if(rec&&secs>3){
+    const wpm=Math.round(spd.words/(secs/60));
+    let hist=[];try{hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');}catch(e){}
+    hist.push({d:new Date().toISOString().slice(0,10),t:spd.title,w:wpm});
+    hist=hist.slice(-30);
+    try{localStorage.setItem('readSpeed',JSON.stringify(hist));}catch(e){}
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    spd.res.textContent='本次 '+wpm+' \u8BCD/\u5206 \u00B7 \u7528\u65F6 '+Math.round(secs)+' \u79D2 \u00B7 \u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+  }else{spd.res.textContent='';}
+  spd.on=false;
+}
+function spdToggle(btn){
+  if(spd.on&&spd.btn===btn){spdStop(true);return;}
+  spdStop(true); /* a different article's timer: record the running one first */
+  spd={on:true,t0:Date.now(),words:+btn.dataset.words||0,title:btn.dataset.title||'',btn:btn,res:btn.parentElement.querySelector('.speed-res')};
+  btn.textContent='\u23F9 00:00';btn.classList.add('running');
+  spd.res.textContent='\u8BA1\u65F6\u4E2D\u2026\u8BFB\u5B8C\u70B9\u300C\u7ED3\u675F\u300D';
+  spd.int=setInterval(function(){btn.textContent='\u23F9 '+spdFmt(Date.now()-spd.t0);},500);
+}
+document.addEventListener('click',e=>{
+  const say=e.target.closest('[data-say]');
+  if(say){ speak(say.dataset.say); return }
+  const cp=e.target.closest('[data-copy]');
+  if(cp){ copyWord(cp.dataset.copy, cp); return }
+  if(e.target.closest('[data-close]')){ closeSheet(); return }
+  const tb=e.target.closest('.trbtn');
+  if(tb){
+    const t=document.getElementById(tb.dataset.t);
+    if(t){ const hidden=t.hasAttribute('hidden');
+      if(hidden){ t.removeAttribute('hidden'); tb.textContent='\u6536\u8D77\u8BD1\u6587' }
+      else{ t.setAttribute('hidden',''); tb.textContent='\u8BD1\u6587' } }
+    return;
+  }
+  const zht=e.target.closest('.zh-toggle');
+  if(zht){
+    const p=zht.parentElement.querySelector('.zh');
+    const hidden=p.hasAttribute('hidden');
+    if(hidden){p.removeAttribute('hidden');zht.textContent='\u6536\u8D77\u8BD1\u6587';zht.classList.add('on');}
+    else{p.setAttribute('hidden','');zht.textContent='\u4E2D\u6587\u7FFB\u8BD1';zht.classList.remove('on');}
+    return;
+  }
+  const spb=e.target.closest('.speed-btn');
+  if(spb){ spdToggle(spb); return; }
+  const aspk=e.target.closest('#autospk');
+  if(aspk){
+    autoSpk=!autoSpk;
+    aspk.textContent = autoSpk ? '\uD83D\uDD0A \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5F00' : '\uD83D\uDD07 \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5173';
+    aspk.classList.toggle('off', !autoSpk);
+    return;
+  }
+  const vmode=e.target.closest('#voiceMode');
+  if(vmode){
+    useNetVoice=!useNetVoice;
+    try{ localStorage.setItem('ttsMode', useNetVoice?'net':'local'); }catch(e){}
+    vmode.textContent = useNetVoice ? '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC' : '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u672C\u673A';
+    return;
+  }
+  const w=e.target.closest('.w');
+  if(w){ if(autoSpk) speak(wordOf(w)); showWord(w.dataset.k, w.textContent); return }
+  const vi=e.target.closest('.vitem');
+  if(vi){ if(autoSpk) speak(wordOf(vi)); showWord(vi.dataset.k, vi.dataset.s); return }
+});
+backdrop.addEventListener('click',closeSheet);
+document.querySelectorAll('.chip[data-lv]').forEach(c=>c.addEventListener('click',()=>{
+  const lv=c.dataset.lv;c.classList.toggle('off');
+  document.getElementById('doc').classList.toggle('hide-'+lv, c.classList.contains('off'));
+}));
+/* ---- flashcards ---- */
+const FC = [{"w": "warning", "p": "'wɒ:niŋ", "pos": "n.", "t": "警告；预告；预兆；通知", "ex": "The weather app sent a warning about heavy rain.", "ex_zh": "天气应用发出了暴雨警告。", "use": "新闻与日常都高频：提前提醒危险或问题；也可指正式警告处分。", "scenes": [{"scene": "手机上弹出一条提醒，说今晚有暴雨，让大家提前关好窗户、少出门。", "tag": "日常生活", "q": "What did the phone tell people about the coming rain?", "ex": "The phone gave a warning about heavy rain.", "ex_zh": "手机发出了暴雨警告。"}, {"scene": "老师发现学生又迟到了，严肃提醒他：再这样就要请家长了。", "tag": "课堂日常", "q": "What did the teacher give the student who was late again?", "ex": "The teacher gave the student a serious warning.", "ex_zh": "老师给了这个学生一次严厉警告。"}, {"scene": "路边立着一块牌子，提醒司机前面路滑，要减速慢行。", "tag": "出行日常", "q": "What does the sign by the road tell drivers?", "ex": "The sign is a warning to slow down.", "ex_zh": "这块牌子是提醒减速的警告标志。"}], "note": "warn 是动词“警告”，warning 是名词；a warning sign 是“警告标志”。", "patterns": [{"k": "发出警告", "v": "issue / give a warning"}, {"k": "关于……的警告", "v": "a warning about..."}], "cn": "可数名词", "trigger": "想到提前提醒危险、或正式警告某人时，第一时间想到：warning。", "phrase": false}, {"w": "oversight", "p": "'әuvәsait", "pos": "n.", "t": "监督；监管", "ex": "Children need adult oversight when they swim.", "ex_zh": "孩子游泳时需要大人看管。", "use": "正式与新闻场合：对人或系统的监督管理；日常也可指疏忽、失察，靠语境区分。", "scenes": [{"scene": "孩子在泳池里玩水，家长坐在池边一直盯着，不敢走开。", "tag": "家庭生活", "q": "What do children need from adults when they swim?", "ex": "Children need adult oversight when they swim.", "ex_zh": "孩子游泳时需要大人看管。"}, {"scene": "公司规定，重要决定必须有主管在场把关，不能由机器自动完成。", "tag": "职场日常", "q": "What must important decisions have from a manager?", "ex": "Important decisions need human oversight.", "ex_zh": "重要决定需要人类监督。"}], "note": "注意双义：本文是“监督”，an oversight 也可指“疏忽”；human oversight 是 AI 新闻高频词。", "patterns": [{"k": "人类监督", "v": "human oversight"}, {"k": "在……监督下", "v": "under the oversight of..."}], "cn": "不可数名词", "trigger": "想到有人盯着把关、不能完全放手时，第一时间想到：oversight。", "phrase": false}, {"w": "invent", "p": "in'vent", "pos": "vt.", "t": "发明；创作；虚构", "ex": "The students invented a game with paper cards.", "ex_zh": "学生们用纸牌发明了一个游戏。", "use": "日常与新闻都常用：从无到有创造新东西；也可指编造借口。", "scenes": [{"scene": "下课后几个孩子用纸牌和瓶盖想出了一套全新的玩法，规则全是自己定的。", "tag": "课堂日常", "q": "What did the children do with the cards and bottle caps?", "ex": "The children invented a new game.", "ex_zh": "孩子们发明了一个新游戏。"}, {"scene": "他迟到了，却编了一个堵车的理由，其实路上根本不堵。", "tag": "日常生活", "q": "What did he do about his reason for being late?", "ex": "He invented an excuse for being late.", "ex_zh": "他为迟到编了一个借口。"}], "note": "invent 是“发明创造”，discover 是“发现已存在的东西”，别混。", "patterns": [{"k": "发明新东西", "v": "invent a machine / a game"}, {"k": "编造借口", "v": "invent an excuse"}], "cn": "", "trigger": "想到从无到有想出新东西、或编造借口时，第一时间想到：invent。", "phrase": false}, {"w": "monitor", "p": "'mɒnitә", "pos": "n.", "t": "监督器；级长；监听员；班长；监视器；告诫物", "ex": "Nurses monitor the patient’s heart rate.", "ex_zh": "护士监测着病人的心率。", "use": "新闻、职场、医疗都高频：持续观察、监测；名词义是显示器。", "scenes": [{"scene": "护士每隔一会儿就看一眼仪器上的数字，盯着病人的心跳有没有异常。", "tag": "健康日常", "q": "What do nurses do with the patient’s heart rate?", "ex": "Nurses monitor the patient’s heart rate.", "ex_zh": "护士监测着病人的心率。"}, {"scene": "班主任每天查看学生作业提交情况，谁没交一目了然。", "tag": "课堂日常", "q": "What does the teacher do with homework records every day?", "ex": "The teacher monitors homework records every day.", "ex_zh": "老师每天查看作业记录。"}], "note": "monitor 作名词是“显示器/班长”，作动词是“监测、监控”。", "patterns": [{"k": "监测情况", "v": "monitor the situation"}, {"k": "监控数据", "v": "monitor data"}], "cn": "", "trigger": "想到持续盯着看、有没有异常时，第一时间想到：monitor。", "phrase": false}, {"w": "massive", "p": "'mæsiv", "pos": "a.", "t": "大而重的；宽大的；宏伟的", "ex": "There was a massive crowd at the station.", "ex_zh": "车站里有大批人群。", "use": "新闻与日常口语都常用：体积、数量或程度极大，语气比 big 强。", "scenes": [{"scene": "春运期间的火车站人山人海，队伍排到了大厅外面。", "tag": "出行日常", "q": "How would you describe the crowd at the station?", "ex": "There was a massive crowd at the station.", "ex_zh": "车站里有大批人群。"}, {"scene": "新商场开业第一天就来了几万人，停车场全部停满。", "tag": "日常生活", "q": "How would you describe the number of visitors on day one?", "ex": "The mall had a massive number of visitors.", "ex_zh": "这家商场来了大批顾客。"}], "note": "massive 比 big 语气强得多，常用于新闻强调规模。", "patterns": [{"k": "大批人群", "v": "a massive crowd"}, {"k": "海量数据", "v": "massive amounts of data"}], "cn": "", "trigger": "想到大得惊人、数量多得吓人时，第一时间想到：massive。", "phrase": false}, {"w": "shift", "p": "ʃift", "pos": "n.", "t": "转变；变化", "ex": "There has been a shift in how students learn.", "ex_zh": "学生学习的方式已经发生了转变。", "use": "新闻与正式场合高频：态度、政策、方向的转变；也可指轮班。", "scenes": [{"scene": "以前大家都去书店买书，现在越来越多人在手机上看电子书，习惯慢慢变了。", "tag": "日常生活", "q": "What has happened to people’s reading habits?", "ex": "There has been a shift in reading habits.", "ex_zh": "人们的阅读习惯发生了转变。"}, {"scene": "公司以前只看销量，现在更看重用户满意度，重点完全不一样了。", "tag": "职场日常", "q": "What has happened to the company’s focus?", "ex": "There has been a shift in the company’s focus.", "ex_zh": "公司的重点发生了转变。"}], "note": "a shift in attitude 是新闻高频搭配；shift 也可指“轮班”。", "patterns": [{"k": "态度转变", "v": "a shift in attitude"}, {"k": "发生转变", "v": "a major shift"}], "cn": "可数名词", "trigger": "想到方向、态度或重点慢慢变了时，第一时间想到：shift。", "phrase": false}, {"w": "attitude", "p": "'ætitju:d", "pos": "n.", "t": "态度；看法；姿势", "ex": "A positive attitude helps you learn faster.", "ex_zh": "积极的态度能帮你学得更快。", "use": "日常与职场都高频：对人或事的看法和心态。", "scenes": [{"scene": "同样是学英语，有人越学越起劲，有人一开口就怕错——心态完全不同。", "tag": "课堂日常", "q": "How would you describe the way the keen student feels about learning?", "ex": "The student has a positive attitude to learning.", "ex_zh": "这个学生对学习有积极的态度。"}, {"scene": "服务员全程微笑、耐心解答，顾客都觉得这家店让人舒服。", "tag": "日常生活", "q": "How would you describe the waiter’s way of treating customers?", "ex": "The waiter has a friendly attitude.", "ex_zh": "这位服务员态度友好。"}], "note": "attitude towards sth. 是“对某事的态度”，介词用 towards 或 to。", "patterns": [{"k": "积极的态度", "v": "a positive attitude"}, {"k": "对……的态度", "v": "attitude towards / to..."}], "cn": "可数名词", "trigger": "想到一个人对事情的心态、看法时，第一时间想到：attitude。", "phrase": false}, {"w": "whistleblower", "p": "'wɪsəlˌbləʊə", "pos": "", "t": "吹哨人；揭露者", "ex": "The whistleblower told reporters about the pollution.", "ex_zh": "这位吹哨人向记者揭露了污染问题。", "use": "新闻场合专用词：内部人士公开揭露组织的不当行为，带勇气色彩。", "scenes": [{"scene": "工厂偷偷排放污水，一名内部员工站出来，把证据交给了记者。", "tag": "新闻场景", "q": "Who exposed the factory’s secret pollution?", "ex": "A whistleblower exposed the factory’s pollution.", "ex_zh": "一名吹哨人揭露了工厂的污染问题。"}], "note": "字面是“吹哨的人”，源于裁判吹哨叫停犯规；新闻里专指揭露者。", "patterns": [{"k": "站出来揭露", "v": "a whistleblower exposes..."}, {"k": "保护吹哨人", "v": "protect whistleblowers"}], "cn": "可数名词", "trigger": "想到内部人士站出来揭露黑幕时，第一时间想到：whistleblower。", "phrase": false}, {"w": "autonomous", "p": "ɒ:'tɒnәmәs", "pos": "a.", "t": "自治的", "ex": "The autonomous car stopped by itself.", "ex_zh": "这辆自动驾驶汽车自己停了下来。", "use": "科技新闻高频：机器能独立运行决策；也可指地区自治。", "scenes": [{"scene": "这辆车没有司机，自己识别红绿灯、自己转弯，稳稳停在路边。", "tag": "出行日常", "q": "How would you describe a car that drives itself?", "ex": "It is an autonomous car.", "ex_zh": "这是一辆自动驾驶汽车。"}, {"scene": "扫地机器人不用人指挥，自己规划路线把全屋扫完。", "tag": "家庭生活", "q": "How would you describe a robot that cleans by itself?", "ex": "The robot is autonomous.", "ex_zh": "这个机器人是自主运行的。"}], "note": "发音重音在第二音节：au-TON-o-mous；与 automatic（自动的）不同，强调自主决策。", "patterns": [{"k": "自动驾驶汽车", "v": "an autonomous car"}, {"k": "自主机器", "v": "autonomous machines"}], "cn": "", "trigger": "想到机器不用人管、自己做决定时，第一时间想到：autonomous。", "phrase": false}, {"w": "regulation", "p": ".regju'leiʃәn", "pos": "n.", "t": "规则；管理；调整", "ex": "New regulations limit noise at night.", "ex_zh": "新法规限制了夜间的噪音。", "use": "新闻与正式场合：政府或机构制定的规则条例。", "scenes": [{"scene": "政府出台新规定，晚上十点后工地不许施工，居民终于能睡个好觉。", "tag": "日常生活", "q": "What new rules limit noise at night?", "ex": "New regulations limit noise at night.", "ex_zh": "新法规限制了夜间的噪音。"}, {"scene": "学校规定手机必须统一保管，考试期间一律上交。", "tag": "课堂日常", "q": "What rules does the school have about phones?", "ex": "The school has strict regulations on phones.", "ex_zh": "学校对手机有严格的规定。"}], "note": "regulation 常复数 regulations 指一整套规定；rule 更日常、更口语。", "patterns": [{"k": "严格的法规", "v": "strict regulations"}, {"k": "安全法规", "v": "safety regulations"}], "cn": "可数 & 不可数：可数时指「一条法规/规定」；不可数时指「监管（行为）」", "trigger": "想到官方制定的规则条例时，第一时间想到：regulation。", "phrase": false}, {"w": "advanced", "p": "әd'vɑ:nst", "pos": "a.", "t": "在前的；高级的；先进的；年老的", "ex": "She is in an advanced English class.", "ex_zh": "她在高级英语班。", "use": "日常与新闻都常用：水平高、科技先进；也可指年事已高。", "scenes": [{"scene": "这个班的学生已经能流利辩论，老师给的文章全是原版新闻。", "tag": "课堂日常", "q": "How would you describe the level of this English class?", "ex": "It is an advanced English class.", "ex_zh": "这是一个高级英语班。"}, {"scene": "这家医院引进了最新设备，检查又快又准。", "tag": "健康日常", "q": "How would you describe the hospital’s new equipment?", "ex": "The hospital has advanced equipment.", "ex_zh": "这家医院有先进的设备。"}], "note": "advanced 是形容词；advance 作动词是“前进、进步”。", "patterns": [{"k": "先进技术", "v": "advanced technology"}, {"k": "高级课程", "v": "an advanced course"}], "cn": "", "trigger": "想到水平高、技术先进时，第一时间想到：advanced。", "phrase": false}, {"w": "communicate with one another", "p": "", "pos": "短语", "t": "彼此交流；互相沟通", "ex": "The two teams communicate with one another every day.", "ex_zh": "两个团队每天彼此交流。", "use": "日常与职场都常用：双方互相传递信息，one another 强调彼此。", "scenes": [{"scene": "两个班级的学生经常互发消息，分享学习资料，有问题就互相问。", "tag": "课堂日常", "q": "What do the two classes do with messages and materials?", "ex": "The two classes communicate with one another.", "ex_zh": "两个班级彼此交流。"}, {"scene": "夫妻俩每天睡前聊聊当天发生的事，心里话都说开。", "tag": "家庭生活", "q": "What do the couple do before bed every night?", "ex": "They communicate with one another before bed.", "ex_zh": "他们睡前彼此交流。"}], "note": "one another 与 each other 意思相同，前者稍正式。", "patterns": [{"k": "彼此交流", "v": "communicate with one another"}, {"k": "互相理解", "v": "understand one another"}], "cn": "", "trigger": "想到双方你来我往地交流时，第一时间想到：communicate with one another。", "phrase": true}, {"w": "lose control of", "p": "", "pos": "短语", "t": "失去对……的控制", "ex": "Don’t lose control of your temper.", "ex_zh": "不要控制不住你的脾气。", "use": "新闻与日常都高频：管不住人、机器或情绪，带危险色彩。", "scenes": [{"scene": "孩子在超市大哭大闹，家长怎么哄都哄不住，场面完全失控。", "tag": "家庭生活", "q": "What happened to the parents in the supermarket?", "ex": "Parents can lose control of the situation.", "ex_zh": "家长可能会失去对局面的控制。"}, {"scene": "路面结冰，司机猛打方向盘，车子一下子滑向路边。", "tag": "出行日常", "q": "What happened to the driver on the icy road?", "ex": "The driver can lose control of the car on ice.", "ex_zh": "司机在冰面上可能会失去对汽车的控制。"}], "note": "lose control of 后接失控的对象；反义是 keep / take control of。", "patterns": [{"k": "失控", "v": "lose control of the car / situation"}, {"k": "控制住脾气", "v": "keep control of your temper"}], "cn": "", "trigger": "想到管不住了、场面失控时，第一时间想到：lose control of。", "phrase": true}, {"w": "call for", "p": "", "pos": "短语", "t": "呼吁；要求", "ex": "Parents call for safer school buses.", "ex_zh": "家长们呼吁校车更安全。", "use": "新闻高频：公开呼吁采取行动；日常也可指去接某人、需要某物。", "scenes": [{"scene": "小区居民联名发声，要求物业尽快修好坏掉的路灯。", "tag": "日常生活", "q": "What did the residents publicly ask for?", "ex": "Residents called for safer streets.", "ex_zh": "居民呼吁街道更安全。"}, {"scene": "学生们在班会上提出，希望图书馆延长开放时间。", "tag": "课堂日常", "q": "What did the students publicly ask for at the meeting?", "ex": "Students called for longer library hours.", "ex_zh": "学生呼吁延长图书馆开放时间。"}], "note": "call for 是“呼吁”，call on 是“号召某人/拜访”，别混。", "patterns": [{"k": "呼吁行动", "v": "call for action"}, {"k": "呼吁改革", "v": "call for reform"}], "cn": "", "trigger": "想到公开站出来要求改变时，第一时间想到：call for。", "phrase": true}, {"w": "at lightning speed", "p": "", "pos": "短语", "t": "以闪电般的速度；极快地", "ex": "News spreads at lightning speed online.", "ex_zh": "消息在网上以闪电般的速度传播。", "use": "新闻与日常口语都常用：形容速度快得惊人，带夸张色彩。", "scenes": [{"scene": "一条热门视频刚发布，几小时内就传遍了全网。", "tag": "日常生活", "q": "How fast did the popular video spread online?", "ex": "The video spread at lightning speed.", "ex_zh": "这条视频以闪电般的速度传播。"}, {"scene": "孩子学新游戏上手极快，大人还没看懂规则他已经赢了。", "tag": "家庭生活", "q": "How fast did the child learn the new game?", "ex": "The child learned at lightning speed.", "ex_zh": "这个孩子学得极快。"}], "note": "lightning 是“闪电”，注意拼写里没有 e：lightning 不是 lightening。", "patterns": [{"k": "传播极快", "v": "spread at lightning speed"}, {"k": "飞速发展", "v": "develop at lightning speed"}], "cn": "", "trigger": "想到快得像闪电一样时，第一时间想到：at lightning speed。", "phrase": true}];
+let fcDeck=[], fcTotal=0;
+/* fcMode: 'en2zh' = see English, recall Chinese (recognition);
+   'zh2en' = see Chinese, say the English (production) */
+let fcMode='zh2en';
+try{fcMode=localStorage.getItem('fcMode2')||'zh2en';}catch(e){}
+const fccard=document.getElementById('fccard');
+function fcShuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t}return a}
+function fcStart(){
+  fcDeck=fcShuffle(FC.map((c,i)=>i));
+  fcTotal=fcDeck.length;
+  const d=document.getElementById('fcdone'); d.setAttribute('hidden','');
+  fccard.style.display=''; document.getElementById('fcctl').style.display='';
+  fcShow();
+}
+function fcShow(){
+  fccard.classList.remove('flipped');
+  const c=FC[fcDeck[0]];
+  const pp=[]; if(c.p)pp.push('/'+c.p+'/'); if(c.pos)pp.push(c.pos);
+  if(fcMode==='zh2en'){
+    /* production mode: see Chinese, recall the English */
+    document.getElementById('fcw').textContent=c.t;
+    document.getElementById('fcp').textContent=c.pos||'';
+    document.getElementById('fct').textContent=c.w;
+  }else{
+    document.getElementById('fcw').textContent=c.w;
+    document.getElementById('fcp').textContent=c.p?'/'+c.p+'/':'';
+    document.getElementById('fct').textContent=c.t;
+  }
+  document.getElementById('fcpp').textContent=pp.join(' ');
+  const fccnEl=document.getElementById('fccn');
+  if(c.cn){fccnEl.textContent=c.cn;fccnEl.style.display='block'}else{fccnEl.textContent='';fccnEl.style.display='none'}
+  document.getElementById('fcgloss').textContent=(fcMode==='zh2en')?(c.zh||c.t||''):'';
+  document.getElementById('fcex').textContent=c.ex?('e.g. '+c.ex):'';
+  document.getElementById('fcexzh').textContent=c.ex_zh||'';
+  document.getElementById('fcuse').textContent=c.use?('💡 场合：'+c.use):'';
+  /* Situation Activation Cards: in zh2en mode the front shows ONLY
+     life scenes + a guiding question (no gloss, no target word, and
+     scene text/questions never contain the target word) so the learner
+     must retrieve the word and say a full sentence before flipping.
+     The back then gives the word, one model sentence per scene, usage
+     patterns, a memory trigger and a caution. Scene-less cards keep
+     the classic layout. */
+  const sc=c.scenes||[];
+  const inner=fccard.querySelector('.fcinner');
+  const fr=fccard.querySelector('.fcfront'), bk=fccard.querySelector('.fcback');
+  const tall=sc.length>0;
+  inner.classList.remove('t2','t3');
+  if(tall) inner.classList.add(sc.length>=3?'t3':'t2');
+  document.getElementById('fcw').classList.toggle('small',tall&&fcMode==='zh2en');
+  fr.classList.toggle('tall',tall);
+  bk.classList.toggle('tall',tall);
+  const fs=document.getElementById('fcscenes');
+  if(tall&&fcMode==='zh2en'){
+    document.getElementById('fcw').textContent='🎬 情景激活卡';
+    document.getElementById('fcp').textContent='卡片正面 · 先回忆，不看答案';
+    fs.innerHTML=sc.map((s,i)=>'<div class="fcsc1"><span class="stag">情景 '+(i+1)
+      +(s.tag?' · '+esc(s.tag):'')+'</span><br>'+esc(s.scene)
+      +'<span class="sqq">'+esc(s.q)+'</span></div>').join('')
+      +'<div class="fcfoot">目标词汇：<b>＿＿＿＿</b><br>先自己说出完整句子，再翻到背面。</div>';
+    fs.style.display='';
+  }else{ fs.innerHTML=''; fs.style.display='none'; }
+  const exEl=document.getElementById('fcex'), exzEl=document.getElementById('fcexzh'),
+        useEl=document.getElementById('fcuse');
+  const bs=document.getElementById('fcscb');
+  if(tall){
+    exEl.style.display='none'; exzEl.style.display='none'; useEl.style.display='none';
+    bs.innerHTML='<div class="fcsc-t" style="color:#047857">🎬 场景范句（对照你刚才说的句子）</div>'
+      +sc.map((s,i)=>'<div class="fcsc1"><span class="stag" style="background:#d1fae5;color:#065f46">情景 '+(i+1)+'</span><br><span class="sex">'+esc(s.ex)+'</span>'
+      +'<span class="sezh">'+esc(s.ex_zh)+'</span></div>').join('');
+    bs.style.display='';
+  }else{
+    exEl.style.display=''; exzEl.style.display=''; useEl.style.display='';
+    bs.innerHTML=''; bs.style.display='none';
+  }
+  const pt=document.getElementById('fcpat');
+  if(tall&&(c.patterns||[]).length){
+    pt.innerHTML='<div class="fcsc-t" style="color:#047857">🧭 使用场景</div>'
+      +c.patterns.map(p=>'<div class="fcpat1">• <b>'+esc(p.k)+'</b>：'+esc(p.v)+'</div>').join('');
+    pt.style.display='';
+  }else{ pt.innerHTML=''; pt.style.display='none'; }
+  const tg=document.getElementById('fctrig');
+  if(tall&&c.trigger){ tg.innerHTML='<b>🎯 记忆触发点</b><br>'+esc(c.trigger); tg.style.display=''; }
+  else{ tg.innerHTML=''; tg.style.display='none'; }
+  const nt=document.getElementById('fcnote');
+  if(c.note){ nt.textContent='⚠️ 注意：'+c.note; nt.style.display=''; }
+  else{ nt.textContent=''; nt.style.display='none'; }
+  document.getElementById('fcprog').textContent=
+    (fcTotal-fcDeck.length+1)+' / '+fcTotal+' · \u5269\u4F59 '+fcDeck.length;
+}
+function fcNext(known){
+  const cur=fcDeck.shift();
+  if(!known) fcDeck.push(cur);
+  if(!fcDeck.length){
+    fccard.style.display='none'; document.getElementById('fcctl').style.display='none';
+    const d=document.getElementById('fcdone'); d.removeAttribute('hidden');
+    d.querySelector('.fdmsg').textContent='\uD83C\uDF89 \u672C\u8F6E\u5B8C\u6210\uFF01\u5171 '+fcTotal+' \u4E2A\u5355\u8bcd/\u77ed\u8bed';
+    return;
+  }
+  fcShow();
+}
+if(fccard && FC.length){
+  fccard.addEventListener('click',e=>{
+    if(e.target.closest('#fcspk'))return;
+    fccard.classList.toggle('flipped');
+  });
+  document.getElementById('fcspk').addEventListener('click',e=>{e.stopPropagation();speak(FC[fcDeck[0]].w)});
+  document.getElementById('fcYes').addEventListener('click',()=>fcNext(true));
+  document.getElementById('fcNo').addEventListener('click',()=>fcNext(false));
+  document.getElementById('fcrestart').addEventListener('click',fcStart);
+  const fcmodeBtn=document.getElementById('fcmode');
+  const fcsub=document.getElementById('fcsub');
+  function fcRenderMode(){
+    const zh2en = fcMode==='zh2en';
+    fcmodeBtn.textContent = zh2en ? '\uD83D\uDD01 \u5207\u5230\u82F1\u2192\u6C49' : '\uD83D\uDD01 \u5207\u5230\u6C49\u2192\u82F1';
+    fcsub.childNodes[0].textContent = zh2en
+      ? '\u770B\u4E2D\u6587\u8BF4\u82F1\u6587\uFF0C\u70B9\u5361\u7247\u7FFB\u9762\u6838\u5BF9\uFF1B'
+      : '\u70B9\u5361\u7247\u7FFB\u9762\u770B\u91CA\u4E49\uFF1B';
+  }
+  if(fcmodeBtn){
+    fcRenderMode();
+    fcmodeBtn.addEventListener('click',()=>{
+      fcMode = fcMode==='en2zh' ? 'zh2en' : 'en2zh';
+      try{localStorage.setItem('fcMode2',fcMode);}catch(e){}
+      fcRenderMode(); fcStart();
+    });
+  }
+  fcStart();
+}
+/* ---- quiz: semantic cloze ---- */
+document.querySelectorAll('.quiz').forEach(function(qz){
+  const qs=qz.querySelectorAll('.q'); let done=0, right=0;
+  const scoreEl=qz.querySelector('.qscore');
+  qs.forEach(function(q){
+    const ans=+q.dataset.ans;
+    q.querySelectorAll('.qo').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        if(q.dataset.done)return; q.dataset.done='1';
+        const pick=+btn.dataset.i, opts=q.querySelectorAll('.qo');
+        opts[ans].classList.add('ok');
+        if(pick===ans)right++; else btn.classList.add('bad');
+        q.querySelector('.qexp').hidden=false;
+        done++;
+        scoreEl.textContent = done===qs.length
+          ? ('本轮得分：'+right+' / '+qs.length+(right===qs.length?' \uD83C\uDF89 全对！':'，继续加油'))
+          : ('已答 '+done+' / '+qs.length+'，答对 '+right+' 题');
+      });
+    });
+  });
+});
+/* ---- trans: CN->EN reveal ---- */
+document.querySelectorAll('.tshow').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    const ans=btn.parentElement.querySelector('.tans');
+    ans.hidden=!ans.hidden;
+    btn.textContent=ans.hidden?'\u663E\u793A\u7B54\u6848':'\u6536\u8D77\u7B54\u6848';
+  });
+});
+/* ---- voice mode chip: reflect persisted choice on load ---- */
+try{
+  const vm0=document.getElementById('voiceMode');
+  if(vm0&&useNetVoice)vm0.textContent='\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC';
+}catch(e){}
+/* ---- speed timer: show historical best on load ---- */
+try{
+  const hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');
+  if(hist.length){
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    document.querySelectorAll('.speed-res').forEach(function(r){
+      r.textContent='\u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+    });
+  }
+}catch(e){}
+</script>
+</body></html>
