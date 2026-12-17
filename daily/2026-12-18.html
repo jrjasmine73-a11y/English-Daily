@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日英语精读 2026-12-18 · 每日英语精读</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('erdTheme')||'paper'}catch(e){}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--tbg:#e8e2d6;--tpaper:#fafaf9;--tink:#1c1917;--tsub:#78716c}
+html{background:var(--tbg)}
+html[data-theme="cream"]{--tbg:#eadfc6;--tpaper:#fdf6e0;--tink:#43301b;--tsub:#8a6d3b}
+html[data-theme="mint"]{--tbg:#cfe7d8;--tpaper:#f1f9f3;--tink:#173d2a;--tsub:#4c7a63}
+html[data-theme="sky"]{--tbg:#cfdff0;--tpaper:#f3f8fd;--tink:#1d3557;--tsub:#54708c}
+html[data-theme="rose"]{--tbg:#eed2d6;--tpaper:#fdf3f4;--tink:#55262c;--tsub:#96666c}
+html[data-theme="lav"]{--tbg:#d8d0ee;--tpaper:#f7f5fd;--tink:#372b52;--tsub:#6f6391}
+html[data-theme="peach"]{--tbg:#f2d7bf;--tpaper:#fdf5ea;--tink:#54331d;--tsub:#97714f}
+html[data-theme="night"]{--tbg:#101114;--tpaper:#22242a;--tink:#e9e3d3;--tsub:#a49e8f}
+html[data-theme="night"] .card,html[data-theme="night"] .fcfront,html[data-theme="night"] .fcback,html[data-theme="night"] .q,html[data-theme="night"] .stats,html[data-theme="night"] .vitem,html[data-theme="night"] .qo{color:#1c1917}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.75;padding:0 0 120px;max-width:760px;margin:0 auto;box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18)}
+header{padding:22px 18px 14px;background:linear-gradient(135deg,#1e3a5f,#0f766e);color:#fff}
+header h1{font-size:21px;line-height:1.4;margin-bottom:8px}
+header .meta{font-size:12.5px;opacity:.85}
+.stats{display:flex;gap:8px;padding:12px 14px;flex-wrap:wrap;background:#fff;
+border-bottom:1px solid #e7e5e4;position:sticky;top:0;z-index:5}
+.chip{font-size:12.5px;padding:4px 10px;border-radius:20px;border:1.5px solid;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d;border-color:#16a34a;background:#f0fdf4}
+.chip-cet6{color:#1d4ed8;border-color:#2563eb;background:#eff6ff}
+.chip-ielts{color:#c2410c;border-color:#ea580c;background:#fff7ed}
+.chip-toefl{color:#7e22ce;border-color:#9333ea;background:#faf5ff}
+#doc.hide-cet4 .lv-cet4,#doc.hide-cet6 .lv-cet6,#doc.hide-ielts .lv-ielts,#doc.hide-toefl .lv-toefl
+{background:none!important;border-bottom:none!important;color:inherit!important}
+article{padding:6px 18px}
+.intro{font-size:14px;color:#57534e;background:#f5f5f4;border-left:3px solid #0f766e;
+padding:10px 12px;margin:14px 0;border-radius:0 8px 8px 0}
+p.para{margin:13px 0;font-size:16.5px}
+.speaker{font-weight:700;color:#0f766e;font-size:14px;margin-right:6px}
+.w{cursor:pointer;border-radius:3px;padding:0 1px}
+.w:active{background:#fde68a!important}
+.lv-cet4{background:rgba(22,163,74,.13);border-bottom:2px solid #16a34a}
+.lv-cet6{background:rgba(37,99,235,.12);border-bottom:2px solid #2563eb}
+.lv-ielts{background:rgba(234,88,12,.13);border-bottom:2px solid #ea580c}
+.lv-toefl{background:rgba(147,51,234,.12);border-bottom:2px solid #9333ea}
+h2.sec{font-size:17px;margin:30px 0 6px;padding-top:18px;border-top:1px solid #e7e5e4}
+.sec-sub{font-size:12.5px;color:#78716c;margin-bottom:10px}
+.vgroup{margin-bottom:14px}
+.vgroup>h3{font-size:14px;margin:10px 0 6px;display:flex;align-items:center;gap:8px}
+.vgroup>h3 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.vitem{display:flex;gap:10px;align-items:baseline;padding:8px 10px;background:#fff;
+border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px;cursor:pointer}
+.vitem .vw{font-weight:700;font-size:15px;min-width:110px;color:#1c1917}
+.vitem .vp{font-size:12px;color:#a8a29e;min-width:90px}
+.vitem .vt{font-size:13px;color:#57534e;flex:1}
+#sheet{position:fixed;top:0;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;
+padding:18px;opacity:0;pointer-events:none;transition:opacity .2s ease}
+#sheet.open{opacity:1;pointer-events:auto}
+#backdrop{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.35);z-index:40;display:none}
+#backdrop.open{display:block}
+.card{background:#fff;border-radius:18px;padding:24px 20px 28px;max-height:78vh;overflow:auto;
+width:100%;max-width:520px;box-shadow:0 12px 40px rgba(0,0,0,.25);
+overflow-wrap:break-word;word-break:break-word}
+@media (max-width:640px){
+  #sheet{padding:12px;align-items:center}
+  .card{max-width:none;width:calc(100vw - 24px);max-height:86vh;padding:22px 18px 26px;border-radius:16px}
+  .card .cw{font-size:28px}
+  .card .cp{font-size:15px}
+  .csec{font-size:16px;line-height:1.8}
+  .clab{font-size:13px;padding:2px 10px}
+  .card .spk{font-size:17px;padding:10px 20px}
+  .card .cpy{font-size:16px;padding:12px 22px}
+  .card .x{font-size:30px;padding:8px 12px}
+}
+.card .cw{font-size:27px;font-weight:800;line-height:1.3}
+.card .cp{color:#78716c;font-size:14px;margin:4px 0 10px}
+.csec{margin-top:10px;font-size:15px;line-height:1.75}
+.clab{display:inline-block;font-size:12px;color:#fff;background:#a8a29e;border-radius:8px;
+padding:1px 9px;margin-right:8px;vertical-align:2px}
+.cen{margin-top:3px;color:#44403c}
+.cen.ex{color:#78716c;font-style:italic}
+.card .ct{font-size:17px;line-height:2;white-space:pre-line}
+.card .tags{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.card .tag{font-size:13px;padding:4px 12px;border-radius:12px;color:#fff}
+.card .note{font-size:13px;color:#a8a29e;margin-top:8px}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card .x{font-size:26px;color:#a8a29e;cursor:pointer;padding:10px 14px}
+.card .spk{font-size:16px;color:#0f766e;border:1.5px solid #0f766e;border-radius:10px;
+padding:9px 18px;cursor:pointer;background:#fff}
+.card .spk:active{background:#f0fdfa}
+.card .cpy{display:inline-block;margin-top:12px;font-size:15px;color:#fff;background:#e60012;
+border:0;border-radius:10px;padding:10px 20px;cursor:pointer}
+.card .cpy:active{opacity:.85}
+.review{margin:26px 0 10px}
+.fcwrap{max-width:520px;margin:0 auto}
+.fccard{perspective:800px;cursor:pointer}
+.fcinner{position:relative;height:250px;transform-style:preserve-3d;transition:transform .35s}
+.fccard.flipped .fcinner{transform:rotateY(180deg)}
+.fcfront,.fcback{position:absolute;inset:0;backface-visibility:hidden;
+-webkit-backface-visibility:hidden;background:#fff;border:1.5px solid #e7e5e4;
+border-radius:16px;display:flex;flex-direction:column;align-items:center;
+justify-content:center;gap:6px;padding:20px;text-align:center}
+.fcback{transform:rotateY(180deg);background:#f0fdfa}
+.fcw{font-size:30px;font-weight:800;line-height:1.3}
+.fcp{color:#78716c;font-size:15px}
+.fct{font-size:18px;line-height:1.8}
+.fcback .spk{margin-top:8px}
+.fcctl{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.fcctl button{font-size:15px;border-radius:12px;padding:10px 22px;cursor:pointer;border:1.5px solid}
+#fcNo{color:#b91c1c;border-color:#fca5a5;background:#fef2f2}
+#fcYes{color:#15803d;border-color:#86efac;background:#f0fdf4}
+.fcctl button:active{opacity:.7}
+.fcprog{font-size:13px;color:#78716c}
+.fcpp{color:#78716c;font-size:13px}
+.fccn{font-size:12px;color:#0f766e;background:#fff;border:1px solid #99f6e4;border-radius:8px;padding:3px 10px;line-height:1.55;display:none}
+.fcex{font-size:13.5px;font-style:italic;color:#44403c;line-height:1.7;padding:0 8px}
+.fcexzh{font-size:13px;color:#78716c}
+.fcuse{font-size:13px;color:#0f766e;margin-top:4px;line-height:1.6}
+.fcinner.t2{height:520px}
+.fcinner.t3{height:640px}
+.fcfront.tall,.fcback.tall{justify-content:flex-start;overflow-y:auto;padding-top:16px}
+.fcfront.tall{padding-top:42px}
+.fcgloss{color:#57534e;font-size:16px;margin-top:2px}
+.fcscenes{width:100%;text-align:left;margin-top:10px}
+.fcsc-t{font-size:12.5px;font-weight:700;color:#b91c1c;margin-bottom:2px;text-align:center;line-height:1.6}
+.fcsc1{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:8px 10px;margin:6px 0;font-size:13px;line-height:1.65;text-align:left}
+.fcsc1 .sqq{display:block;margin-top:2px;font-style:italic;color:#44403c}
+.fcsc1 .stw{display:block;margin-top:4px;color:#b91c1c;font-size:12.5px;font-weight:700}
+.fcscb{width:100%;margin-top:10px}
+.fcscb .fcsc1{background:#fff;border-color:#a7f3d0}
+.fcscb .fcsc1 .sex{font-weight:600}
+.fcscb .fcsc1 .sezh{display:block;color:#78716c;font-size:12.5px}
+.fcnote{font-size:12.5px;color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:6px 10px;margin-top:8px;line-height:1.6;text-align:left;width:100%}
+.fcsc1 .stag{display:inline-block;background:#ffedd5;color:#9a3412;font-size:11px;font-weight:700;border-radius:20px;padding:1px 9px;margin-bottom:4px}
+.fcfoot{margin-top:12px;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:10px 8px;font-size:15px;color:#7c4a10;text-align:center;line-height:1.7}
+.fcw.small{font-size:21px}
+.fcfoot b{color:#b91c1c}
+.fcpat{width:100%;margin-top:10px;text-align:left}
+.fcpat1{font-size:13px;line-height:1.7;margin:3px 0}
+.fcpat1 b{color:#047857}
+.fctrig{font-size:13px;color:#7c2d12;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:8px 11px;margin-top:10px;line-height:1.7;text-align:left;width:100%}
+.fctrig b{color:#c2410c}
+/* quiz + translation */
+.quiz{margin:14px 0}
+.q{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.qstem{font-size:15px;margin-bottom:10px;line-height:1.9}
+.qn{color:#c0392b;font-weight:800;margin-right:6px}
+.qopts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.qo{font-size:14px;padding:9px 10px;border-radius:10px;border:1.5px solid #e7e5e4;background:#fafaf9;cursor:pointer;font-family:inherit}
+.qo.ok{background:#f0fdf4;border-color:#16a34a;color:#15803d;font-weight:700}
+.qo.bad{background:#fef2f2;border-color:#dc2626;color:#b91c1c}
+.qo:active{opacity:.75}
+.qexp{margin-top:10px;font-size:13.5px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.8}
+.qfull{color:#78716c;font-size:12.5px;font-style:italic}
+.qfullzh{color:#0f766e;font-size:12.5px}
+.qscore{font-size:14px;font-weight:700;color:#0f766e;margin:8px 2px}
+.trans{margin:14px 0}
+.titem{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.tzh{font-size:15px;margin-bottom:10px;line-height:1.8}
+.tin{width:100%;font-size:14px;border:1.5px solid #e7e5e4;border-radius:8px;padding:8px 10px;font-family:inherit;resize:vertical;box-sizing:border-box}
+.tshow{margin-top:8px;font-size:13.5px;color:#0f766e;background:#f0fdfa;border:1.5px solid #0f766e;border-radius:20px;padding:6px 20px;cursor:pointer;font-family:inherit}
+.tans{margin-top:10px;font-size:14px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.9}
+.fcdone{text-align:center;padding:26px 10px;font-size:17px}
+.fcdone button{display:block;margin:14px auto 0;font-size:15px;color:#0f766e;
+background:#fff;border:1.5px solid #0f766e;border-radius:12px;padding:10px 26px;cursor:pointer}
+.pwrap{margin:0}
+.trow{text-align:right;margin:-4px 0 8px}
+.trbtn{font-size:12.5px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;
+border-radius:12px;padding:3px 12px;cursor:pointer}
+.trbtn:active{background:#ccfbf1}
+.trtext{font-size:14.5px;color:#44403c;background:#f0fdfa;border-radius:10px;
+padding:12px 14px;margin:0 0 12px;line-height:1.9}
+.trtext[hidden]{display:none}
+.chip-spk{color:#0f766e;border-color:#0f766e;background:#f0fdfa}
+.chip-voice{color:#7c3aed;border-color:#7c3aed;background:#f5f3ff}
+.zh-toggle{display:inline-block;margin:8px 0 0;font-size:12px;color:#a8a29e;background:transparent;border:1px solid #e7e5e4;border-radius:999px;padding:2px 12px;cursor:pointer}
+.zh-toggle.on{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.zhwrap .zh{margin-top:6px}
+.speedbar{display:flex;align-items:center;gap:10px;margin:10px 0 4px;flex-wrap:wrap}
+.speed-btn{font-size:13px;color:#0f766e;background:#f0fdfa;border:1px solid #0f766e;border-radius:999px;padding:4px 14px;cursor:pointer}
+.speed-btn.running{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.speed-res{font-size:12.5px;color:#a8a29e}
+.fcmode{font-size:12px;color:#7c3aed;background:#f5f3ff;border:1px solid #7c3aed;border-radius:999px;padding:2px 12px;cursor:pointer;margin-left:6px;vertical-align:1px}
+footer{padding:20px 18px;font-size:12px;color:#a8a29e;text-align:center}
+.prow{display:flex;gap:10px;margin:13px 0}
+.prow .para{margin:0;font-size:15.5px}
+.pencol{flex:1.15;min-width:0}
+.pzhcol{flex:1;min-width:0;font-size:13.5px;line-height:1.8;color:#44403c;border-left:1px solid #e7e5e4;padding-left:10px}
+.kvlist{margin-bottom:6px}
+.kvitem{padding:9px 10px;background:#fff;border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px}
+.kvrow{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.kvw{font-weight:700;font-size:15.5px}
+.kvp{font-size:12.5px;color:#a8a29e}
+.kvpos{font-size:12px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;border-radius:10px;padding:1px 8px}
+.kvzh{font-size:13.5px;color:#44403c;flex:1}
+.kvex{font-size:13px;color:#78716c;margin-top:3px;line-height:1.6}
+/* ---- TED-notes (PDF) style overrides ---- */
+html{background:var(--tbg)}
+body{font-family:Georgia,'Times New Roman','Songti SC','SimSun','Noto Serif SC',serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.7;padding:18px 18px 120px;max-width:760px;margin:0 auto;
+box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18);font-size:11pt}
+.doc-head{border-bottom:3px double #c0392b;padding-bottom:14px;margin-bottom:18px;background:none;color:var(--tink)}
+.doc-brand{color:#eb0028;font-weight:900;font-size:24pt;letter-spacing:4px;line-height:1.2}
+.doc-head h1{font-size:16pt;margin:8px 0 4px}
+.doc-head .meta{font-size:9.5pt;color:var(--tsub);margin-top:4px}
+.stats{display:flex;gap:14px;padding:10px 0;flex-wrap:wrap;border-bottom:1px solid #e8e2da;position:static;background:transparent}
+.chip{font-size:10pt;padding:0;border:0;background:none;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d}
+.chip-cet6{color:#1d4ed8}
+.chip-ielts{color:#c2410c}
+.chip-toefl{color:#7e22ce}
+.chip-spk{color:#0f766e}
+article{padding:6px 0}
+.intro{font-size:10.5pt;color:var(--tsub);line-height:1.8;text-align:justify;margin:6px 0 14px;background:none;border:0;padding:0;border-radius:0}
+.para{break-inside:avoid;padding-top:8px;margin-bottom:16px}
+.pnum{font-size:8pt;color:#c9bfae;letter-spacing:3px;margin-bottom:4px}
+.cols{display:table;width:100%;border-collapse:collapse}
+.text{display:table-cell;width:72%;vertical-align:top;padding-right:16px}
+.notes{display:table-cell;vertical-align:top;border-left:1px solid #e8e2da;padding-left:12px;font-size:9.5pt;line-height:1.65}
+.ni{margin-bottom:5px;break-inside:avoid}
+.nw{font-weight:700;color:var(--tink)}
+.phon{color:#5a7d9a;font-size:8.5pt}
+.pos{color:#8a6d3b;font-style:italic;font-size:8.5pt}
+.ex{display:block;font-size:8.5pt;color:var(--tsub);font-style:italic;margin-top:2px;line-height:1.5}
+.use{display:block;font-size:8.5pt;color:#0f766e;margin-top:2px;line-height:1.5}
+.en{font-size:11pt;line-height:1.8;text-align:justify;margin:0 0 6px}
+.zh{font-size:10pt;line-height:1.8;color:var(--tsub);margin:0;text-align:justify}
+.speaker{font-size:10.5pt}
+.vw{font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:#c0392b}
+h2.sec{font-size:13pt;border-left:4px solid #c0392b;padding-left:10px;margin:30px 0 10px;border-top:0;padding-top:0}
+.sec-sub{font-size:9.5pt;color:var(--tsub);margin-bottom:10px}
+.vocab-all{columns:2;column-gap:20px;font-size:9.5pt;line-height:1.7}
+footer{padding:20px 0;font-size:9pt;color:var(--tsub);text-align:center}
+
+.artsec{border-top:3px double #c0392b;padding-top:14px;margin:22px 0}
+.artsec>h2{font-size:15pt;margin:0 0 4px}
+.artsec .ameta{font-size:9.5pt;color:#777;padding-bottom:10px}
+.artsec .abody{padding:0}
+.art-head{display:flex;align-items:flex-start;gap:16px}
+.art-text{flex:1;min-width:0}
+.art-img{width:180px;max-width:32%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;flex:none}
+.idx{margin:6px 0 18px}
+.idx a{display:block;padding:7px 0;color:#1a1a1a;text-decoration:none;
+font-size:11pt;border-bottom:1px solid #f0ede8}
+.idx a:last-child{border-bottom:none}
+.idx a small{display:block;color:#999;font-size:9.5pt;margin-top:2px}
+.idx a .n{color:#c0392b;font-weight:700;margin-right:6px}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+</style></head>
+<body>
+<header class="doc-head"><div class="doc-brand">每日英语精读</div><h1>2026-12-18 · 1 篇热点新闻</h1><div class="meta">共 195 词 ｜ 点击任意单词查词发音 ｜ 正文左英文右中文，右侧为本段重点词汇</div></header>
+<div class="stats"><span class="chip chip-cet4 off" data-lv="cet4">四级<small>53</small></span><span class="chip chip-cet6 off" data-lv="cet6">六级<small>3</small></span><span class="chip chip-ielts off" data-lv="ielts">雅思<small>20</small></span><span class="chip chip-toefl off" data-lv="toefl">托福<small>5</small></span><span class="chip chip-spk" id="autospk">🔊 点词发音：开</span><span class="chip chip-voice" id="voiceMode">🎙 语音：本机</span>
+<span style="font-size:9.5pt;color:#999;align-self:center">点按级别显示该级别标色（默认关闭）</span></div>
+<article id="doc" class="hide-cet4 hide-cet6 hide-ielts hide-toefl">
+<div class="idx"><a href="#art0"><span class="n">1</span>Fake TV show shocks Denmark<small>News in Levels · Level 3 · 195 词</small></a></div><section class="artsec" id="art0"><div class="art-head"><div class="art-text"><h2>1. Fake TV show shocks Denmark</h2><div class="ameta">News in Levels · Level 3 · 2026-12-17 · <a href="https://www.newsinlevels.com/products/fake-tv-show-shocks-denmark-level-3/" style="color:#0f766e">原文链接</a></div></div><img class="art-img" src="data:image/jpeg;base64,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" alt=""></div><div class="abody"><div class="intro">📖 丹麦一家公共电视台播出一档“真人版《楚门秀》”：喜剧演员被149人联手蒙在鼓里四个月，还为此离开刚出生的宝宝。节目一播出就遭公众强烈反弹，高管纷纷辞职道歉。这篇短小好读，scandal、backlash、deception 等词在新闻里极高频，值得精读。</div><div class="speedbar"><button type="button" class="speed-btn" data-words="156" data-title="Fake TV show shocks Denmark">⏱ 测速</button><span class="speed-res"></span></div><section class="para"><div class="pnum">¶ 1</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="a">A</span> <span class="w lv-cet4" data-k="major">major</span> <span class="w lv-cet4 vw" data-k="scandal">scandal</span> <span class="w" data-k="has">has</span> <span class="w lv-cet6" data-k="erupted">erupted</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w" data-k="denmark">Denmark</span> <span class="w" data-k="after">after</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="public">public</span> <span class="w vw" data-k="broadcaster">broadcaster</span> <span class="w lv-ielts" data-k="aired">aired</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="reality">reality</span> <span class="w lv-ielts" data-k="tv">TV</span> <span class="w" data-k="show">show</span> <span class="w lv-cet4" data-k="compared">compared</span> <span class="w" data-k="to">to</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="real">real</span>-<span class="w" data-k="life">life</span> <span class="w lv-cet4" data-k="version">version</span> <span class="w" data-k="of">of</span> <span class="w" data-k="the">The</span> <span class="w" data-k="truman">Truman</span> <span class="w" data-k="show">Show</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>丹麦爆发了一桩大丑闻：一家公共广播机构播出了一档真人秀节目，被比作现实版的《楚门秀》。</p></div></div><aside class="notes"><div class="ni"><span class="nw">scandal</span> <span class="phon">/&#x27;skændәl/</span> <span class="pos">n.</span> 丑闻；中伤；耻辱；反感；流言蜚语<span class="ex">e.g. The school tried to hide the scandal, but parents soon found out.</span><span class="use">💡 场合：新闻报道高频词，指引发公众愤怒的丑闻，常带贬义。</span></div><div class="ni"><span class="nw">broadcaster</span> <span class="phon">/&#x27;brɒ:dkæstә/</span> <span class="pos">n.</span> 播送者；广播装置；播种机<span class="ex">e.g. The broadcaster will show the match live on Sunday night.</span><span class="use">💡 场合：新闻与媒体行业用语，指广播电视机构或播音员。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 2</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="for">For</span> <span class="w" data-k="four">four</span> <span class="w lv-ielts" data-k="months">months</span>, <span class="w" data-k="danish">Danish</span> <span class="w" data-k="comedian">comedian</span> <span class="w" data-k="rasmus">Rasmus</span> <span class="w" data-k="spent">spent</span> <span class="w lv-ielts" data-k="time">time</span> <span class="w" data-k="away">away</span> <span class="w" data-k="from">from</span> <span class="w" data-k="his">his</span> <span class="w" data-k="newborn">newborn</span> <span class="w" data-k="baby">baby</span> <span class="w" data-k="believing">believing</span> <span class="w" data-k="he">he</span> <span class="w" data-k="was">was</span> <span class="w lv-ielts" data-k="filming">filming</span> <span class="w" data-k="his">his</span> <span class="w lv-cet4" data-k="dream">dream</span> <span class="w lv-cet4" data-k="comedy">comedy</span> <span class="w lv-cet4" data-k="movie">movie</span>. <span class="w lv-ielts" data-k="in">In</span> <span class="w lv-cet4" data-k="reality">reality</span>, <span class="w" data-k="it">it</span> <span class="w" data-k="was">was</span> <span class="w" data-k="an">an</span> <span class="w lv-cet4 vw" data-k="elaborate">elaborate</span> <span class="w" data-k="hidden">hidden</span>-<span class="w lv-cet4" data-k="camera">camera</span> <span class="w vw" data-k="prank">prank</span> <span class="w" data-k="that">that</span> <span class="w lv-toefl" data-k="involved">involved</span> 149 <span class="w" data-k="people">people</span>, <span class="w lv-cet4" data-k="including">including</span> <span class="w" data-k="some">some</span> <span class="w" data-k="of">of</span> <span class="w" data-k="his">his</span> <span class="w lv-toefl" data-k="close">close</span> <span class="w" data-k="friends">friends</span>. <span class="w" data-k="after">After</span> <span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="series">series</span> <span class="w lv-cet4" data-k="premiered">premiered</span> <span class="w lv-ielts" data-k="on">on</span> <span class="w lv-ielts" data-k="tv">TV</span>, <span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="network">network</span> <span class="w" data-k="quickly">quickly</span> <span class="w lv-cet4" data-k="removed">removed</span> <span class="w" data-k="it">it</span> <span class="w lv-cet6" data-k="amid">amid</span> <span class="w lv-cet4" data-k="intense">intense</span> <span class="w lv-cet4" data-k="public">public</span> <span class="w vw" data-k="backlash">backlash</span>. <span class="w" data-k="rasmus">Rasmus</span> <span class="w lv-cet4" data-k="described">described</span> <span class="w" data-k="the">the</span> <span class="w lv-toefl vw" data-k="deception">deception</span> <span class="w lv-ielts" data-k="as">as</span> <span class="w" data-k="deeply">deeply</span> <span class="w lv-cet4 vw" data-k="embarrassing">embarrassing</span> <span class="w" data-k="and">and</span> <span class="w lv-toefl" data-k="felt">felt</span> <span class="w lv-cet4" data-k="betrayed">betrayed</span> <span class="w" data-k="by">by</span> <span class="w" data-k="friends">friends</span> <span class="w" data-k="who">who</span> <span class="w" data-k="wrongly">wrongly</span> <span class="w lv-cet4" data-k="assumed">assumed</span> <span class="w" data-k="he">he</span> <span class="w" data-k="would">would</span> <span class="w" data-k="find">find</span> <span class="w" data-k="it">it</span> <span class="w lv-cet4" data-k="funny">funny</span>. <span class="w lv-ielts" data-k="reports">Reports</span> <span class="w" data-k="also">also</span> <span class="w lv-cet4" data-k="revealed">revealed</span> <span class="w" data-k="strong">strong</span> <span class="w lv-cet4" data-k="financial">financial</span> <span class="w lv-cet4" data-k="pressure">pressure</span>, <span class="w lv-ielts" data-k="as">as</span> <span class="w" data-k="he">he</span> <span class="w" data-k="was">was</span> <span class="w lv-cet4" data-k="offered">offered</span> <span class="w" data-k="ten">ten</span> <span class="w lv-ielts" data-k="times">times</span> <span class="w" data-k="more">more</span> <span class="w lv-ielts" data-k="money">money</span> <span class="w" data-k="if">if</span> <span class="w" data-k="he">he</span> <span class="w" data-k="agreed">agreed</span> <span class="w" data-k="to">to</span> <span class="w lv-ielts" data-k="let">let</span> <span class="w" data-k="the">the</span> <span class="w" data-k="show">show</span> <span class="w lv-cet4" data-k="broadcast">broadcast</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>四个月里，丹麦喜剧演员拉斯穆斯离开自己刚出生的宝宝，以为自己在拍摄梦想中的喜剧电影。实际上，这是一场精心策划的隐藏摄像机恶作剧，共有149人参与，其中包括他的一些亲密朋友。该剧在电视上首播后，电视台在公众的强烈反弹中迅速将其下架。拉斯穆斯称这场欺骗令人深感难堪，并觉得被朋友们背叛了——他们错误地以为他会觉得这很好笑。报道还披露了巨大的经济压力：据称，如果他同意让节目播出，他能拿到十倍的钱。</p></div></div><aside class="notes"><div class="ni"><span class="nw">elaborate</span> <span class="phon">/i&#x27;læbәreit/</span> <span class="pos">a.</span> 精细的；详尽的；精心计划(或制作)的<span class="ex">e.g. She made an elaborate plan for her daughter&#x27;s birthday party.</span><span class="use">💡 场合：正式书面与新闻常用，强调计划复杂、细节周全；日常口语可用 detailed 代替。</span></div><div class="ni"><span class="nw">prank</span> <span class="phon">/præŋk/</span> <span class="pos">n.</span> 开玩笑；恶作剧；戏谑<span class="ex">e.g. My brother hid my shoes as a prank, but I was not amused.</span><span class="use">💡 场合：日常口语高频，指捉弄人的玩笑；过火时带贬义。</span></div><div class="ni"><span class="nw">backlash</span> <span class="phon">/&#x27;bæklæʃ/</span> <span class="pos">n.</span> 后冲；强烈反对<span class="ex">e.g. The new rule caused a backlash from parents and teachers.</span><span class="use">💡 场合：新闻报道极高频，指公众对某决定强烈的愤怒反应。</span></div><div class="ni"><span class="nw">deception</span> <span class="phon">/di&#x27;sepʃәn/</span> <span class="pos">n.</span> 欺骗；诡计<span class="ex">e.g. He felt hurt when he discovered the deception.</span><span class="use">💡 场合：正式书面与新闻常用，比 lying 更重，指蓄意欺骗。</span></div><div class="ni"><span class="nw">embarrassing</span> <span class="phon">/im&#x27;bærәsiŋ/</span> <span class="pos">a.</span> 令人为难的；麻烦的<span class="ex">e.g. It was embarrassing to forget my lines on stage.</span><span class="use">💡 场合：日常口语高频，形容事情令人难堪、丢脸。</span></div><div class="ni"><span class="nw">betray</span> <span class="phon">/bi&#x27;trei/</span> <span class="pos">vt.</span> 出卖；背叛；辜负；暴露<span class="ex">e.g. A true friend would never betray your trust.</span><span class="use">💡 场合：日常与新闻都常用，指背叛朋友、信任或秘密，语气较重。</span></div><div class="ni"><span class="nw">be compared to</span> <span class="pos">短语</span> 被比作；与……相比<span class="ex">e.g. Our small town is often compared to a painting.</span><span class="use">💡 场合：新闻与日常都常用，介绍新事物时拿熟悉的东西打比方。</span></div><div class="ni"><span class="nw">find something funny</span> <span class="pos">短语</span> 觉得某事好笑<span class="ex">e.g. Children find it funny when the dog wears a hat.</span><span class="use">💡 场合：日常口语极高频，表达主观感受。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 3</div><div class="cols"><div class="text"><p class="en"><span class="w lv-cet4" data-k="although">Although</span> <span class="w lv-cet4" data-k="experts">experts</span> <span class="w lv-toefl" data-k="note">note</span> <span class="w" data-k="that">that</span> <span class="w" data-k="danish">Danish</span> <span class="w lv-cet4" data-k="culture">culture</span> <span class="w lv-ielts" data-k="prizes">prizes</span> <span class="w" data-k="dry">dry</span> <span class="w lv-cet4" data-k="humor">humor</span> <span class="w" data-k="and">and</span> <span class="w lv-cet4" data-k="being">being</span> <span class="w" data-k="able">able</span> <span class="w" data-k="to">to</span> <span class="w" data-k="laugh">laugh</span> <span class="w" data-k="at">at</span> <span class="w lv-cet4" data-k="oneself">oneself</span>, <span class="w" data-k="an">an</span> <span class="w lv-cet4" data-k="internal">internal</span> <span class="w lv-cet4 vw" data-k="investigation">investigation</span> <span class="w lv-cet4" data-k="found">found</span> <span class="w lv-cet4" data-k="serious">serious</span> <span class="w lv-cet6 vw" data-k="ethical">ethical</span> <span class="w lv-cet4" data-k="failures">failures</span>. <span class="w lv-cet4" data-k="consequently">Consequently</span>, <span class="w lv-ielts" data-k="tv">TV</span>’<span class="w" data-k="s">s</span> <span class="w" data-k="ceo">CEO</span> <span class="w" data-k="and">and</span> <span class="w lv-ielts" data-k="several">several</span> <span class="w lv-cet4" data-k="senior">senior</span> <span class="w lv-cet4" data-k="executives">executives</span> <span class="w lv-cet4" data-k="resigned">resigned</span> <span class="w" data-k="and">and</span> <span class="w lv-cet4" data-k="issued">issued</span> <span class="w lv-cet4" data-k="formal">formal</span> <span class="w lv-cet4" data-k="apologies">apologies</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>尽管专家指出，丹麦文化推崇冷幽默和自嘲的能力，但一项内部调查发现了严重的道德问题。因此，电视台的首席执行官和几位高级管理人员辞职，并正式道歉。</p></div></div><aside class="notes"><div class="ni"><span class="nw">ethical</span> <span class="phon">/&#x27;eθikәl/</span> <span class="pos">a.</span> 伦理的；民族的；民族特有的<span class="ex">e.g. Doctors must follow ethical rules when treating patients.</span><span class="use">💡 场合：正式书面、新闻与职场常用，指符合道德的；反义 unethical。</span></div><div class="ni"><span class="nw">investigation</span> <span class="phon">/in.vesti&#x27;geiʃәn/</span> <span class="pos">n.</span> 调查；审查<span class="ex">e.g. The police opened an investigation into the accident.</span><span class="use">💡 场合：新闻与正式场合高频，指正式调查。</span></div><div class="ni"><span class="nw">executive</span> <span class="phon">/ig&#x27;zekjutiv/</span> <span class="pos">n.</span> （公司）高级管理人员；高管<span class="ex">e.g. She became a senior executive at the company at age 35.</span><span class="use">💡 场合：新闻与职场用语，指公司高管；也可作形容词“行政的”。</span></div><div class="ni"><span class="nw">laugh at oneself</span> <span class="pos">短语</span> 自嘲；拿自己开玩笑<span class="ex">e.g. If you can laugh at yourself, mistakes feel less heavy.</span><span class="use">💡 场合：日常口语与文化评论常用，是积极的幽默态度。</span></div><div class="ni"><span class="nw">issue an apology</span> <span class="pos">短语</span> 发表道歉；正式道歉<span class="ex">e.g. The company issued an apology after the delay.</span><span class="use">💡 场合：新闻与正式场合用语，比 say sorry 正式得多。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 4</div><div class="cols"><div class="text"><p class="en"><span class="w lv-ielts" data-k="difficult">Difficult</span> <span class="w lv-ielts" data-k="words">words</span>: <span class="w lv-cet4 vw" data-k="elaborate">elaborate</span> (<span class="w" data-k="very">very</span> <span class="w" data-k="carefully">carefully</span> <span class="w lv-ielts" data-k="planned">planned</span>), <span class="w vw" data-k="backlash">backlash</span> (<span class="w" data-k="a">a</span> <span class="w" data-k="strong">strong</span>, <span class="w lv-ielts" data-k="angry">angry</span> <span class="w lv-cet4" data-k="negative">negative</span> <span class="w lv-cet4" data-k="reaction">reaction</span> <span class="w" data-k="from">from</span> <span class="w" data-k="a">a</span> <span class="w" data-k="large">large</span> <span class="w lv-ielts" data-k="number">number</span> <span class="w" data-k="of">of</span> <span class="w" data-k="people">people</span> <span class="w lv-cet4" data-k="against">against</span> <span class="w" data-k="an">an</span> <span class="w lv-cet4" data-k="event">event</span>, <span class="w lv-cet4" data-k="decision">decision</span>, <span class="w" data-k="or">or</span> <span class="w" data-k="show">show</span>), <span class="w lv-toefl vw" data-k="deception">deception</span> (<span class="w lv-cet4" data-k="hiding">hiding</span> <span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="truth">truth</span> <span class="w" data-k="or">or</span> <span class="w lv-ielts" data-k="making">making</span> <span class="w" data-k="someone">someone</span> <span class="w" data-k="believe">believe</span> <span class="w" data-k="something">something</span> <span class="w" data-k="that">that</span> <span class="w" data-k="is">is</span> <span class="w" data-k="not">not</span> <span class="w" data-k="true">true</span>).</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>生词：elaborate（精心策划的），backlash（许多人对某事件、决定或节目产生的强烈愤怒的负面反应），deception（隐瞒真相，或让某人相信不真实的事情）。</p></div></div><aside class="notes"></aside></div></section><h2 class="sec">📚 重点词汇与短语</h2><div class="vocab-all"><div class="ni"><span class="nw">scandal</span> <span class="phon">/&#x27;skændәl/</span> <span class="pos">n.</span> 丑闻；中伤；耻辱；反感；流言蜚语<span class="ex">e.g. The school tried to hide the scandal, but parents soon found out.</span><span class="use">💡 场合：新闻报道高频词，指引发公众愤怒的丑闻，常带贬义。</span></div><div class="ni"><span class="nw">broadcaster</span> <span class="phon">/&#x27;brɒ:dkæstә/</span> <span class="pos">n.</span> 播送者；广播装置；播种机<span class="ex">e.g. The broadcaster will show the match live on Sunday night.</span><span class="use">💡 场合：新闻与媒体行业用语，指广播电视机构或播音员。</span></div><div class="ni"><span class="nw">elaborate</span> <span class="phon">/i&#x27;læbәreit/</span> <span class="pos">a.</span> 精细的；详尽的；精心计划(或制作)的<span class="ex">e.g. She made an elaborate plan for her daughter&#x27;s birthday party.</span><span class="use">💡 场合：正式书面与新闻常用，强调计划复杂、细节周全；日常口语可用 detailed 代替。</span></div><div class="ni"><span class="nw">prank</span> <span class="phon">/præŋk/</span> <span class="pos">n.</span> 开玩笑；恶作剧；戏谑<span class="ex">e.g. My brother hid my shoes as a prank, but I was not amused.</span><span class="use">💡 场合：日常口语高频，指捉弄人的玩笑；过火时带贬义。</span></div><div class="ni"><span class="nw">backlash</span> <span class="phon">/&#x27;bæklæʃ/</span> <span class="pos">n.</span> 后冲；强烈反对<span class="ex">e.g. The new rule caused a backlash from parents and teachers.</span><span class="use">💡 场合：新闻报道极高频，指公众对某决定强烈的愤怒反应。</span></div><div class="ni"><span class="nw">deception</span> <span class="phon">/di&#x27;sepʃәn/</span> <span class="pos">n.</span> 欺骗；诡计<span class="ex">e.g. He felt hurt when he discovered the deception.</span><span class="use">💡 场合：正式书面与新闻常用，比 lying 更重，指蓄意欺骗。</span></div><div class="ni"><span class="nw">embarrassing</span> <span class="phon">/im&#x27;bærәsiŋ/</span> <span class="pos">a.</span> 令人为难的；麻烦的<span class="ex">e.g. It was embarrassing to forget my lines on stage.</span><span class="use">💡 场合：日常口语高频，形容事情令人难堪、丢脸。</span></div><div class="ni"><span class="nw">betray</span> <span class="phon">/bi&#x27;trei/</span> <span class="pos">vt.</span> 出卖；背叛；辜负；暴露<span class="ex">e.g. A true friend would never betray your trust.</span><span class="use">💡 场合：日常与新闻都常用，指背叛朋友、信任或秘密，语气较重。</span></div><div class="ni"><span class="nw">ethical</span> <span class="phon">/&#x27;eθikәl/</span> <span class="pos">a.</span> 伦理的；民族的；民族特有的<span class="ex">e.g. Doctors must follow ethical rules when treating patients.</span><span class="use">💡 场合：正式书面、新闻与职场常用，指符合道德的；反义 unethical。</span></div><div class="ni"><span class="nw">investigation</span> <span class="phon">/in.vesti&#x27;geiʃәn/</span> <span class="pos">n.</span> 调查；审查<span class="ex">e.g. The police opened an investigation into the accident.</span><span class="use">💡 场合：新闻与正式场合高频，指正式调查。</span></div><div class="ni"><span class="nw">executive</span> <span class="phon">/ig&#x27;zekjutiv/</span> <span class="pos">n.</span> （公司）高级管理人员；高管<span class="ex">e.g. She became a senior executive at the company at age 35.</span><span class="use">💡 场合：新闻与职场用语，指公司高管；也可作形容词“行政的”。</span></div><div class="ni"><span class="nw">be compared to</span> <span class="pos">短语</span> 被比作；与……相比<span class="ex">e.g. Our small town is often compared to a painting.</span><span class="use">💡 场合：新闻与日常都常用，介绍新事物时拿熟悉的东西打比方。</span></div><div class="ni"><span class="nw">laugh at oneself</span> <span class="pos">短语</span> 自嘲；拿自己开玩笑<span class="ex">e.g. If you can laugh at yourself, mistakes feel less heavy.</span><span class="use">💡 场合：日常口语与文化评论常用，是积极的幽默态度。</span></div><div class="ni"><span class="nw">find something funny</span> <span class="pos">短语</span> 觉得某事好笑<span class="ex">e.g. Children find it funny when the dog wears a hat.</span><span class="use">💡 场合：日常口语极高频，表达主观感受。</span></div><div class="ni"><span class="nw">issue an apology</span> <span class="pos">短语</span> 发表道歉；正式道歉<span class="ex">e.g. The company issued an apology after the delay.</span><span class="use">💡 场合：新闻与正式场合用语，比 say sorry 正式得多。</span></div></div><h2 class="sec">📝 语义小测</h2><div class="sec-sub">根据英文语境，选出填空处最合适的单词或短语（12 题）</div><div class="quiz"><div class="q" data-ans="1"><div class="qstem"><span class="qn">1.</span> The company ____ after the delay.</div><div class="qopts"><button class="qo" data-i="0">find something funny</button><button class="qo" data-i="1">issued an apology</button><button class="qo" data-i="2">be compared to</button><button class="qo" data-i="3">laugh at oneself</button></div><div class="qexp" hidden>✓ <b>issued an apology</b>（issue an apology 的变形）　发表道歉；正式道歉<br><span class="qfull">The company issued an apology after the delay.</span><br><span class="qfullzh">延误之后，公司发表了道歉声明。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">2.</span> The new rule caused a ____ from parents and teachers.</div><div class="qopts"><button class="qo" data-i="0">elaborate</button><button class="qo" data-i="1">prank</button><button class="qo" data-i="2">backlash</button><button class="qo" data-i="3">betray</button></div><div class="qexp" hidden>✓ <b>backlash</b>　后冲；强烈反对<br><span class="qfull">The new rule caused a backlash from parents and teachers.</span><br><span class="qfullzh">新规定引发了家长和老师们的强烈反弹。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">3.</span> She became a senior ____ at the company at age 35.</div><div class="qopts"><button class="qo" data-i="0">executive</button><button class="qo" data-i="1">deception</button><button class="qo" data-i="2">investigation</button><button class="qo" data-i="3">embarrassing</button></div><div class="qexp" hidden>✓ <b>executive</b>　（公司）高级管理人员；高管<br><span class="qfull">She became a senior executive at the company at age 35.</span><br><span class="qfullzh">她35岁就成了公司的高级管理人员。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">4.</span> My brother hid my shoes as a ____, but I was not amused.</div><div class="qopts"><button class="qo" data-i="0">backlash</button><button class="qo" data-i="1">prank</button><button class="qo" data-i="2">broadcaster</button><button class="qo" data-i="3">executive</button></div><div class="qexp" hidden>✓ <b>prank</b>　开玩笑；恶作剧；戏谑<br><span class="qfull">My brother hid my shoes as a prank, but I was not amused.</span><br><span class="qfullzh">我弟弟把我的鞋藏起来当恶作剧，但我一点也不觉得好笑。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">5.</span> The ____ will show the match live on Sunday night.</div><div class="qopts"><button class="qo" data-i="0">scandal</button><button class="qo" data-i="1">prank</button><button class="qo" data-i="2">broadcaster</button><button class="qo" data-i="3">investigation</button></div><div class="qexp" hidden>✓ <b>broadcaster</b>　播送者；广播装置；播种机<br><span class="qfull">The broadcaster will show the match live on Sunday night.</span><br><span class="qfullzh">这家广播机构将在周日晚直播这场比赛。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">6.</span> Doctors must follow ____ rules when treating patients.</div><div class="qopts"><button class="qo" data-i="0">investigation</button><button class="qo" data-i="1">embarrassing</button><button class="qo" data-i="2">backlash</button><button class="qo" data-i="3">ethical</button></div><div class="qexp" hidden>✓ <b>ethical</b>　伦理的；民族的；民族特有的<br><span class="qfull">Doctors must follow ethical rules when treating patients.</span><br><span class="qfullzh">医生治疗病人时必须遵守道德规范。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">7.</span> It was ____ to forget my lines on stage.</div><div class="qopts"><button class="qo" data-i="0">elaborate</button><button class="qo" data-i="1">executive</button><button class="qo" data-i="2">ethical</button><button class="qo" data-i="3">embarrassing</button></div><div class="qexp" hidden>✓ <b>embarrassing</b>　令人为难的；麻烦的<br><span class="qfull">It was embarrassing to forget my lines on stage.</span><br><span class="qfullzh">在舞台上忘词真是太难堪了。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">8.</span> A true friend would never ____ your trust.</div><div class="qopts"><button class="qo" data-i="0">scandal</button><button class="qo" data-i="1">investigation</button><button class="qo" data-i="2">executive</button><button class="qo" data-i="3">betray</button></div><div class="qexp" hidden>✓ <b>betray</b>　出卖；背叛；辜负；暴露<br><span class="qfull">A true friend would never betray your trust.</span><br><span class="qfullzh">真正的朋友永远不会辜负你的信任。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">9.</span> She made an ____ plan for her daughter&#x27;s birthday party.</div><div class="qopts"><button class="qo" data-i="0">backlash</button><button class="qo" data-i="1">prank</button><button class="qo" data-i="2">scandal</button><button class="qo" data-i="3">elaborate</button></div><div class="qexp" hidden>✓ <b>elaborate</b>　精细的；详尽的；精心计划(或制作)的<br><span class="qfull">She made an elaborate plan for her daughter&#x27;s birthday party.</span><br><span class="qfullzh">她为女儿的生日派对做了一个精心策划的计划。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">10.</span> He felt hurt when he discovered the ____.</div><div class="qopts"><button class="qo" data-i="0">ethical</button><button class="qo" data-i="1">deception</button><button class="qo" data-i="2">executive</button><button class="qo" data-i="3">betray</button></div><div class="qexp" hidden>✓ <b>deception</b>　欺骗；诡计<br><span class="qfull">He felt hurt when he discovered the deception.</span><br><span class="qfullzh">发现自己被骗后，他感到很受伤。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">11.</span> The school tried to hide the ____, but parents soon found out.</div><div class="qopts"><button class="qo" data-i="0">scandal</button><button class="qo" data-i="1">executive</button><button class="qo" data-i="2">elaborate</button><button class="qo" data-i="3">broadcaster</button></div><div class="qexp" hidden>✓ <b>scandal</b>　丑闻；中伤；耻辱；反感；流言蜚语<br><span class="qfull">The school tried to hide the scandal, but parents soon found out.</span><br><span class="qfullzh">学校想掩盖这桩丑闻，但家长们很快就知道了。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">12.</span> The police opened an ____ into the accident.</div><div class="qopts"><button class="qo" data-i="0">executive</button><button class="qo" data-i="1">ethical</button><button class="qo" data-i="2">prank</button><button class="qo" data-i="3">investigation</button></div><div class="qexp" hidden>✓ <b>investigation</b>　调查；审查<br><span class="qfull">The police opened an investigation into the accident.</span><br><span class="qfullzh">警方对这起事故展开了调查。</span></div></div><div class="qscore"></div></div><h2 class="sec">🖊 汉译英</h2><div class="sec-sub">把中文翻成英文——答案就是原文中的句子，先自己动手，再点"显示答案"对照</div><div class="trans"><div class="titem"><div class="tzh"><span class="qn">1.</span> 该剧在电视上首播后，电视台在公众的强烈反弹中迅速将其下架。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>After the series premiered on TV, the network quickly removed it amid intense public backlash.</div></div><div class="titem"><div class="tzh"><span class="qn">2.</span> 因此，电视台的首席执行官和几位高级管理人员辞职，并正式道歉。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>Consequently, TV’s CEO and several senior executives resigned and issued formal apologies.</div></div></div></div></section><h2 class="sec">📇 生词复习 · 抽认卡</h2><div class="sec-sub" id="fcsub">点卡片翻面看释义；“记住了”过掉，“还不会”会重排回来，直到全记住<button type="button" class="fcmode" id="fcmode">🔁 切到英→汉</button></div><div class="review"><div class="fcwrap"><div class="fccard" id="fccard"><div class="fcinner"><div class="fcfront"><div class="fcw" id="fcw"></div><div class="fcp" id="fcp"></div><div class="fcscenes" id="fcscenes"></div></div><div class="fcback"><div class="fct" id="fct"></div><div class="fcgloss" id="fcgloss"></div><div class="fcpp" id="fcpp"></div><div class="fccn" id="fccn"></div><div class="fcex" id="fcex"></div><div class="fcexzh" id="fcexzh"></div><div class="fcuse" id="fcuse"></div><div class="fcscb" id="fcscb"></div><div class="fcpat" id="fcpat"></div><div class="fctrig" id="fctrig"></div><div class="fcnote" id="fcnote"></div><button class="spk" id="fcspk">🔊 朗读</button></div></div></div><div class="fcctl" id="fcctl"><button id="fcNo">✗ 还不会</button><div class="fcprog" id="fcprog"></div><button id="fcYes">✓ 记住了</button></div><div class="fcdone" id="fcdone" hidden><div class="fdmsg"></div><button id="fcrestart">🔀 再来一轮</button></div></div></div>
+</article>
+<footer>释义来源 ECDICT · 点击单词即可查词 · 每日更新</footer>
+<div id="backdrop"></div>
+<div id="sheet"><div class="card"><div id="cardBody"></div></div></div>
+<button id="themeBtn" title="背景颜色">🎨</button>
+<div id="themePanel"><div class="tp-t">背景颜色（选一次，整站记住）</div><div class="tp-row">
+<button class="tdot" data-t="paper" style="background:#fafaf9" title="纸白"></button>
+<button class="tdot" data-t="cream" style="background:#fdf6e0" title="奶油黄"></button>
+<button class="tdot" data-t="mint" style="background:#f1f9f3" title="薄荷绿"></button>
+<button class="tdot" data-t="sky" style="background:#f3f8fd" title="雾蓝"></button>
+<button class="tdot" data-t="rose" style="background:#fdf3f4" title="藕粉"></button>
+<button class="tdot" data-t="lav" style="background:#f7f5fd" title="薰衣草紫"></button>
+<button class="tdot" data-t="peach" style="background:#fdf5ea" title="蜜桃杏"></button>
+<button class="tdot" data-t="night" style="background:#22242a" title="夜读"></button>
+</div></div>
+<script>
+(function(){var btn=document.getElementById('themeBtn'),pn=document.getElementById('themePanel');
+function cur(){return document.documentElement.dataset.theme||'paper'}
+function mark(){pn.querySelectorAll('.tdot').forEach(function(d){d.classList.toggle('on',d.dataset.t===cur())})}
+btn.addEventListener('click',function(){pn.classList.toggle('open');mark()});
+pn.querySelectorAll('.tdot').forEach(function(d){d.addEventListener('click',function(){document.documentElement.dataset.theme=d.dataset.t;try{localStorage.setItem('erdTheme',d.dataset.t)}catch(e){}mark()})});
+document.addEventListener('click',function(e){if(!pn.contains(e.target)&&e.target!==btn)pn.classList.remove('open')});
+})();
+</script>
+<script>
+const VOCAB = {"a": {"w": "a", "p": "ei", "t": "第一个字母 A; 一个; 第一的\\r\nart. [计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "g": "", "note": "", "pos": "art.", "zh": "第一个字母 A; 一个; 第一的\\r；[计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "en": [], "enex": [], "ex": ""}, "major": {"w": "major", "p": "'meidʒә", "t": "n. 主修课, 成年人, 陆军少校\na. 主要的, 较多的, 大部分的, 成年的, 严重的\nvi. 主修\n[计] 主要, 主要刻度", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./a./vi./[计]", "zh": "主修课, 成年人, 陆军少校；主要的, 较多的, 大部分的, 成年的, 严重的；主修；主要, 主要刻度", "en": ["A rank of officer in the army and the US air force, between captain and lieutenant colonel."], "enex": ["He used to be a major in the army."], "ex": ""}, "scandal": {"w": "scandal", "p": "'skændәl", "t": "n. 丑闻, 中伤, 耻辱, 反感, 流言蜚语\n[法] 丑事, 丑闻, 干丑事的人", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./[法]", "zh": "丑闻, 中伤, 耻辱, 反感, 流言蜚语；丑事, 丑闻, 干丑事的人", "en": ["An incident or event that disgraces or damages the reputation of the persons or organization involved.", "Damage to one's reputation."], "enex": ["Their affair was reported as a scandal by most tabloids.", "The incident brought considerable scandal to his family."], "ex": "The school tried to hide the scandal, but parents soon found out."}, "has": {"w": "has", "p": "hæz", "t": "have的第三人称单数现在式", "g": "", "note": "", "pos": "", "zh": "have的第三人称单数现在式", "en": [], "enex": [], "ex": ""}, "erupted": {"w": "erupted", "p": "iˈrʌptid", "t": "v. 爆发( erupt的过去式和过去分词 ); 喷发; 突然发生; 出疹", "g": "cet6 toefl ielts", "note": "", "pos": "v.", "zh": "爆发( erupt的过去式和过去分词 ); 喷发; 突然发生; 出疹", "en": ["simple past and past participle of erupt"], "enex": [], "ex": ""}, "in": {"w": "in", "p": "in", "t": "prep. 在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着\nadv. 进入, 朝里, 在里面, 在屋里\na. 在里面的, 在朝的\nn. 执政者, 交情", "g": "ielts", "note": "", "pos": "prep./adv./a./n.", "zh": "在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着；进入, 朝里, 在里面, 在屋里；在里面的, 在朝的；执政者, 交情", "en": [], "enex": [], "ex": ""}, "denmark": {"w": "denmark", "p": "'denmɑ:k", "t": "n. 丹麦", "g": "", "note": "", "pos": "n.", "zh": "丹麦", "en": [], "enex": [], "ex": ""}, "after": {"w": "after", "p": "'ɑ:ftә", "t": "prep. 在...之后, 由于\nconj. 在...之后\nadv. 后来", "g": "", "note": "", "pos": "prep./conj./adv.", "zh": "在...之后, 由于；在...之后；后来", "en": [], "enex": [], "ex": ""}, "public": {"w": "public", "p": "'pʌblik", "t": "n. 公众, 民众\na. 公众的, 公共的, 公立的, 公用的", "g": "cet4 cet6 ielts", "note": "", "pos": "n./a.", "zh": "公众, 民众；公众的, 公共的, 公立的, 公用的", "en": ["Chiefly preceded by the: members of the community or the people in general, regardless of membership of any particular group."], "enex": ["Members of the public may not proceed beyond this point.", "the cinema-going public"], "ex": "the reading public"}, "broadcaster": {"w": "broadcaster", "p": "'brɒ:dkæstә", "t": "n. 播送者, 广播装置, 播种机", "g": "", "note": "", "pos": "n.", "zh": "播送者, 广播装置, 播种机", "en": ["A machine used to broadcast or spread seeds, fertilizer, etc.\n A person who sows seeds by scattering; also, one who promotes sowing seeds in this manner instead of by drilling (“making holes in the soil and placing seeds in them”).", "A machine used to broadcast or spread seeds, fertilizer, etc."], "enex": [], "ex": "The broadcaster will show the match live on Sunday night."}, "aired": {"w": "aired", "p": "", "t": "通风\n夸耀\n晾干（air的过去式和过去分词）", "g": "toefl ielts", "note": "", "pos": "", "zh": "通风；夸耀；晾干（air的过去式和过去分词）", "en": ["simple past and past participle of air"], "enex": [], "ex": ""}, "reality": {"w": "reality", "p": "ri'æliti", "t": "n. 实在, 事实, 实体, 逼真\n[法] 现实, 实在存在的事物, 实在性", "g": "cet4 cet6", "note": "", "pos": "n./[法]", "zh": "实在, 事实, 实体, 逼真；现实, 实在存在的事物, 实在性", "en": ["The state of being actual or real; realness."], "enex": ["The reality of the crash scene on TV dawned upon him only when he saw the victim was no actor but his friend."], "ex": ""}, "tv": {"w": "tv", "p": "'ti:'vi:", "t": "电视\n[计] 电视, 转移向量", "g": "ielts", "note": "", "pos": "[计]", "zh": "电视；电视, 转移向量", "en": ["Alternative form of TV."], "enex": [], "ex": ""}, "show": {"w": "show", "p": "ʃәu", "t": "n. 显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相\nvt. 表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领\nvi. 露面, 显现, 演出\n[计] 显示", "g": "", "note": "", "pos": "n./vt./vi./[计]", "zh": "显示, 表现, 展览, 卖弄, 炫耀, 外观, 演出, 洋相；表示, 显示, 展现, 陈列, 演出, 表明, 指出, 带领；露面, 显现, 演出；显示", "en": ["A play, dance, or other entertainment."], "enex": ["There were a thousand people at the show."], "ex": "art show;  dog show"}, "compared": {"w": "compared", "p": "", "t": "a. 比较的, 对照的（compare的过去式和过去分词）", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a.", "zh": "比较的, 对照的（compare的过去式和过去分词）", "en": ["simple past and past participle of compare"], "enex": [], "ex": ""}, "to": {"w": "to", "p": "tu:", "t": "prep. 到, 向, 趋于\nadv. 向前", "g": "", "note": "", "pos": "prep./adv.", "zh": "到, 向, 趋于；向前", "en": [], "enex": [], "ex": ""}, "real": {"w": "real", "p": "'riәl", "t": "a. 真的, 真实的, 实际的, 实在的, 不动(产)的, 实数的\nn. 实数, 现实\nadv. 真正地", "g": "cet4 cet6", "note": "", "pos": "a./n./adv.", "zh": "真的, 真实的, 实际的, 实在的, 不动(产)的, 实数的；实数, 现实；真正地", "en": ["True, genuine, not merely nominal or apparent."], "enex": ["City hall has its place, but this pub is the real heart of the town."], "ex": ""}, "life": {"w": "life", "p": "laif", "t": "n. 生活, 生命, 人生, 世事, 生物, 寿命, 一生, 生命力, 灵魂, 无期徒刑\n[医] 生活, 生存, 生命, 寿命", "g": "", "note": "", "pos": "n./[医]", "zh": "生活, 生命, 人生, 世事, 生物, 寿命, 一生, 生命力, 灵魂, 无期徒刑；生活, 生存, 生命, 寿命", "en": ["The state of organisms preceding their death, characterized by biological processes such as metabolism and reproduction and distinguishing them from inanimate objects; the state of being alive and living.", "The status possessed by any of a number of entities, including animals, plants, fungi, bacteria, and sometimes viruses, which have the properties of replication and metabolism."], "enex": ["I want my kids to live a good life.  He gave up on life."], "ex": ""}, "version": {"w": "version", "p": "'vә:ʒәn", "t": "n. 一种描述, 版本, 译文\n[计] 版本", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./[计]", "zh": "一种描述, 版本, 译文；版本", "en": ["A specific form or variation of something.", "A translation from one language to another."], "enex": ["It's only in the King James Version of the Bible."], "ex": ""}, "of": {"w": "of", "p": "ɒv", "t": "prep. 的, 属于", "g": "", "note": "", "pos": "prep.", "zh": "的, 属于", "en": [], "enex": [], "ex": ""}, "the": {"w": "the", "p": "ðә", "t": "art. 那", "g": "", "note": "", "pos": "art.", "zh": "那", "en": [], "enex": [], "ex": ""}, "truman": {"w": "truman", "p": "'tru:mәn", "t": "n. 杜鲁门（男子名）", "g": "", "note": "", "pos": "n.", "zh": "杜鲁门（男子名）", "en": [], "enex": [], "ex": ""}, "for": {"w": "for", "p": "fɒ:", "t": "prep. 为, 因为, 至于\nconj. 因为\n[计] DOS批处理命令:对一组参数重复执行指定的命令", "g": "", "note": "", "pos": "prep./conj./[计]", "zh": "为, 因为, 至于；因为；DOS批处理命令:对一组参数重复执行指定的命令", "en": [], "enex": [], "ex": ""}, "four": {"w": "four", "p": "fɒ:", "t": "num. 四, 四个\n[机] 四冲程循环", "g": "", "note": "", "pos": "num./[机]", "zh": "四, 四个；四冲程循环", "en": ["A numerical value equal to 4; the number following three and preceding five.", "Describing a set or group with four elements."], "enex": ["There are four seasons: spring, summer, autumn and winter."], "ex": ""}, "months": {"w": "months", "p": "", "t": "月份（month的复数）", "g": "ielts", "note": "", "pos": "", "zh": "月份（month的复数）", "en": ["plural of month"], "enex": [], "ex": ""}, "danish": {"w": "danish", "p": "'deiniʃ", "t": "n. 丹麦文\na. 丹麦的, 丹麦人的, 丹麦文的", "g": "", "note": "", "pos": "n./a.", "zh": "丹麦文；丹麦的, 丹麦人的, 丹麦文的", "en": ["A Danish pastry, or a light, sweet, yeast-raised roll usually filled with fruit or cheese."], "enex": ["Get me a coffee and a cheese danish."], "ex": ""}, "comedian": {"w": "comedian", "p": "kә'mi:djәn", "t": "n. 喜剧演员", "g": "", "note": "", "pos": "n.", "zh": "喜剧演员", "en": ["An entertainer who performs in a humorous manner, especially by telling jokes.", "Any person who is humorous or amusing, either characteristically or on a particular occasion."], "enex": [], "ex": ""}, "rasmus": {"w": "rasmus", "p": "", "t": "[人名] 拉斯马斯", "g": "", "note": "", "pos": "[人名]", "zh": "拉斯马斯", "en": [], "enex": [], "ex": ""}, "spent": {"w": "spent", "p": "spent", "t": "a. 用尽的, 精疲力竭的\nspend的过去式和过去分词", "g": "", "note": "", "pos": "a.", "zh": "用尽的, 精疲力竭的；spend的过去式和过去分词", "en": ["Consumed, used up, exhausted, depleted.", "Of fish: exhausted as a result of having spawned."], "enex": ["a spent cartridge"], "ex": ""}, "time": {"w": "time", "p": "taim", "t": "n. 时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间\nvt. 测定...的时间, 记录...的时间, 计时, 定时\na. 时间的, 记时的, 定时的, 定期的, 分期的\n[计] DOS内部命令:用于显示或设定系统的时间", "g": "ielts", "note": "", "pos": "n./vt./a./[计]", "zh": "时间, 时侯, 时机, 时期, 期限, 次数, 节拍, 暂停, 规定时间；测定...的时间, 记录...的时间, 计时, 定时；时间的, 记时的, 定时的, 定期的, 分期的；DOS内部命令:用于显示或设定系统的时间", "en": ["The inevitable progression into the future with the passing of present and past events."], "enex": ["Time stops for nobody.   the ebb and flow of time"], "ex": "Time flies when you're having fun."}, "away": {"w": "away", "p": "ә'wei", "t": "adv. 离去", "g": "", "note": "", "pos": "adv.", "zh": "离去", "en": [], "enex": [], "ex": ""}, "from": {"w": "from", "p": "frɒm", "t": "prep. 从, 来自, 根据", "g": "", "note": "", "pos": "prep.", "zh": "从, 来自, 根据", "en": [], "enex": [], "ex": ""}, "his": {"w": "his", "p": "hiz", "t": "pron. 他的\n[化] 组氨酸", "g": "", "note": "", "pos": "pron./[化]", "zh": "他的；组氨酸", "en": [], "enex": [], "ex": ""}, "newborn": {"w": "newborn", "p": "'nju:bɒ:n", "t": "n. 婴儿\na. 新生的", "g": "", "note": "", "pos": "n./a.", "zh": "婴儿；新生的", "en": ["A recently born baby."], "enex": [], "ex": ""}, "baby": {"w": "baby", "p": "'beibi", "t": "n. 婴孩\n[医] 婴儿", "g": "", "note": "", "pos": "n./[医]", "zh": "婴孩；婴儿", "en": [], "enex": [], "ex": ""}, "believing": {"w": "believing", "p": "bi'li:viŋ", "t": "a. 信任他人的, 有信仰的", "g": "", "note": "", "pos": "a.", "zh": "信任他人的, 有信仰的", "en": ["present participle and gerund of believe"], "enex": [], "ex": ""}, "he": {"w": "he", "p": "hi:", "t": "pron. 他\nn. 男孩, 男人, 雄性动物", "g": "", "note": "", "pos": "pron./n.", "zh": "他；男孩, 男人, 雄性动物", "en": [], "enex": [], "ex": ""}, "was": {"w": "was", "p": "wɒz", "t": "be的过去式", "g": "", "note": "", "pos": "", "zh": "be的过去式", "en": [], "enex": [], "ex": ""}, "filming": {"w": "filming", "p": "'filmiŋ", "t": "n. 摄影；拍摄；薄膜形成", "g": "ielts", "note": "", "pos": "n.", "zh": "摄影；拍摄；薄膜形成", "en": ["The action of the verb to film."], "enex": [], "ex": ""}, "dream": {"w": "dream", "p": "dri:m", "t": "n. 梦, 空想, 愿望\nv. 做梦, 想象, 梦想", "g": "cet4 cet6", "note": "", "pos": "n./v.", "zh": "梦, 空想, 愿望；做梦, 想象, 梦想", "en": ["Imaginary events seen in the mind while sleeping."], "enex": ["Last night I had a vividly scary dream about an immortal snail that chased me around and could kill me if it touched me."], "ex": "Crazy things like that only happen in dreams."}, "comedy": {"w": "comedy", "p": "'kɒmidi", "t": "n. 喜剧, 有趣的事情", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n.", "zh": "喜剧, 有趣的事情", "en": ["a choric song of celebration or revel, especially in Ancient Greece", "a light, amusing play with a happy ending"], "enex": ["A Midsummer Night's Dream is among Shakespeare's most famous comedies."], "ex": ""}, "movie": {"w": "movie", "p": "'mu:vi", "t": "n. 电影", "g": "cet4 ielts", "note": "", "pos": "n.", "zh": "电影", "en": ["A recorded sequence of images displayed on a screen at a rate sufficiently fast to create the appearance of motion; a film; a video.", "A professionally made motion picture of a substantive narrative work, typically around 1 to 3 hours long, typically intended for cinema, art, entertainment, and a widespread audience; a feature film, theatrical film."], "enex": ["My favorite actor is starring in the new movie."], "ex": "Let's go to the movies."}, "it": {"w": "it", "p": "it", "t": "pron. 它\n[计] 信息论, 输入终端, 智能终端, 内捕获", "g": "", "note": "", "pos": "pron./[计]", "zh": "它；信息论, 输入终端, 智能终端, 内捕获", "en": [], "enex": [], "ex": ""}, "an": {"w": "an", "p": "æn", "t": "art. 一", "g": "", "note": "", "pos": "art.", "zh": "一", "en": [], "enex": [], "ex": ""}, "elaborate": {"w": "elaborate", "p": "i'læbәreit", "t": "a. 精细的, 详尽的, 精心计划(或制作)的\nvt. 详细地说明, 用心地制作, 发挥\nvi. 变复杂, 作详细说明", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./vt./vi.", "zh": "精细的, 详尽的, 精心计划(或制作)的；详细地说明, 用心地制作, 发挥；变复杂, 作详细说明", "en": ["Complex, detailed, or sophisticated.", "Intricate, fancy, flashy, or showy."], "enex": ["After reading a long, elaborate description, I was impressed but no wiser.", "I stared for hours at the elaborate pattern in the rug."], "ex": "She made an elaborate plan for her daughter's birthday party."}, "hidden": {"w": "hidden", "p": "'hidn", "t": "a. 隐藏的\nhide的过去分词\n[计] 隐藏的", "g": "", "note": "", "pos": "a./[计]", "zh": "隐藏的；hide的过去分词；隐藏的", "en": ["Located or positioned out of sight; not visually apparent.", "Obscure. (Can we add an example for this sense?)"], "enex": ["hidden treasure; hidden talents"], "ex": ""}, "camera": {"w": "camera", "p": "'kæmәrә", "t": "n. 照相机, 摄影机, 密谈室, 暗箱\n[计] 摄影", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[计]", "zh": "照相机, 摄影机, 密谈室, 暗箱；摄影", "en": ["A device for taking still or moving pictures or photographs."], "enex": [], "ex": ""}, "prank": {"w": "prank", "p": "præŋk", "t": "n. 开玩笑, 恶作剧, 戏谑\nvt. 盛装, 装饰, 打扮\nvi. 炫耀自己", "g": "", "note": "", "pos": "n./vt./vi.", "zh": "开玩笑, 恶作剧, 戏谑；盛装, 装饰, 打扮；炫耀自己", "en": ["A practical joke or mischievous trick.", "An evil deed; a malicious trick, an act of cruel deception."], "enex": ["play a prank", "pull a prank on someone"], "ex": "My brother hid my shoes as a prank, but I was not amused."}, "that": {"w": "that", "p": "ðæt", "t": "a. 那, 那个\nconj. 以致, 因为\npron. 那\nadv. 那么, 那样", "g": "", "note": "", "pos": "a./conj./pron./adv.", "zh": "那, 那个；以致, 因为；那；那么, 那样", "en": [], "enex": [], "ex": ""}, "involved": {"w": "involved", "p": "in'vɔlvd", "t": "a. 难懂的, 复杂的, 不易懂的, 卷入...之中的, 累及..., 与...有关, 被纠缠的\n[计] 包含, 涉及", "g": "toefl", "note": "", "pos": "a./[计]", "zh": "难懂的, 复杂的, 不易懂的, 卷入...之中的, 累及..., 与...有关, 被纠缠的；包含, 涉及", "en": ["Complicated.", "Associated with others, be a participant or make someone be a participant (in a crime, process, etc.)"], "enex": ["He related an involved story about every ancestor since 1895.", "The people involved in the project for three years."], "ex": "He got/was involved in a bar fight."}, "people": {"w": "people", "p": "'pi:pl", "t": "n. 人, 人民, 民族, 平民\nvt. 使住满人, 居住于", "g": "", "note": "", "pos": "n./vt.", "zh": "人, 人民, 民族, 平民；使住满人, 居住于", "en": ["plural of person: a body of persons considered generally or collectively; a group of two or more persons."], "enex": ["There were so many people at the restaurant last night."], "ex": "These six people are waiting for the bus."}, "including": {"w": "including", "p": "", "t": "prep. 包含, 包括\n[经] 包括, 算入", "g": "cet4 cet6", "note": "", "pos": "prep./[经]", "zh": "包含, 包括；包括, 算入", "en": ["Such as, among which; introducing one or more parts of the group or topic just mentioned.", "Introducing a finite clause."], "enex": ["All you have to do is to fill in the details, including your name and address and the amount you wish to give."], "ex": ""}, "some": {"w": "some", "p": "sʌm", "t": "pron. 一些, 一部分, 若干\nadv. 大约\na. 一些的, 少许的, 某一的", "g": "", "note": "", "pos": "pron./adv./a.", "zh": "一些, 一部分, 若干；大约；一些的, 少许的, 某一的", "en": [], "enex": [], "ex": ""}, "close": {"w": "close", "p": "klәuz", "t": "n. 结束, 完结\na. 靠近的, 亲近的, 亲密的, 严密的, 关闭的, 狭窄的, 秘密的\nvt. 关, 结束, 使靠近, 封闭, 使接近\nvi. 关闭, 结束, 靠近\nadv. 接近地, 紧密地\n[计] 关闭", "g": "toefl", "note": "", "pos": "n./a./vt./vi./adv./[计]", "zh": "结束, 完结；靠近的, 亲近的, 亲密的, 严密的, 关闭的, 狭窄的, 秘密的；关, 结束, 使靠近, 封闭, 使接近；关闭, 结束, 靠近；接近地, 紧密地；关闭", "en": ["An end or conclusion.", "The manner of shutting; the union of parts; junction."], "enex": ["We owe them our thanks for bringing the project to a successful close."], "ex": ""}, "friends": {"w": "friends", "p": "", "t": "n. 老友记（剧集）", "g": "", "note": "", "pos": "n.", "zh": "老友记（剧集）", "en": ["plural of friend"], "enex": [], "ex": ""}, "series": {"w": "series", "p": "'siәri:z", "t": "n. 串联, 序列, 连续, 系列, 丛书, 套, 级数, 组\n[计] 系列", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[计]", "zh": "串联, 序列, 连续, 系列, 丛书, 套, 级数, 组；系列", "en": ["A number of things that follow on one after the other or are connected one after the other.", "A television or radio program consisting of several episodes that are broadcast at regular intervals."], "enex": ["A series of seemingly inconsequential events led cumulatively to the fall of the company.", "Friends was one of the most successful television series in recent years."], "ex": "I enjoyed the third series of Friends."}, "premiered": {"w": "premiered", "p": "prɪˈmɪəd", "t": "v. （戏剧、电影等）首次公演( premiere的过去式和过去分词 )", "g": "cet4 cet6", "note": "", "pos": "v.", "zh": "（戏剧、电影等）首次公演( premiere的过去式和过去分词 )", "en": ["simple past and past participle of premiere", "simple past and past participle of premier"], "enex": [], "ex": ""}, "on": {"w": "on", "p": "ɒn", "t": "prep. 在...之上\nadv. ...上去\na. 正起作用的\n[计] 打开", "g": "ielts", "note": "", "pos": "prep./adv./a./[计]", "zh": "在...之上；...上去；正起作用的；打开", "en": [], "enex": [], "ex": ""}, "network": {"w": "network", "p": "'netwә:k", "t": "n. 网络, 广播网, 网状物\n[计] 网络", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[计]", "zh": "网络, 广播网, 网状物；网络", "en": ["Any interconnected group or system."], "enex": ["A network of roads crisscrossed the country.", "The many species that live in the forest canopy constitute a network of life via their complex interactions."], "ex": "To get a job in today's economy, it is important to have a strong network."}, "quickly": {"w": "quickly", "p": "'kwikli", "t": "adv. 很快地", "g": "", "note": "", "pos": "adv.", "zh": "很快地", "en": ["Rapidly; with speed; fast; with expedition.", "Very soon."], "enex": ["Luckily, the error was quickly corrected."], "ex": "If we go this way, we'll get there quickly."}, "removed": {"w": "removed", "p": "ri'mu:vd", "t": "a. 离开的, 间隔的, 远离的\n[化] 拆除的", "g": "cet4 cet6 toefl", "note": "", "pos": "a./[化]", "zh": "离开的, 间隔的, 远离的；拆除的", "en": ["Separated in time, space, or degree.", "Of a different generation, older or younger"], "enex": ["Now that we are here one week removed..."], "ex": "Steve is my second cousin once removed."}, "amid": {"w": "amid", "p": "ә'mid", "t": "prep. 在其间, 在其中\n[经] 在...中", "g": "cet6 toefl ielts", "note": "", "pos": "prep./[经]", "zh": "在其间, 在其中；在...中", "en": ["In the middle of; in the center of; surrounded by."], "enex": ["a small lake amid the hills"], "ex": "I sat down amid roars of laughter."}, "intense": {"w": "intense", "p": "in'tens", "t": "a. 非常的, 强烈的, 紧张的, 热情的\n[医] 强的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[医]", "zh": "非常的, 强烈的, 紧张的, 热情的；强的", "en": ["Of a characteristic: extreme or very high or strong in degree; severe; also, excessive, towering.", "Of a thing: possessing some characteristic to an extreme or very high or strong degree."], "enex": ["intense study"], "ex": "intense thought"}, "backlash": {"w": "backlash", "p": "'bæklæʃ", "t": "n. 后冲, 强烈反对\n[电] 反撞, 逆栅流", "g": "", "note": "", "pos": "n./[电]", "zh": "后冲, 强烈反对；反撞, 逆栅流", "en": ["A suddenly reversed or backward motion, such as of a rope or elastic band when it snaps under tension.", "A negative reaction, objection or outcry, especially of a violent or abrupt nature."], "enex": ["The public backlash to the proposal was quick and insistent."], "ex": "The new rule caused a backlash from parents and teachers."}, "described": {"w": "described", "p": "", "t": "v. 描述, 描写（describe的过去式）", "g": "cet4 cet6", "note": "", "pos": "v.", "zh": "描述, 描写（describe的过去式）", "en": ["simple past and past participle of describe"], "enex": [], "ex": ""}, "deception": {"w": "deception", "p": "di'sepʃәn", "t": "n. 欺骗, 诡计\n[法] 瞒骗, 诈欺, 欺骗", "g": "toefl", "note": "", "pos": "n./[法]", "zh": "欺骗, 诡计；瞒骗, 诈欺, 欺骗", "en": ["An instance of actions and/or schemes fabricated to mislead someone into believing a lie or inaccuracy."], "enex": ["deliberate deception", "pure deception"], "ex": "He felt hurt when he discovered the deception."}, "as": {"w": "as", "p": "æz", "t": "adv. 同样地, 例如\nprep. 做为, 当作\nconj. 当...之时, 以...的方式, 像...一样, 因为\n[计] 高级系统, 先进系统, 辅助存储器, 自治系统", "g": "ielts", "note": "", "pos": "adv./prep./conj./[计]", "zh": "同样地, 例如；做为, 当作；当...之时, 以...的方式, 像...一样, 因为；高级系统, 先进系统, 辅助存储器, 自治系统", "en": [], "enex": [], "ex": ""}, "deeply": {"w": "deeply", "p": "'di:pli", "t": "adv. 深刻地, 在深处, 深沉地", "g": "", "note": "", "pos": "adv.", "zh": "深刻地, 在深处, 深沉地", "en": ["To a deep extent or degree; very greatly.", "So as to extend far down or far into something."], "enex": ["I am deeply concerned about this matter.", "I deeply regret my behaviour."], "ex": "The surface of the planet was deeply cratered."}, "embarrassing": {"w": "embarrassing", "p": "im'bærәsiŋ", "t": "a. 令人为难的, 麻烦的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a.", "zh": "令人为难的, 麻烦的", "en": ["Causing embarrassment; leading to a feeling of uncomfortable shame or self-consciousness."], "enex": [], "ex": "It was embarrassing to forget my lines on stage."}, "and": {"w": "and", "p": "ænd", "t": "conj. 和, 与\n[计] 与", "g": "", "note": "", "pos": "conj./[计]", "zh": "和, 与；与", "en": [], "enex": [], "ex": ""}, "felt": {"w": "felt", "p": "felt", "t": "n. 毛毯, 毡\nvt. 制毡, 使粘结\nvi. 粘结\nfeel的过去式和过去分词", "g": "toefl", "note": "", "pos": "n./vt./vi.", "zh": "毛毯, 毡；制毡, 使粘结；粘结；feel的过去式和过去分词", "en": ["A cloth or stuff made of matted fibres of wool, or wool and fur, fulled or wrought into a compact substance by rolling and pressure, with lees or size, without spinning or weaving.", "A hat made of felt."], "enex": [], "ex": ""}, "betrayed": {"w": "betrayed", "p": "biˈtreid", "t": "v. 对…不忠( betray的过去式和过去分词 ); 背叛; 出卖; 泄露", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "v.", "zh": "对…不忠( betray的过去式和过去分词 ); 背叛; 出卖; 泄露", "en": ["simple past and past participle of betray"], "enex": [], "ex": ""}, "by": {"w": "by", "p": "bai", "t": "prep. 被, 经, 由, 在...之旁\nadv. 经过, 在近处", "g": "", "note": "", "pos": "prep./adv.", "zh": "被, 经, 由, 在...之旁；经过, 在近处", "en": [], "enex": [], "ex": ""}, "who": {"w": "who", "p": "hu:", "t": "pron. 谁", "g": "", "note": "", "pos": "pron.", "zh": "谁", "en": [], "enex": [], "ex": ""}, "wrongly": {"w": "wrongly", "p": "", "t": "adv. 错误地, 不恰当地, 不正确地, 不正直地, 不公正地", "g": "", "note": "", "pos": "adv.", "zh": "错误地, 不恰当地, 不正确地, 不正直地, 不公正地", "en": ["In violation of a moral or other standard, code, or convention; in an unfair, unjust, dishonest, or immoral manner; wrongly convicted is synonymous with wrongful conviction and miscarriage of justice.", "Incorrectly, mistakenly; by error."], "enex": ["I wrongly assumed that it would be an easy job."], "ex": ""}, "assumed": {"w": "assumed", "p": "ә'sju:md", "t": "a. 假装的, 装的, 假定的\n[法] 设想的, 假定的, 被承担的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[法]", "zh": "假装的, 装的, 假定的；设想的, 假定的, 被承担的", "en": ["Used in a manner intended to deceive; pretended; simulated.", "Supposed or presumed."], "enex": [], "ex": ""}, "would": {"w": "would", "p": "wud", "t": "aux. 将, 愿意", "g": "", "note": "", "pos": "aux.", "zh": "将, 愿意", "en": [], "enex": [], "ex": ""}, "find": {"w": "find", "p": "faind", "t": "vt. 发现, 感到, 找到, 认为, 得到\nvi. 裁决\nn. 发现\n[计] 查找; DOS外部命令:在指定的文件或从键盘输入的文本行中\n寻找指定的字符串, 将符合条件的行或行数输出到标准输出设备上", "g": "", "note": "", "pos": "vt./vi./n./[计]", "zh": "发现, 感到, 找到, 认为, 得到；裁决；发现；查找; DOS外部命令:在指定的文件或从键盘输入的文本行中；寻找指定的字符串, 将符合条件的行或行数输出到标准输出设备上", "en": ["To locate.\n To encounter or discover by accident; to happen upon.", "To encounter or discover by accident; to happen upon."], "enex": ["I found this shell on the beach.", "She arrived home to find that the house had gone up in flames."], "ex": "I found my car keys. They were under the couch."}, "funny": {"w": "funny", "p": "'fʌni", "t": "a. 好笑的, 有趣的, 滑稽的\nn. 滑稽人物", "g": "cet4", "note": "", "pos": "a./n.", "zh": "好笑的, 有趣的, 滑稽的；滑稽人物", "en": ["Amusing; humorous; comical. .mw-parser-output .defdate{font-size:smaller}", "Strange or unusual, often in an unpleasant way."], "enex": ["I know you'll enjoy chatting with her — she's really funny and smart.", "She's full of funny stories."], "ex": "The milk smelt funny so I poured it away."}, "reports": {"w": "reports", "p": "", "t": "n. 报表；专题；报告（report的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "报表；专题；报告（report的复数）", "en": ["plural of report"], "enex": [], "ex": ""}, "also": {"w": "also", "p": "'ɒ:lsәu", "t": "adv. 也, 并且, 同样地", "g": "", "note": "", "pos": "adv.", "zh": "也, 并且, 同样地", "en": [], "enex": [], "ex": ""}, "revealed": {"w": "revealed", "p": "", "t": "v. 透露（reveal的过去式）；显示", "g": "cet4 cet6 toefl", "note": "", "pos": "v.", "zh": "透露（reveal的过去式）；显示", "en": ["simple past and past participle of reveal"], "enex": [], "ex": ""}, "strong": {"w": "strong", "p": "strɒŋ", "t": "a. 强壮的, 坚固的, 坚强的, 强烈的, 有力的, 优良的\nadv. 强劲地, 有力地, 猛烈地", "g": "", "note": "", "pos": "a./adv.", "zh": "强壮的, 坚固的, 坚强的, 强烈的, 有力的, 优良的；强劲地, 有力地, 猛烈地", "en": ["Capable of producing great physical force.", "Capable of withstanding great physical force."], "enex": ["a big strong man; Jake was tall and strong", "The man was nearly drowned after a strong undercurrent swept him out to sea."], "ex": "a strong foundation; good strong shoes"}, "financial": {"w": "financial", "p": "fai'nænʃәl", "t": "a. 财政的, 金融的\n[经] 财政的, 金融的, 财务的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[经]", "zh": "财政的, 金融的；财政的, 金融的, 财务的", "en": ["Related to finances.", "Having dues and fees paid up to date for a club or society."], "enex": ["For financial reasons, we're not going to be able to continue to fund this program."], "ex": "Jerry is a financial member of the club."}, "pressure": {"w": "pressure", "p": "'preʃә", "t": "n. 压, 榨, 按, 强制, 压力, 压迫, 压强\nvt. 迫使, 使增压, 密封", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt.", "zh": "压, 榨, 按, 强制, 压力, 压迫, 压强；迫使, 使增压, 密封", "en": ["A force applied to a surface, calculated by amount of force that is applied over a given area divided by the size of this area; force per unit area."], "enex": ["She applied too much pressure to the door handle, and it snapped."], "ex": "The vehicle's manual recommends inflating the front tires to a pressure of 220 kPa."}, "offered": {"w": "offered", "p": "", "t": "v. 提供, 提议；奉献（offer过去时态）", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "v.", "zh": "提供, 提议；奉献（offer过去时态）", "en": ["simple past and past participle of offer"], "enex": [], "ex": ""}, "ten": {"w": "ten", "p": "ten", "t": "num. 十, 十个", "g": "", "note": "", "pos": "num.", "zh": "十, 十个", "en": ["The number occurring after nine and before eleven, represented in Arabic numerals (base ten) as 10 and in Roman numerals as X."], "enex": [], "ex": ""}, "times": {"w": "times", "p": "taimz", "t": "n. 时代, 境遇, 时报", "g": "ielts", "note": "", "pos": "n.", "zh": "时代, 境遇, 时报", "en": ["plural of time", "The circumstances of a certain time."], "enex": ["It's been ten times more difficult than expected.", "Modern times are so very different from the past."], "ex": "The concept has existed since times unknown."}, "more": {"w": "more", "p": "mɒ:", "t": "n. 更多\na. 多的, 程度较大的, 更大的\nadv. 多, 更多, 进一步\n[计] DOS外部命令:显示满屏后自动暂停, 并显示:\"--More--\", 按任意键继续", "g": "", "note": "", "pos": "n./a./adv./[计]", "zh": "更多；多的, 程度较大的, 更大的；多, 更多, 进一步；DOS外部命令:显示满屏后自动暂停, 并显示:\"--More--\", 按任意键继续", "en": ["A carrot; a parsnip."], "enex": [], "ex": ""}, "money": {"w": "money", "p": "'mʌni", "t": "n. 金钱, 一笔款, 财富, 货币, 金额\n[经] 货币, 金钱, 财产", "g": "ielts", "note": "", "pos": "n./[经]", "zh": "金钱, 一笔款, 财富, 货币, 金额；货币, 金钱, 财产", "en": ["A generally accepted means of exchange."], "enex": ["I cannot take money that I did not work for.", "Before colonial times cowry shells imported from Mauritius were used as money in Western Africa."], "ex": "money supply;  money market"}, "if": {"w": "if", "p": "if", "t": "conj. 如果, 是否, 无论何时, 假设, 即使\nn. 条件\n[计] DOS批处理命令:根据所测试的条件决定是否执行另一条命令", "g": "", "note": "", "pos": "conj./n./[计]", "zh": "如果, 是否, 无论何时, 假设, 即使；条件；DOS批处理命令:根据所测试的条件决定是否执行另一条命令", "en": [], "enex": [], "ex": ""}, "agreed": {"w": "agreed", "p": "ә'ɡri:d", "t": "a. 同意的；通过协议的", "g": "", "note": "", "pos": "a.", "zh": "同意的；通过协议的", "en": ["In harmony."], "enex": ["We are much more agreed on goals than on methods."], "ex": "Grammarians are agreed that contact clauses are a paratactic construction of two independent clauses."}, "let": {"w": "let", "p": "let", "t": "vt. 让, 假设, 出租, 排放, 妨碍\nvi. 出租, 被承包\nn. 出租屋, 障碍", "g": "ielts", "note": "", "pos": "vt./vi./n.", "zh": "让, 假设, 出租, 排放, 妨碍；出租, 被承包；出租屋, 障碍", "en": ["To allow to, not to prevent .", "To allow to be or do without interference; to not disturb or meddle with; to leave alone."], "enex": ["After he knocked for hours, I decided to let him come in.", "I never let myself worry about the future."], "ex": "Let me be!"}, "broadcast": {"w": "broadcast", "p": "'brɒ:dkæst", "t": "n. 广播, 传播\na. 广播的\nv. 广播\nadv. 经广播, 四散地\n[计] 广播命令, 广播", "g": "cet4 toefl", "note": "", "pos": "n./a./v./adv./[计]", "zh": "广播, 传播；广播的；广播；经广播, 四散地；广播命令, 广播", "en": ["A transmission of a radio or television programme intended to be received by anyone with a receiver.", "A programme (bulletin, documentary, show, etc.) so transmitted."], "enex": ["The DJ was feeling nervous before his first national broadcast."], "ex": ""}, "although": {"w": "although", "p": "ɒ:l'ðou", "t": "conj. 虽然, 尽管", "g": "cet4", "note": "", "pos": "conj.", "zh": "虽然, 尽管", "en": [], "enex": [], "ex": ""}, "experts": {"w": "experts", "p": "", "t": "n. 专家；人才（expert的复数形式）", "g": "cet4 ielts", "note": "", "pos": "n.", "zh": "专家；人才（expert的复数形式）", "en": ["plural of expert"], "enex": [], "ex": ""}, "note": {"w": "note", "p": "nәut", "t": "n. 笔记, 记录, 注解, 票据, 符号, 显要, 注重, 便笺, 照会\nvt. 记录, 注解, 注意", "g": "toefl", "note": "", "pos": "n./vt.", "zh": "笔记, 记录, 注解, 票据, 符号, 显要, 注重, 便笺, 照会；记录, 注解, 注意", "en": ["A symbol or annotation.\nA mark or token by which a thing may be known; a visible sign; a character; a distinctive mark or feature; a characteristic quality.\n\nA mark, or sign, made to call attention, to point out something to notice, or the like; a sign, or token, proving or giving evidence.\nA brief remark; a marginal comment or explanation; hence, an annotation on a text or author; a comment; a critical, explanatory, or illustrative observation.", "A mark or token by which a thing may be known; a visible sign; a character; a distinctive mark or feature; a characteristic quality."], "enex": [], "ex": ""}, "culture": {"w": "culture", "p": "'kʌltʃә", "t": "n. 文化, 修养, 耕种\nvt. 耕种, 培养", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt.", "zh": "文化, 修养, 耕种；耕种, 培养", "en": ["The arts, customs, lifestyles, background, and habits that characterize humankind, or a particular society or nation."], "enex": [], "ex": ""}, "prizes": {"w": "prizes", "p": "praiziz", "t": "n. 奖赏( prize的名词复数 ); 值得竞争的东西; 难能可贵的事物; 难以争取的重要事物\nv. 珍视, 珍惜( prize的第三人称单数 )", "g": "ielts", "note": "", "pos": "n./v.", "zh": "奖赏( prize的名词复数 ); 值得竞争的东西; 难能可贵的事物; 难以争取的重要事物；珍视, 珍惜( prize的第三人称单数 )", "en": ["plural of prize"], "enex": [], "ex": ""}, "dry": {"w": "dry", "p": "drai", "t": "a. 干的, 无酒的, 枯燥无味的, 干燥的\nvt. 把...弄干\nvi. 变干\nn. 干, 干涸", "g": "", "note": "", "pos": "a./vt./vi./n.", "zh": "干的, 无酒的, 枯燥无味的, 干燥的；把...弄干；变干；干, 干涸", "en": ["Free from or lacking moisture."], "enex": ["This towel's dry. Could you wet it and cover the chicken so it doesn't go dry as it cooks?"], "ex": "This well is as dry as that cow."}, "humor": {"w": "humor", "p": "'hju:mә", "t": "n. 幽默, 诙谐, 心情\nvt. 迎合, 牵就, 顺应", "g": "cet4", "note": "", "pos": "n./vt.", "zh": "幽默, 诙谐, 心情；迎合, 牵就, 顺应", "en": ["US spelling of humour."], "enex": ["He was in a particularly vile humor that afternoon."], "ex": ""}, "being": {"w": "being", "p": "'bi:iŋ", "t": "n. 存在, 性质, 生命, 人, 生物, be的现在分词", "g": "cet4", "note": "", "pos": "n.", "zh": "存在, 性质, 生命, 人, 生物, be的现在分词", "en": [], "enex": [], "ex": ""}, "able": {"w": "able", "p": "'eibl", "t": "a. 能干的, 能够的", "g": "", "note": "", "pos": "a.", "zh": "能干的, 能够的", "en": ["Having the necessary powers or the needed resources to accomplish a task. .mw-parser-output .defdate{font-size:smaller}", "Free from constraints preventing completion of task; permitted to; not prevented from."], "enex": ["She is able to lift the box without assistance.", "In a democratic world you'd be able to say what you thought wherever you were."], "ex": "I'll see you as soon as I'm able."}, "laugh": {"w": "laugh", "p": "lɑ:f", "t": "n. 笑, 笑声\nvi. 笑, 大笑\nvt. 以笑表示", "g": "", "note": "", "pos": "n./vi./vt.", "zh": "笑, 笑声；笑, 大笑；以笑表示", "en": [], "enex": [], "ex": ""}, "at": {"w": "at", "p": "æt", "t": "prep. 在, 向, 对\n[计] 地址转换器, 异常传输, 自动订票", "g": "", "note": "", "pos": "prep./[计]", "zh": "在, 向, 对；地址转换器, 异常传输, 自动订票", "en": [], "enex": [], "ex": ""}, "oneself": {"w": "oneself", "p": "wʌn'self", "t": "pron. 自己, 亲自", "g": "cet4", "note": "", "pos": "pron.", "zh": "自己, 亲自", "en": ["A person's self: general form of himself, herself, themselves or yourself."], "enex": ["Teaching oneself to swim can be dangerous."], "ex": "If in charge oneself, one may do as one pleases."}, "internal": {"w": "internal", "p": "in'tә:nәl", "t": "a. 内在的, 国内的\n[医] 内的, 内部的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[医]", "zh": "内在的, 国内的；内的, 内部的", "en": ["Of or situated on the inside.", "Within the body."], "enex": ["We saw the internal compartments of the machine.", "Her bleeding was internal."], "ex": "The nation suffered from internal conflicts."}, "investigation": {"w": "investigation", "p": "in.vesti'geiʃәn", "t": "n. 调查, 审查\n[医] 调查, 调查研究", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./[医]", "zh": "调查, 审查；调查, 调查研究", "en": ["The act of investigating; the process of inquiring into or following up; research, especially patient or thorough inquiry or examination"], "enex": ["The investigation into the crime has led to various leads as well as plenty of dead ends.", "Despite thorough investigation, the perpetrator of the attacks remains unknown."], "ex": "The police opened an investigation into the accident."}, "found": {"w": "found", "p": "faund", "t": "vt. 建立, 创立, 铸造\nfind的过去式和过去分词", "g": "cet4 cet6", "note": "", "pos": "vt.", "zh": "建立, 创立, 铸造；find的过去式和过去分词", "en": ["simple past and past participle of find"], "enex": [], "ex": ""}, "serious": {"w": "serious", "p": "'siәriәs", "t": "a. 严肃的, 认真的, 重要的, 严重的\n[电] 严重的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[电]", "zh": "严肃的, 认真的, 重要的, 严重的；严重的", "en": ["Without humor or expression of happiness; grave in manner or disposition.", "Important; weighty; not insignificant."], "enex": ["deadly serious", "It was a surprise to see the captain, who had always seemed so serious, laugh so heartily."], "ex": "This is a serious problem. We'll need our best experts."}, "ethical": {"w": "ethical", "p": "'eθikәl", "t": "a. 伦理的, 民族的, 民族特有的\n[医] 伦理的, 道德的", "g": "cet6", "note": "", "pos": "a./[医]", "zh": "伦理的, 民族的, 民族特有的；伦理的, 道德的", "en": ["Of or relating to the study of ethics.", "Of or relating to the accepted principles of right and wrong, especially those of some organization or profession."], "enex": ["The philosopher Kant is particularly known for his ethical writings.", "All employees must familiarize themselves with our ethical guidelines."], "ex": "Doctors must follow ethical rules when treating patients."}, "failures": {"w": "failures", "p": "", "t": "n. 失败（failure的复数）", "g": "cet4 ielts", "note": "", "pos": "n.", "zh": "失败（failure的复数）", "en": ["plural of failure"], "enex": [], "ex": ""}, "consequently": {"w": "consequently", "p": "'kɒnsikwәntli", "t": "adv. 所以", "g": "cet4 cet6 toefl", "note": "", "pos": "adv.", "zh": "所以", "en": ["As a result or consequence of something; subsequently.", "subsequently, following after in time or sequence."], "enex": ["He didn't wake up early. Consequently, he was late to work."], "ex": ""}, "s": {"w": "s", "p": "es", "t": "[计] 标量, 服务员, 符号, 堆栈, 状态, 存储器, 开关, 同步, 系统\n[医] 硫[黄](16号元素); 半; 骶骨的; 标记, 用法签; 光滑; 左的; 上转", "g": "", "note": "", "pos": "[计]/[医]", "zh": "标量, 服务员, 符号, 堆栈, 状态, 存储器, 开关, 同步, 系统；硫[黄](16号元素); 半; 骶骨的; 标记, 用法签; 光滑; 左的; 上转", "en": ["The nineteenth letter of the basic modern Latin alphabet."], "enex": [], "ex": ""}, "ceo": {"w": "ceo", "p": "", "t": "abbr. 首席执行官；执行总裁（chief executive officer）", "g": "", "note": "", "pos": "abbr.", "zh": "首席执行官；执行总裁（chief executive officer）", "en": ["Alternative letter-case form of CEO."], "enex": [], "ex": ""}, "several": {"w": "several", "p": "'sevәrәl", "t": "a. 几个的, 一些的, 各自的\npron. 几个", "g": "ielts", "note": "", "pos": "a./pron.", "zh": "几个的, 一些的, 各自的；几个", "en": ["Separate, distinct; particular. .mw-parser-output .defdate{font-size:smaller}", "A number of different; various."], "enex": [], "ex": ""}, "senior": {"w": "senior", "p": "'si:njә", "t": "n. 年长者, 资深者, 毕业班学生\na. 年长的, 高级的, 资深的", "g": "cet4 cet6 ielts", "note": "", "pos": "n./a.", "zh": "年长者, 资深者, 毕业班学生；年长的, 高级的, 资深的", "en": [], "enex": [], "ex": ""}, "executives": {"w": "executives", "p": "", "t": "n. 主管们；高管们；执行管理者, 执行主管（executive的复数）", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n.", "zh": "主管们；高管们；执行管理者, 执行主管（executive的复数）", "en": ["plural of executive"], "enex": [], "ex": ""}, "resigned": {"w": "resigned", "p": "ri'zaind", "t": "a. 服从的, 听任的, 已辞职的", "g": "cet4 cet6 ielts", "note": "", "pos": "a.", "zh": "服从的, 听任的, 已辞职的", "en": ["Characterized by resignation or acceptance."], "enex": [], "ex": ""}, "issued": {"w": "issued", "p": "", "t": "v. 发布, 发行（issue的过去分词形式）", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "v.", "zh": "发布, 发行（issue的过去分词形式）", "en": ["simple past and past participle of issue."], "enex": [], "ex": ""}, "formal": {"w": "formal", "p": "'fɒ:mәl", "t": "a. 正式的, 形式的, 礼仪的, 拘于礼节的, 拘谨的\nn. 正式的社交活动", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./n.", "zh": "正式的, 形式的, 礼仪的, 拘于礼节的, 拘谨的；正式的社交活动", "en": ["In accordance with established forms.", "Official."], "enex": ["She spoke formal English, without any dialect.", "I'd like to make a formal complaint."], "ex": "Formal linguistics ignores the vocabulary of languages and focuses solely on their grammar."}, "apologies": {"w": "apologies", "p": "", "t": "n. 道歉；道歉语（apology的复数）", "g": "cet4 toefl", "note": "", "pos": "n.", "zh": "道歉；道歉语（apology的复数）", "en": ["plural of apology", "plural of apologie"], "enex": [], "ex": ""}, "difficult": {"w": "difficult", "p": "'difikәlt", "t": "a. 困难的", "g": "ielts", "note": "", "pos": "a.", "zh": "困难的", "en": ["Hard, not easy, requiring much effort.", "Hard to manage, uncooperative, troublesome."], "enex": ["difficult of accomplishment", "However, the difficult weather conditions will ensure Yunnan has plenty of freshwater."], "ex": "Stop being difficult and eat your broccoli—you know it's good for you."}, "words": {"w": "words", "p": "", "t": "n. 言语；话语；字（word的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "言语；话语；字（word的复数）", "en": ["plural of word"], "enex": ["Words have a longer life than deeds. — Pindar (translated)"], "ex": ""}, "very": {"w": "very", "p": "'veri", "t": "a. 真正的, 恰好的, 十足的, 特有的\nadv. 非常, 完全", "g": "", "note": "", "pos": "a./adv.", "zh": "真正的, 恰好的, 十足的, 特有的；非常, 完全", "en": [], "enex": [], "ex": ""}, "carefully": {"w": "carefully", "p": "'kєәfuli", "t": "adv. 小心地, 谨慎地", "g": "", "note": "", "pos": "adv.", "zh": "小心地, 谨慎地", "en": ["Sorrowfully.", "With care; attentively, circumspectly."], "enex": ["As he was a politician, he discussed all subjects carefully, not offending anyone."], "ex": "He carefully studied the papers, while planning his next move."}, "planned": {"w": "planned", "p": "plænd", "t": "a. 计划了的, 预定的, 根据计划的, 有组织的\n[法] 有计划的, 计划的, 有秩序的", "g": "ielts", "note": "", "pos": "a./[法]", "zh": "计划了的, 预定的, 根据计划的, 有组织的；有计划的, 计划的, 有秩序的", "en": ["Existing or designed according to a plan.", "at or through the planning stage, but not yet implemented or started."], "enex": [], "ex": ""}, "angry": {"w": "angry", "p": "'æŋgri", "t": "a. 生气的, 愤怒的", "g": "ielts", "note": "", "pos": "a.", "zh": "生气的, 愤怒的", "en": ["Displaying or feeling anger.", "Inflamed and painful."], "enex": ["His face became angry.", "An angry mob started looting the warehouse."], "ex": "The broken glass left two angry cuts across my arm."}, "negative": {"w": "negative", "p": "'negәtiv", "t": "n. 否定, 否定语, 负数, 底片\na. 否定的, 消极的, 负的, 阴性的\nn. 负数, 负值\n[计] 负数, 负值", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./a./[计]", "zh": "否定, 否定语, 负数, 底片；否定的, 消极的, 负的, 阴性的；负数, 负值；负数, 负值", "en": ["Refusal or withholding of assents; prohibition, veto", "An unfavorable point or characteristic."], "enex": [], "ex": ""}, "reaction": {"w": "reaction", "p": "ri'ækʃәn", "t": "n. 反应, 反作用, 反动\n[医] 反应", "g": "cet4 cet6", "note": "", "pos": "n./[医]", "zh": "反应, 反作用, 反动；反应", "en": ["An action or statement in response to a stimulus or other event.", "A transformation in which one or more substances is converted into another by combination or decomposition."], "enex": ["The announcement of the verdict brought a violent reaction.", "You were in the courtroom. What is your reaction?"], "ex": "In this reaction, the acid and base will neutralize each other, producing a salt."}, "large": {"w": "large", "p": "lɑ:dʒ", "t": "a. 大的, 大量的, 宽大的, 广博的\nadv. 大大地, 夸大地", "g": "", "note": "", "pos": "a./adv.", "zh": "大的, 大量的, 宽大的, 广博的；大大地, 夸大地", "en": ["Of considerable or relatively great size or extent.", "That is large (the manufactured size)."], "enex": ["Russia is a large country. The fruit-fly has large eyes for its body size. He has a large collection of stamps."], "ex": ""}, "number": {"w": "number", "p": "'nʌmbә", "t": "n. 数, 数字, 数目, 号码\nvt. 数, 计算, 共计\nvi. 计算, 报数\n[计] 数字", "g": "toefl ielts", "note": "", "pos": "n./vt./vi./[计]", "zh": "数, 数字, 数目, 号码；数, 计算, 共计；计算, 报数；数字", "en": ["Quantity of countable things."], "enex": ["Any number of people can be reading from a given repository at a time.", "There are, in addition to all the red socks, a number that don’t suit me either."], "ex": "Zero, one, −1, 2.5, and pi are all numbers."}, "against": {"w": "against", "p": "ә'geinst", "t": "prep. 反对, 对着, 倚靠", "g": "cet4", "note": "", "pos": "prep.", "zh": "反对, 对着, 倚靠", "en": [], "enex": [], "ex": ""}, "event": {"w": "event", "p": "i'vent", "t": "n. 事件, 结果, 事情的进程, 竞赛项目\n[计] 事件", "g": "cet4 ielts", "note": "", "pos": "n./[计]", "zh": "事件, 结果, 事情的进程, 竞赛项目；事件", "en": ["An occurrence; something that happens."], "enex": ["In the event of strong wind…", "I went to an event in San Francisco last week."], "ex": "Where will the event be held?"}, "decision": {"w": "decision", "p": "di'siʒәn", "t": "n. 决定, 决心, 决断\n[计] 判定", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[计]", "zh": "决定, 决心, 决断；判定", "en": ["The act of deciding.", "A choice or judgement."], "enex": ["It is the decision of the court that movies are protected as free speech.", "His life has always been filled with big decisions."], "ex": "After agonizing deliberations, they finally proceeded with decision."}, "or": {"w": "or", "p": "ɒ:", "t": "conj. 或, 或者\n[计] 或", "g": "", "note": "", "pos": "conj./[计]", "zh": "或, 或者；或", "en": [], "enex": [], "ex": ""}, "hiding": {"w": "hiding", "p": "'haidiŋ", "t": "n. 隐匿, 隐藏之事, 隐匿之所, 痛打\n[法] 躲藏, 躲藏处", "g": "cet4 cet6 toefl", "note": "", "pos": "n./[法]", "zh": "隐匿, 隐藏之事, 隐匿之所, 痛打；躲藏, 躲藏处", "en": ["A state of concealment."], "enex": ["After the leaked scandalous stories about his personal life, the celebrity remained in hiding for a few weeks."], "ex": ""}, "truth": {"w": "truth", "p": "tru:θ", "t": "n. 事实, 实情\n[法] 真实, 真相, 事实", "g": "cet4 cet6 toefl", "note": "", "pos": "n./[法]", "zh": "事实, 实情；真实, 真相, 事实", "en": ["True facts, genuine depiction or statements of reality.", "Conformity to fact or reality; correctness, accuracy."], "enex": ["The truth is that our leaders knew a lot more than they were letting on.", "There was some truth in his statement that he had no other choice."], "ex": "Truth to one's own feelings is all-important in life."}, "making": {"w": "making", "p": "'meikiŋ", "t": "n. 制造, (手工)制造业, 制作, 形成, 发展, 要素, 内在因素, 赚头, 制造物", "g": "ielts", "note": "", "pos": "n.", "zh": "制造, (手工)制造业, 制作, 形成, 发展, 要素, 内在因素, 赚头, 制造物", "en": ["The act of forming, causing, or constituting; workmanship; construction.", "Process of growth or development."], "enex": ["during the making of the movie", "As a child, he didn’t seem like a genius in the making."], "ex": "a book that was the making of his career"}, "someone": {"w": "someone", "p": "'sʌmwʌn", "t": "pron. 有人, 某人", "g": "", "note": "", "pos": "pron.", "zh": "有人, 某人", "en": ["One or some person of unspecified or indefinite identity."], "enex": ["Can someone help me, please?"], "ex": "Can you get me someone more knowledgeable?"}, "believe": {"w": "believe", "p": "bi'li:v", "t": "v. 相信", "g": "", "note": "", "pos": "v.", "zh": "相信", "en": ["To accept as true, particularly without absolute certainty (i.e., as opposed to knowing).", "To accept that someone is telling the truth."], "enex": ["If you believe the numbers, you'll agree we need change.", "I believe there are faeries."], "ex": "Why did I ever believe you?"}, "something": {"w": "something", "p": "'sʌmθiŋ", "t": "pron. 某事, 某物", "g": "", "note": "", "pos": "pron.", "zh": "某事, 某物", "en": ["An uncertain or unspecified thing; one thing.", "A quality to a moderate degree."], "enex": ["I must have forgotten to pack something, but I can't think what.", "I have something for you in my bag."], "ex": "The performance was something of a disappointment."}, "is": {"w": "is", "p": "iz", "t": "be的现在式第三人称\n[计] 加下标次序, 信息系统, 国际标准, 中间系统", "g": "", "note": "", "pos": "[计]", "zh": "be的现在式第三人称；加下标次序, 信息系统, 国际标准, 中间系统", "en": [], "enex": [], "ex": ""}, "not": {"w": "not", "p": "nɒt", "t": "adv. 不, 非, 未\n[计] 非", "g": "", "note": "", "pos": "adv./[计]", "zh": "不, 非, 未；非", "en": [], "enex": [], "ex": ""}, "true": {"w": "true", "p": "tru:", "t": "a. 真实的, 正确的, 忠诚的, 可靠的, 纯粹的, 正式的\nn. 真实, 准确\nadv. 真实地, 准确地", "g": "", "note": "", "pos": "a./n./adv.", "zh": "真实的, 正确的, 忠诚的, 可靠的, 纯粹的, 正式的；真实, 准确；真实地, 准确地", "en": ["Of a statement, conforming to the actual state of reality or fact; factually correct."], "enex": ["This is a true story."], "ex": "True, I have only read part of the book, but I like it so far."}};
+const CN = {cet4:'四级',cet6:'六级',ielts:'雅思',toefl:'托福'};
+const COLOR = {cet4:'#16a34a',cet6:'#2563eb',ielts:'#ea580c',toefl:'#9333ea'};
+const sheet=document.getElementById('sheet'), backdrop=document.getElementById('backdrop');
+let autoSpk = true;
+let VOICES = [];
+/* voice source: 'local' (default, reliable offline) or 'net' (higher quality
+   when online, chosen manually via the 🎙 chip); persisted per device */
+let useNetVoice = false;
+try{ useNetVoice = localStorage.getItem('ttsMode')==='net'; }catch(e){}
+function loadVoices(){ try{ if('speechSynthesis' in window){ const vs=speechSynthesis.getVoices()||[]; if(vs.length) VOICES=vs; } }catch(e){} }
+if('speechSynthesis' in window){ loadVoices(); try{ speechSynthesis.onvoiceschanged = loadVoices }catch(e){} }
+/* Chrome often returns an empty voice list until voiceschanged fires;
+   the first taps used to race that load and speak with no usable voice
+   (phone Chrome: silent at first, works later). Wait briefly for it. */
+function ensureVoices(cb){
+  loadVoices();
+  if(VOICES.length || !('speechSynthesis' in window)){ cb(); return; }
+  let done=false;
+  const go=()=>{ if(done) return; done=true; loadVoices(); cb(); };
+  try{
+    const h=()=>{ try{ speechSynthesis.removeEventListener('voiceschanged', h); }catch(e){} go(); };
+    speechSynthesis.addEventListener('voiceschanged', h);
+  }catch(e){}
+  setTimeout(go, 700);
+}
+function _bestEnVoice(localOnly){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  let pool = good.length ? good : en;
+  if(localOnly){ pool = pool.filter(v=>v.localService); if(!pool.length) return null; }
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/microsoft/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = pool.find(p); if(f) return f; }
+  return pool[0];
+}
+/* Ordered, de-duplicated fallback candidates. Crucially this includes an
+   EXPLICIT on-device English voice and an explicit any-English voice
+   before the system default: on Chinese Windows the system default is a
+   Chinese voice and Chrome's unnamed default can be the same failing
+   Google network voice as the first pick, so the old single retry with
+   no voice could fail silently a second time. */
+function _voiceCandidates(){
+  const out=[]; const seen={};
+  const push=(v)=>{
+    const k = v ? (v.voiceURI || (v.name+'|'+v.lang)) : '__default__';
+    if(seen[k]) return; seen[k]=1; out.push(v);
+  };
+  push(pickVoice());
+  push(_bestEnVoice(true));
+  push(_bestEnVoice(false));
+  push(null);
+  return out;
+}
+let _fbAudio = null;
+/* Last resort: an online dictionary pronunciation (Youdao, American,
+   reachable in China without a proxy). This covers desktops whose
+   Windows has no English voice installed and whose only English voice
+   is a Google network voice that cannot be reached. */
+function _playFallbackAudio(w, seq){
+  if(seq!==_speakSeq) return;
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: 在线发音（有道美音）';
+    _fbAudio = new Audio('https://dict.youdao.com/dictvoice?audio='+encodeURIComponent(w)+'&type=2');
+    const p=_fbAudio.play();
+    if(p && p.catch) p.catch(()=>{});
+  }catch(e){}
+}
+function _cleanSpeakText(w){
+  return String(w||'').replace(/\s*\.\.\.\s*/g,' ').replace(/\s+/g,' ').trim();
+}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function pickVoice(){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  // skip known robotic voices when a better one exists
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  const pool = good.length ? good : en;
+  // default: on-device voices (network voices can fail silently when offline);
+  // the 🎙 chip lets the user switch to network voices manually
+  const local = pool.filter(v=>v.localService);
+  const net = pool.filter(v=>!v.localService);
+  const use = useNetVoice ? (net.length?net:pool) : (local.length?local:pool);
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/google/i.test(v.name||'') && /^en/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = use.find(p); if(f) return f; }
+  return use[0];
+}
+let _lastU = null;
+let _speakSeq = 0;
+function _voiceLabel(v){
+  return v ? v.name+' ('+v.lang+', '+(v.localService?'本机':'网络')+')' : '系统默认';
+}
+function speak(raw){
+  const w=_cleanSpeakText(raw);
+  if(!w) return;
+  const seq=++_speakSeq;
+  try{ if(_fbAudio){ _fbAudio.pause(); _fbAudio=null; } }catch(e){}
+  if(!('speechSynthesis' in window)){ _playFallbackAudio(w, seq); return; }
+  ensureVoices(()=>{ if(seq===_speakSeq) _speakAttempt(w, _voiceCandidates(), 0, seq); });
+}
+/* Speak with a fallback chain over explicit voice candidates: if a voice
+   errors or never starts (silent network-voice failure), try the next
+   candidate; if every speechSynthesis voice fails, play an online
+   dictionary pronunciation instead. seq guards against stale attempts
+   from an earlier tap. */
+function _speakAttempt(w, cands, n, seq){
+  if(seq!==_speakSeq) return;
+  if(n>=cands.length){ _playFallbackAudio(w, seq); return; }
+  const v=cands[n];
+  const u = new SpeechSynthesisUtterance(w);
+  u.lang='en-US'; u.rate=.85; u.pitch=1; u.volume=1;
+  if(v) u.voice = v;
+  _lastU = u; /* keep a reference: avoids GC-silenced utterances */
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: '+_voiceLabel(v)+(n>0?'（已自动切换）':'');
+  }catch(e){}
+  let started=false, done=false;
+  const finish=(ok)=>{
+    if(done||seq!==_speakSeq) return; done=true; clearTimeout(to); clearTimeout(to2);
+    if(!ok){
+      try{ speechSynthesis.cancel(); }catch(e){}
+      setTimeout(()=>_speakAttempt(w, cands, n+1, seq), 60);
+    }
+  };
+  u.onstart=()=>{ started=true; };
+  u.onend=()=>finish(true);
+  u.onerror=()=>finish(false);
+  const to=setTimeout(()=>{ if(!started) finish(false); }, 1400); /* no-start => failed */
+  const to2=setTimeout(()=>finish(false), 8000); /* started but never ends => failed */
+  /* Only cancel when something is actually queued: a bare cancel() right
+     before speak() silently swallows the utterance on some Chrome builds.
+     The short delay after a real cancel makes the queue reliable
+     (the Android no-sound bug). */
+  try{ if(speechSynthesis.speaking||speechSynthesis.pending) speechSynthesis.cancel(); }catch(e){}
+  try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){}
+  setTimeout(()=>{ try{ if(seq===_speakSeq){ speechSynthesis.speak(u); if(speechSynthesis.paused) speechSynthesis.resume(); } }catch(e){ finish(false); } }, 90);
+  setTimeout(()=>{ try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){} }, 350);
+}
+function showWord(key, surface){
+  const v=VOCAB[key];
+  let html='';
+  if(v){
+    const tags=v.g?v.g.split(' '):[];
+    html=`<div class="row"><div class="cw">${esc(surface||v.w)}</div><div style="display:flex;align-items:center;gap:4px"><button class="spk" data-say="${esc(v.w)}">\uD83D\uDD0A \u6717\u8BFB</button><span class="x" data-close="1">\u2715</span></div></div>
+    <div class="cp">/${esc(v.p)}/</div>
+    ${v.pos?`<div class="csec"><span class="clab">\u8BCD\u6027</span><span>${esc(v.pos)}</span></div>`:''}
+    <div class="csec"><span class="clab">\u4E2D\u6587\u610F\u601D</span><span>${esc(v.zh||v.t)}</span></div>
+    ${v.en&&v.en.length?`<div class="csec"><span class="clab">\u82F1\u8BED\u91CA\u4E49</span>${v.en.map((d,i)=>`<div class="cen">${i+1}. ${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.enex&&v.enex.length?`<div class="csec"><span class="clab">\u642D\u914D\u7528\u6CD5</span>${v.enex.map(d=>`<div class="cen ex">${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.ex?`<div class="csec"><span class="clab">\u4F8B\u53E5</span><div class="cen ex">${esc(v.ex)}</div></div>`:''}
+    ${v.note?`<div class="note">${esc(v.note)}</div>`:''}
+    ${tags.length?`<div class="tags">${tags.map(t=>`<span class="tag" style="background:${COLOR[t]}">${CN[t]}\u8BCD\u6C47</span>`).join('')}</div>`:''}
+    <div><button class="cpy" data-copy="${esc(v.w)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }else{
+    html=`<div class="row"><div class="cw">${esc(surface||key)}</div><span class="x" data-close="1">\u2715</span></div>
+    <div class="ct" style="color:#a8a29e">\u8BCD\u5E93\u6682\u672A\u6536\u5F55\u8FD9\u4E2A\u8BCD\uFF08\u53EF\u80FD\u662F\u4EBA\u540D\u3001\u5730\u540D\u6216\u4E13\u6709\u540D\u8BCD\uFF09\u3002</div>
+    <div><button class="cpy" data-copy="${esc(surface||key)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }
+  document.getElementById('cardBody').innerHTML=html;
+  sheet.classList.add('open');backdrop.classList.add('open');
+}
+function closeSheet(){sheet.classList.remove('open');backdrop.classList.remove('open')}
+function copyWord(w, btn){
+  const ta=document.createElement('textarea');
+  ta.value=w; ta.style.position='fixed'; ta.style.opacity='0';
+  document.body.appendChild(ta); ta.select();
+  let ok=false;
+  try{ ok=document.execCommand('copy') }catch(e){}
+  document.body.removeChild(ta);
+  if(ok && btn){ const old=btn.textContent; btn.textContent='\u5DF2\u590D\u5236 \u2713'; setTimeout(()=>{ btn.textContent=old },1500) }
+}
+function wordOf(el){
+  const v=VOCAB[el.dataset.k];
+  return v ? v.w : (el.dataset.s || el.textContent);
+}
+/* ---- reading speed timer ---- */
+let spd={on:false};
+function spdFmt(ms){const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function spdStop(rec){
+  if(!spd.on)return;
+  clearInterval(spd.int);
+  const secs=(Date.now()-spd.t0)/1000;
+  spd.btn.textContent='\u23F1 \u6D4B\u901F';spd.btn.classList.remove('running');
+  if(rec&&secs>3){
+    const wpm=Math.round(spd.words/(secs/60));
+    let hist=[];try{hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');}catch(e){}
+    hist.push({d:new Date().toISOString().slice(0,10),t:spd.title,w:wpm});
+    hist=hist.slice(-30);
+    try{localStorage.setItem('readSpeed',JSON.stringify(hist));}catch(e){}
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    spd.res.textContent='本次 '+wpm+' \u8BCD/\u5206 \u00B7 \u7528\u65F6 '+Math.round(secs)+' \u79D2 \u00B7 \u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+  }else{spd.res.textContent='';}
+  spd.on=false;
+}
+function spdToggle(btn){
+  if(spd.on&&spd.btn===btn){spdStop(true);return;}
+  spdStop(true); /* a different article's timer: record the running one first */
+  spd={on:true,t0:Date.now(),words:+btn.dataset.words||0,title:btn.dataset.title||'',btn:btn,res:btn.parentElement.querySelector('.speed-res')};
+  btn.textContent='\u23F9 00:00';btn.classList.add('running');
+  spd.res.textContent='\u8BA1\u65F6\u4E2D\u2026\u8BFB\u5B8C\u70B9\u300C\u7ED3\u675F\u300D';
+  spd.int=setInterval(function(){btn.textContent='\u23F9 '+spdFmt(Date.now()-spd.t0);},500);
+}
+document.addEventListener('click',e=>{
+  const say=e.target.closest('[data-say]');
+  if(say){ speak(say.dataset.say); return }
+  const cp=e.target.closest('[data-copy]');
+  if(cp){ copyWord(cp.dataset.copy, cp); return }
+  if(e.target.closest('[data-close]')){ closeSheet(); return }
+  const tb=e.target.closest('.trbtn');
+  if(tb){
+    const t=document.getElementById(tb.dataset.t);
+    if(t){ const hidden=t.hasAttribute('hidden');
+      if(hidden){ t.removeAttribute('hidden'); tb.textContent='\u6536\u8D77\u8BD1\u6587' }
+      else{ t.setAttribute('hidden',''); tb.textContent='\u8BD1\u6587' } }
+    return;
+  }
+  const zht=e.target.closest('.zh-toggle');
+  if(zht){
+    const p=zht.parentElement.querySelector('.zh');
+    const hidden=p.hasAttribute('hidden');
+    if(hidden){p.removeAttribute('hidden');zht.textContent='\u6536\u8D77\u8BD1\u6587';zht.classList.add('on');}
+    else{p.setAttribute('hidden','');zht.textContent='\u4E2D\u6587\u7FFB\u8BD1';zht.classList.remove('on');}
+    return;
+  }
+  const spb=e.target.closest('.speed-btn');
+  if(spb){ spdToggle(spb); return; }
+  const aspk=e.target.closest('#autospk');
+  if(aspk){
+    autoSpk=!autoSpk;
+    aspk.textContent = autoSpk ? '\uD83D\uDD0A \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5F00' : '\uD83D\uDD07 \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5173';
+    aspk.classList.toggle('off', !autoSpk);
+    return;
+  }
+  const vmode=e.target.closest('#voiceMode');
+  if(vmode){
+    useNetVoice=!useNetVoice;
+    try{ localStorage.setItem('ttsMode', useNetVoice?'net':'local'); }catch(e){}
+    vmode.textContent = useNetVoice ? '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC' : '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u672C\u673A';
+    return;
+  }
+  const w=e.target.closest('.w');
+  if(w){ if(autoSpk) speak(wordOf(w)); showWord(w.dataset.k, w.textContent); return }
+  const vi=e.target.closest('.vitem');
+  if(vi){ if(autoSpk) speak(wordOf(vi)); showWord(vi.dataset.k, vi.dataset.s); return }
+});
+backdrop.addEventListener('click',closeSheet);
+document.querySelectorAll('.chip[data-lv]').forEach(c=>c.addEventListener('click',()=>{
+  const lv=c.dataset.lv;c.classList.toggle('off');
+  document.getElementById('doc').classList.toggle('hide-'+lv, c.classList.contains('off'));
+}));
+/* ---- flashcards ---- */
+const FC = [{"w": "scandal", "p": "'skændәl", "pos": "n.", "t": "丑闻；中伤；耻辱；反感；流言蜚语", "ex": "The school tried to hide the scandal, but parents soon found out.", "ex_zh": "学校想掩盖这桩丑闻，但家长们很快就知道了。", "use": "新闻报道高频词，指引发公众愤怒的丑闻，常带贬义。", "scenes": [{"scene": "一位名人被曝考试作弊，新闻、热搜全在骂，赞助商纷纷解约。", "tag": "日常生活", "q": "What happened after the cheating story came out?", "ex": "The cheating story became a huge scandal.", "ex_zh": "作弊事件变成了一桩大丑闻。"}, {"scene": "公司高管挪用公款被查，股价大跌，老板被迫出来道歉。", "tag": "职场日常", "q": "How would you describe the affair that forced the boss to apologize?", "ex": "It was a scandal that shocked the whole company.", "ex_zh": "那是一桩震惊全公司的丑闻。"}], "note": "scandal 是“丑闻”本身；scandalous 是形容词“令人愤慨的”。", "patterns": [{"k": "大丑闻", "v": "a major scandal"}, {"k": "爆发丑闻", "v": "a scandal erupts"}], "cn": "可数名词", "trigger": "想到某件丢脸的事被公开、全网愤怒时，第一时间想到：scandal。", "phrase": false}, {"w": "broadcaster", "p": "'brɒ:dkæstә", "pos": "n.", "t": "播送者；广播装置；播种机", "ex": "The broadcaster will show the match live on Sunday night.", "ex_zh": "这家广播机构将在周日晚直播这场比赛。", "use": "新闻与媒体行业用语，指广播电视机构或播音员。", "scenes": [{"scene": "一家电视机构买下了世界杯转播权，全国观众都等着看它直播。", "tag": "日常生活", "q": "Who will show the match live to viewers across the country?", "ex": "A national broadcaster will show the match live.", "ex_zh": "一家全国性广播机构将直播这场比赛。"}], "note": "动词是 broadcast（播出），过去式也是 broadcast。", "patterns": [{"k": "公共广播机构", "v": "a public broadcaster"}, {"k": "全国广播机构", "v": "a national broadcaster"}], "cn": "可数名词", "trigger": "想到负责播电视、播广播的机构时，第一时间想到：broadcaster。", "phrase": false}, {"w": "elaborate", "p": "i'læbәreit", "pos": "a.", "t": "精细的；详尽的；精心计划(或制作)的", "ex": "She made an elaborate plan for her daughter's birthday party.", "ex_zh": "她为女儿的生日派对做了一个精心策划的计划。", "use": "正式书面与新闻常用，强调计划复杂、细节周全；日常口语可用 detailed 代替。", "scenes": [{"scene": "朋友为了求婚，提前一个月订场地、请乐队、安排惊喜视频，每一步都算好了。", "tag": "家庭生活", "q": "How would you describe his carefully planned proposal?", "ex": "He planned an elaborate surprise for the proposal.", "ex_zh": "他为求婚精心策划了一场惊喜。"}, {"scene": "骗子编了一整套假证件和假故事，环环相扣，差点骗过所有人。", "tag": "日常生活", "q": "How would you describe the trick with all those fake documents?", "ex": "It was an elaborate trick.", "ex_zh": "那是一个精心设计的骗局。"}], "note": "作动词时读法略变，意为“详细说明”：Please elaborate.", "patterns": [{"k": "精心策划的计划", "v": "an elaborate plan"}, {"k": "精心设计的骗局", "v": "an elaborate trick"}], "cn": "", "trigger": "想到计划复杂周密、每一步都安排好时，第一时间想到：elaborate。", "phrase": false}, {"w": "prank", "p": "præŋk", "pos": "n.", "t": "开玩笑；恶作剧；戏谑", "ex": "My brother hid my shoes as a prank, but I was not amused.", "ex_zh": "我弟弟把我的鞋藏起来当恶作剧，但我一点也不觉得好笑。", "use": "日常口语高频，指捉弄人的玩笑；过火时带贬义。", "scenes": [{"scene": "愚人节那天，同事把你的水杯换成了玩具杯，倒水时全洒了，大家哈哈大笑。", "tag": "职场日常", "q": "What did your colleague play on you on April Fools' Day?", "ex": "My colleague played a prank on me.", "ex_zh": "同事跟我开了一个恶作剧。"}, {"scene": "孩子把橡皮蛇放进妈妈包里，想吓她一跳，结果妈妈真的生气了。", "tag": "家庭生活", "q": "What did the child do to scare his mother for fun?", "ex": "He played a prank on his mother with a toy snake.", "ex_zh": "他用玩具蛇对妈妈搞了个恶作剧。"}, {"scene": "朋友假装你的车被拖走了，你急得团团转，他才笑着说逗你的。", "tag": "日常生活", "q": "What did your friend do when he pretended your car was gone?", "ex": "It was just a prank, but I was really worried.", "ex_zh": "那只是个恶作剧，但我当时真急坏了。"}], "note": "play a prank on sb 是固定搭配；prank 偏捉弄，joke 偏讲笑话。", "patterns": [{"k": "搞恶作剧", "v": "play a prank on sb"}, {"k": "隐藏摄像机恶作剧", "v": "a hidden-camera prank"}], "cn": "可数名词", "trigger": "想到故意捉弄人、想看对方反应时，第一时间想到：prank。", "phrase": false}, {"w": "backlash", "p": "'bæklæʃ", "pos": "n.", "t": "后冲；强烈反对", "ex": "The new rule caused a backlash from parents and teachers.", "ex_zh": "新规定引发了家长和老师们的强烈反弹。", "use": "新闻报道极高频，指公众对某决定强烈的愤怒反应。", "scenes": [{"scene": "学校突然取消寒假，家长群里炸了锅，纷纷打电话投诉。", "tag": "课堂日常", "q": "What happened after the school cancelled the winter holiday?", "ex": "The decision caused a backlash from parents.", "ex_zh": "这个决定引发了家长的强烈反弹。"}, {"scene": "品牌涨价一倍，老顾客在网上集体抵制，销量暴跌。", "tag": "日常生活", "q": "How did customers react when the brand doubled its prices?", "ex": "The price rise sparked a backlash from customers.", "ex_zh": "涨价引发了顾客的强烈反弹。"}], "note": "常与 cause、spark、face 连用；不要和 backache（背痛）混淆。", "patterns": [{"k": "引发反弹", "v": "cause / spark a backlash"}, {"k": "公众反弹", "v": "a public backlash"}], "cn": "可数 & 不可数：可数时指「一次具体的强烈反弹」；不可数时指「强烈的反对情绪」", "trigger": "想到一个决定惹怒大众、大家集体反击时，第一时间想到：backlash。", "phrase": false}, {"w": "deception", "p": "di'sepʃәn", "pos": "n.", "t": "欺骗；诡计", "ex": "He felt hurt when he discovered the deception.", "ex_zh": "发现自己被骗后，他感到很受伤。", "use": "正式书面与新闻常用，比 lying 更重，指蓄意欺骗。", "scenes": [{"scene": "他以为自己在拍电影，四个月后才知道所有人都在演戏骗他。", "tag": "日常生活", "q": "What did he discover after four months of being kept in the dark?", "ex": "He discovered the deception and felt betrayed.", "ex_zh": "他发现了这场欺骗，觉得被背叛了。"}, {"scene": "商家用假图片卖货，顾客收到货才发现上当，纷纷要求退款。", "tag": "日常生活", "q": "What did customers find when the goods arrived?", "ex": "They found the deception behind the fake photos.", "ex_zh": "他们发现了假图片背后的欺骗。"}], "note": "动词是 deceive（欺骗）；deceptive 是“有欺骗性的”。", "patterns": [{"k": "蓄意欺骗", "v": "deliberate deception"}, {"k": "发现骗局", "v": "discover the deception"}], "cn": "可数 & 不可数：可数时指「一次具体的欺骗行为」；不可数时指「欺骗这种行为本身」", "trigger": "想到有人蓄意隐瞒真相、让人信以为真时，第一时间想到：deception。", "phrase": false}, {"w": "embarrassing", "p": "im'bærәsiŋ", "pos": "a.", "t": "令人为难的；麻烦的", "ex": "It was embarrassing to forget my lines on stage.", "ex_zh": "在舞台上忘词真是太难堪了。", "use": "日常口语高频，形容事情令人难堪、丢脸。", "scenes": [{"scene": "上课时你把老师叫成了妈妈，全班哄堂大笑，你脸一下子红了。", "tag": "课堂日常", "q": "How did it feel to call your teacher 'Mom' in class?", "ex": "It was so embarrassing that my face turned red.", "ex_zh": "那太难堪了，我的脸都红了。"}, {"scene": "你在会议上打开电脑，大屏幕上却弹出了自己的搞笑自拍。", "tag": "职场日常", "q": "What happened when your funny selfie appeared on the big screen?", "ex": "It was an embarrassing moment in the meeting.", "ex_zh": "那是会议上一个令人难堪的时刻。"}, {"scene": "你跟朋友挥手，结果人家根本不认识你，手举在半空下不来。", "tag": "日常生活", "q": "How would you describe waving at a stranger by mistake?", "ex": "Waving at the wrong person was embarrassing.", "ex_zh": "认错人挥手真是太难堪了。"}], "note": "embarrassing 形容事，embarrassed 形容人感受：I felt embarrassed.", "patterns": [{"k": "令人难堪的时刻", "v": "an embarrassing moment"}, {"k": "深感难堪", "v": "deeply embarrassing"}], "cn": "", "trigger": "想到当众出糗、恨不得找个地缝钻时，第一时间想到：embarrassing。", "phrase": false}, {"w": "betray", "p": "bi'trei", "pos": "vt.", "t": "出卖；背叛；辜负；暴露", "ex": "A true friend would never betray your trust.", "ex_zh": "真正的朋友永远不会辜负你的信任。", "use": "日常与新闻都常用，指背叛朋友、信任或秘密，语气较重。", "scenes": [{"scene": "你把秘密只告诉了最好的朋友，第二天全班都知道了。", "tag": "日常生活", "q": "What did your best friend do with your secret?", "ex": "My best friend betrayed my secret.", "ex_zh": "我最好的朋友泄露了我的秘密，背叛了我。"}, {"scene": "他以为朋友们站在他这边，结果发现他们全程都在帮电视台瞒着他。", "tag": "家庭生活", "q": "How did he feel when his friends helped hide the truth?", "ex": "He felt his friends had betrayed him.", "ex_zh": "他觉得朋友们背叛了他。"}], "note": "betray 还有“无意中暴露”义：His voice betrayed his nervousness.", "patterns": [{"k": "背叛信任", "v": "betray sb's trust"}, {"k": "泄露秘密", "v": "betray a secret"}], "cn": "", "trigger": "想到最信任的人反过来伤害你时，第一时间想到：betray。", "phrase": false}, {"w": "ethical", "p": "'eθikәl", "pos": "a.", "t": "伦理的；民族的；民族特有的", "ex": "Doctors must follow ethical rules when treating patients.", "ex_zh": "医生治疗病人时必须遵守道德规范。", "use": "正式书面、新闻与职场常用，指符合道德的；反义 unethical。", "scenes": [{"scene": "记者偷拍病人照片抢新闻，医院说这样做违背职业道德。", "tag": "职场日常", "q": "What kind of rules did the reporter break by taking those photos?", "ex": "The reporter broke ethical rules.", "ex_zh": "记者违反了道德规范。"}, {"scene": "公司宁可少赚钱，也不卖对孩子有害的产品，老板说这是底线。", "tag": "职场日常", "q": "Why did the company refuse to sell that product to children?", "ex": "Selling it would not be ethical.", "ex_zh": "卖那种产品是不道德的。"}], "note": "名词是 ethics（伦理学/道德规范）；ethical 强调“合乎道德的”。", "patterns": [{"k": "道德问题", "v": "ethical failures / issues"}, {"k": "符合道德地", "v": "ethically"}], "cn": "", "trigger": "想到做事要守道德底线、不只是守法时，第一时间想到：ethical。", "phrase": false}, {"w": "investigation", "p": "in.vesti'geiʃәn", "pos": "n.", "t": "调查；审查", "ex": "The police opened an investigation into the accident.", "ex_zh": "警方对这起事故展开了调查。", "use": "新闻与正式场合高频，指正式调查。", "scenes": [{"scene": "学校食堂有人吃坏肚子，校长请卫生部门来查清原因。", "tag": "课堂日常", "q": "What did the school start after students got sick?", "ex": "The school started an investigation into the canteen.", "ex_zh": "学校对食堂展开了调查。"}, {"scene": "公司账目对不上，老板请外面的会计来彻查每一笔钱。", "tag": "职场日常", "q": "What did the boss ask the accountants to do about the missing money?", "ex": "He ordered an investigation into the accounts.", "ex_zh": "他下令调查账目。"}], "note": "动词 investigate；investigation into sth 是“对某事的调查”。", "patterns": [{"k": "展开调查", "v": "open / start an investigation"}, {"k": "内部调查", "v": "an internal investigation"}], "cn": "可数名词", "trigger": "想到正式查清真相、一步步取证时，第一时间想到：investigation。", "phrase": false}, {"w": "executive", "p": "ig'zekjutiv", "pos": "n.", "t": "（公司）高级管理人员；高管", "ex": "She became a senior executive at the company at age 35.", "ex_zh": "她35岁就成了公司的高级管理人员。", "use": "新闻与职场用语，指公司高管；也可作形容词“行政的”。", "scenes": [{"scene": "公司出了大事，几位最高层管理人员一起辞职，董事长亲自道歉。", "tag": "职场日常", "q": "Who resigned after the company got into serious trouble?", "ex": "Several senior executives resigned.", "ex_zh": "几位高级管理人员辞职了。"}], "note": "CEO 全称 chief executive officer；executive 也可指行政部门。", "patterns": [{"k": "高级管理人员", "v": "a senior executive"}, {"k": "首席执行官", "v": "chief executive (CEO)"}], "cn": "可数名词", "trigger": "想到公司里做重大决定的高层时，第一时间想到：executive。", "phrase": false}, {"w": "be compared to", "p": "", "pos": "短语", "t": "被比作；与……相比", "ex": "Our small town is often compared to a painting.", "ex_zh": "我们的小镇常被比作一幅画。", "use": "新闻与日常都常用，介绍新事物时拿熟悉的东西打比方。", "scenes": [{"scene": "新老师讲课特别有趣，学生说她像一位脱口秀演员。", "tag": "课堂日常", "q": "What is the new teacher often likened to by her students?", "ex": "The new teacher is compared to a stand-up comedian.", "ex_zh": "这位新老师被比作脱口秀演员。"}, {"scene": "这款手机电池特别耐用，广告里把它比作一块砖头那么结实。", "tag": "日常生活", "q": "What is this phone's battery likened to in the ad?", "ex": "The battery is compared to a brick for its strength.", "ex_zh": "这块电池被比作砖头一样结实。"}], "note": "compare to 偏比喻，compare with 偏比较异同，日常常混用。", "patterns": [{"k": "被比作", "v": "be compared to"}, {"k": "与……相比", "v": "compared with / to"}], "cn": "", "trigger": "想到拿熟悉的东西来打比方介绍新事物时，第一时间想到：be compared to。", "phrase": true}, {"w": "laugh at oneself", "p": "", "pos": "短语", "t": "自嘲；拿自己开玩笑", "ex": "If you can laugh at yourself, mistakes feel less heavy.", "ex_zh": "如果你能自嘲，犯错就没那么沉重了。", "use": "日常口语与文化评论常用，是积极的幽默态度。", "scenes": [{"scene": "你把蛋糕做糊了，不生气，反而拍了张照发朋友圈调侃自己。", "tag": "家庭生活", "q": "What did you do after burning the cake instead of getting angry?", "ex": "I laughed at myself and shared the photo.", "ex_zh": "我自嘲了一番，还把照片发了出来。"}, {"scene": "老师写错了字，学生指出来，她笑着说自己也需要复习。", "tag": "课堂日常", "q": "What did the teacher do when students pointed out her mistake?", "ex": "She laughed at herself and fixed the word.", "ex_zh": "她自嘲了一下，把字改了过来。"}, {"scene": "你学游泳呛了水，爬上岸先笑自己像只落汤鸡。", "tag": "日常生活", "q": "What did you do after choking on water in the pool?", "ex": "I laughed at myself like a drowned chicken.", "ex_zh": "我自嘲自己像只落汤鸡。"}], "note": "laugh at sb 是“嘲笑某人”，laugh at oneself 才是自嘲，语气完全不同。", "patterns": [{"k": "能自嘲", "v": "be able to laugh at oneself"}, {"k": "拿自己开玩笑", "v": "make fun of oneself"}], "cn": "", "trigger": "想到出糗后不恼、反而拿自己逗乐时，第一时间想到：laugh at oneself。", "phrase": true}, {"w": "find something funny", "p": "", "pos": "短语", "t": "觉得某事好笑", "ex": "Children find it funny when the dog wears a hat.", "ex_zh": "狗狗戴帽子时，孩子们觉得很好笑。", "use": "日常口语极高频，表达主观感受。", "scenes": [{"scene": "朋友讲了个冷笑话，全桌没人笑，只有你一个人笑出声。", "tag": "日常生活", "q": "How did you feel about your friend's cold joke?", "ex": "I found it funny, even though nobody else laughed.", "ex_zh": "我觉得很好笑，尽管别人都没笑。"}, {"scene": "恶作剧的人以为受害者会笑，结果对方气哭了。", "tag": "家庭生活", "q": "What did the jokers wrongly expect from their friend?", "ex": "They thought he would find it funny.", "ex_zh": "他们以为他会觉得好笑。"}], "note": "find + 宾语 + 形容词是万能句型：find it hard / interesting。", "patterns": [{"k": "觉得好笑", "v": "find it funny"}, {"k": "觉得无聊/难", "v": "find it boring / hard"}], "cn": "", "trigger": "想到自己主观觉得某事好笑时，第一时间想到：find something funny。", "phrase": true}, {"w": "issue an apology", "p": "", "pos": "短语", "t": "发表道歉；正式道歉", "ex": "The company issued an apology after the delay.", "ex_zh": "延误之后，公司发表了道歉声明。", "use": "新闻与正式场合用语，比 say sorry 正式得多。", "scenes": [{"scene": "航班大面积取消，航空公司在官网发声明向乘客致歉。", "tag": "生活出行", "q": "What did the airline do after cancelling so many flights?", "ex": "The airline issued an apology to passengers.", "ex_zh": "航空公司向乘客发表了道歉。"}, {"scene": "电视台节目惹怒观众，高层在新闻发布会上正式致歉。", "tag": "职场日常", "q": "What did the TV bosses do at the press conference?", "ex": "They issued a formal apology.", "ex_zh": "他们正式发表了道歉。"}], "note": "issue 在这里是“发表/发布”，不是“问题”那个名词义。", "patterns": [{"k": "正式道歉", "v": "issue a formal apology"}, {"k": "向某人道歉", "v": "issue an apology to sb"}], "cn": "", "trigger": "想到机构正式发声明致歉时，第一时间想到：issue an apology。", "phrase": true}];
+let fcDeck=[], fcTotal=0;
+/* fcMode: 'en2zh' = see English, recall Chinese (recognition);
+   'zh2en' = see Chinese, say the English (production) */
+let fcMode='zh2en';
+try{fcMode=localStorage.getItem('fcMode2')||'zh2en';}catch(e){}
+const fccard=document.getElementById('fccard');
+function fcShuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t}return a}
+function fcStart(){
+  fcDeck=fcShuffle(FC.map((c,i)=>i));
+  fcTotal=fcDeck.length;
+  const d=document.getElementById('fcdone'); d.setAttribute('hidden','');
+  fccard.style.display=''; document.getElementById('fcctl').style.display='';
+  fcShow();
+}
+function fcShow(){
+  fccard.classList.remove('flipped');
+  const c=FC[fcDeck[0]];
+  const pp=[]; if(c.p)pp.push('/'+c.p+'/'); if(c.pos)pp.push(c.pos);
+  if(fcMode==='zh2en'){
+    /* production mode: see Chinese, recall the English */
+    document.getElementById('fcw').textContent=c.t;
+    document.getElementById('fcp').textContent=c.pos||'';
+    document.getElementById('fct').textContent=c.w;
+  }else{
+    document.getElementById('fcw').textContent=c.w;
+    document.getElementById('fcp').textContent=c.p?'/'+c.p+'/':'';
+    document.getElementById('fct').textContent=c.t;
+  }
+  document.getElementById('fcpp').textContent=pp.join(' ');
+  const fccnEl=document.getElementById('fccn');
+  if(c.cn){fccnEl.textContent=c.cn;fccnEl.style.display='block'}else{fccnEl.textContent='';fccnEl.style.display='none'}
+  document.getElementById('fcgloss').textContent=(fcMode==='zh2en')?(c.zh||c.t||''):'';
+  document.getElementById('fcex').textContent=c.ex?('e.g. '+c.ex):'';
+  document.getElementById('fcexzh').textContent=c.ex_zh||'';
+  document.getElementById('fcuse').textContent=c.use?('💡 场合：'+c.use):'';
+  /* Situation Activation Cards: in zh2en mode the front shows ONLY
+     life scenes + a guiding question (no gloss, no target word, and
+     scene text/questions never contain the target word) so the learner
+     must retrieve the word and say a full sentence before flipping.
+     The back then gives the word, one model sentence per scene, usage
+     patterns, a memory trigger and a caution. Scene-less cards keep
+     the classic layout. */
+  const sc=c.scenes||[];
+  const inner=fccard.querySelector('.fcinner');
+  const fr=fccard.querySelector('.fcfront'), bk=fccard.querySelector('.fcback');
+  const tall=sc.length>0;
+  inner.classList.remove('t2','t3');
+  if(tall) inner.classList.add(sc.length>=3?'t3':'t2');
+  document.getElementById('fcw').classList.toggle('small',tall&&fcMode==='zh2en');
+  fr.classList.toggle('tall',tall);
+  bk.classList.toggle('tall',tall);
+  const fs=document.getElementById('fcscenes');
+  if(tall&&fcMode==='zh2en'){
+    document.getElementById('fcw').textContent='🎬 情景激活卡';
+    document.getElementById('fcp').textContent='卡片正面 · 先回忆，不看答案';
+    fs.innerHTML=sc.map((s,i)=>'<div class="fcsc1"><span class="stag">情景 '+(i+1)
+      +(s.tag?' · '+esc(s.tag):'')+'</span><br>'+esc(s.scene)
+      +'<span class="sqq">'+esc(s.q)+'</span></div>').join('')
+      +'<div class="fcfoot">目标词汇：<b>＿＿＿＿</b><br>先自己说出完整句子，再翻到背面。</div>';
+    fs.style.display='';
+  }else{ fs.innerHTML=''; fs.style.display='none'; }
+  const exEl=document.getElementById('fcex'), exzEl=document.getElementById('fcexzh'),
+        useEl=document.getElementById('fcuse');
+  const bs=document.getElementById('fcscb');
+  if(tall){
+    exEl.style.display='none'; exzEl.style.display='none'; useEl.style.display='none';
+    bs.innerHTML='<div class="fcsc-t" style="color:#047857">🎬 场景范句（对照你刚才说的句子）</div>'
+      +sc.map((s,i)=>'<div class="fcsc1"><span class="stag" style="background:#d1fae5;color:#065f46">情景 '+(i+1)+'</span><br><span class="sex">'+esc(s.ex)+'</span>'
+      +'<span class="sezh">'+esc(s.ex_zh)+'</span></div>').join('');
+    bs.style.display='';
+  }else{
+    exEl.style.display=''; exzEl.style.display=''; useEl.style.display='';
+    bs.innerHTML=''; bs.style.display='none';
+  }
+  const pt=document.getElementById('fcpat');
+  if(tall&&(c.patterns||[]).length){
+    pt.innerHTML='<div class="fcsc-t" style="color:#047857">🧭 使用场景</div>'
+      +c.patterns.map(p=>'<div class="fcpat1">• <b>'+esc(p.k)+'</b>：'+esc(p.v)+'</div>').join('');
+    pt.style.display='';
+  }else{ pt.innerHTML=''; pt.style.display='none'; }
+  const tg=document.getElementById('fctrig');
+  if(tall&&c.trigger){ tg.innerHTML='<b>🎯 记忆触发点</b><br>'+esc(c.trigger); tg.style.display=''; }
+  else{ tg.innerHTML=''; tg.style.display='none'; }
+  const nt=document.getElementById('fcnote');
+  if(c.note){ nt.textContent='⚠️ 注意：'+c.note; nt.style.display=''; }
+  else{ nt.textContent=''; nt.style.display='none'; }
+  document.getElementById('fcprog').textContent=
+    (fcTotal-fcDeck.length+1)+' / '+fcTotal+' · \u5269\u4F59 '+fcDeck.length;
+}
+function fcNext(known){
+  const cur=fcDeck.shift();
+  if(!known) fcDeck.push(cur);
+  if(!fcDeck.length){
+    fccard.style.display='none'; document.getElementById('fcctl').style.display='none';
+    const d=document.getElementById('fcdone'); d.removeAttribute('hidden');
+    d.querySelector('.fdmsg').textContent='\uD83C\uDF89 \u672C\u8F6E\u5B8C\u6210\uFF01\u5171 '+fcTotal+' \u4E2A\u5355\u8bcd/\u77ed\u8bed';
+    return;
+  }
+  fcShow();
+}
+if(fccard && FC.length){
+  fccard.addEventListener('click',e=>{
+    if(e.target.closest('#fcspk'))return;
+    fccard.classList.toggle('flipped');
+  });
+  document.getElementById('fcspk').addEventListener('click',e=>{e.stopPropagation();speak(FC[fcDeck[0]].w)});
+  document.getElementById('fcYes').addEventListener('click',()=>fcNext(true));
+  document.getElementById('fcNo').addEventListener('click',()=>fcNext(false));
+  document.getElementById('fcrestart').addEventListener('click',fcStart);
+  const fcmodeBtn=document.getElementById('fcmode');
+  const fcsub=document.getElementById('fcsub');
+  function fcRenderMode(){
+    const zh2en = fcMode==='zh2en';
+    fcmodeBtn.textContent = zh2en ? '\uD83D\uDD01 \u5207\u5230\u82F1\u2192\u6C49' : '\uD83D\uDD01 \u5207\u5230\u6C49\u2192\u82F1';
+    fcsub.childNodes[0].textContent = zh2en
+      ? '\u770B\u4E2D\u6587\u8BF4\u82F1\u6587\uFF0C\u70B9\u5361\u7247\u7FFB\u9762\u6838\u5BF9\uFF1B'
+      : '\u70B9\u5361\u7247\u7FFB\u9762\u770B\u91CA\u4E49\uFF1B';
+  }
+  if(fcmodeBtn){
+    fcRenderMode();
+    fcmodeBtn.addEventListener('click',()=>{
+      fcMode = fcMode==='en2zh' ? 'zh2en' : 'en2zh';
+      try{localStorage.setItem('fcMode2',fcMode);}catch(e){}
+      fcRenderMode(); fcStart();
+    });
+  }
+  fcStart();
+}
+/* ---- quiz: semantic cloze ---- */
+document.querySelectorAll('.quiz').forEach(function(qz){
+  const qs=qz.querySelectorAll('.q'); let done=0, right=0;
+  const scoreEl=qz.querySelector('.qscore');
+  qs.forEach(function(q){
+    const ans=+q.dataset.ans;
+    q.querySelectorAll('.qo').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        if(q.dataset.done)return; q.dataset.done='1';
+        const pick=+btn.dataset.i, opts=q.querySelectorAll('.qo');
+        opts[ans].classList.add('ok');
+        if(pick===ans)right++; else btn.classList.add('bad');
+        q.querySelector('.qexp').hidden=false;
+        done++;
+        scoreEl.textContent = done===qs.length
+          ? ('本轮得分：'+right+' / '+qs.length+(right===qs.length?' \uD83C\uDF89 全对！':'，继续加油'))
+          : ('已答 '+done+' / '+qs.length+'，答对 '+right+' 题');
+      });
+    });
+  });
+});
+/* ---- trans: CN->EN reveal ---- */
+document.querySelectorAll('.tshow').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    const ans=btn.parentElement.querySelector('.tans');
+    ans.hidden=!ans.hidden;
+    btn.textContent=ans.hidden?'\u663E\u793A\u7B54\u6848':'\u6536\u8D77\u7B54\u6848';
+  });
+});
+/* ---- voice mode chip: reflect persisted choice on load ---- */
+try{
+  const vm0=document.getElementById('voiceMode');
+  if(vm0&&useNetVoice)vm0.textContent='\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC';
+}catch(e){}
+/* ---- speed timer: show historical best on load ---- */
+try{
+  const hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');
+  if(hist.length){
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    document.querySelectorAll('.speed-res').forEach(function(r){
+      r.textContent='\u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+    });
+  }
+}catch(e){}
+</script>
+</body></html>
