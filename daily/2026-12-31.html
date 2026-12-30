@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日英语精读 2026-12-31 · 每日英语精读</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('erdTheme')||'paper'}catch(e){}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--tbg:#e8e2d6;--tpaper:#fafaf9;--tink:#1c1917;--tsub:#78716c}
+html{background:var(--tbg)}
+html[data-theme="cream"]{--tbg:#eadfc6;--tpaper:#fdf6e0;--tink:#43301b;--tsub:#8a6d3b}
+html[data-theme="mint"]{--tbg:#cfe7d8;--tpaper:#f1f9f3;--tink:#173d2a;--tsub:#4c7a63}
+html[data-theme="sky"]{--tbg:#cfdff0;--tpaper:#f3f8fd;--tink:#1d3557;--tsub:#54708c}
+html[data-theme="rose"]{--tbg:#eed2d6;--tpaper:#fdf3f4;--tink:#55262c;--tsub:#96666c}
+html[data-theme="lav"]{--tbg:#d8d0ee;--tpaper:#f7f5fd;--tink:#372b52;--tsub:#6f6391}
+html[data-theme="peach"]{--tbg:#f2d7bf;--tpaper:#fdf5ea;--tink:#54331d;--tsub:#97714f}
+html[data-theme="night"]{--tbg:#101114;--tpaper:#22242a;--tink:#e9e3d3;--tsub:#a49e8f}
+html[data-theme="night"] .card,html[data-theme="night"] .fcfront,html[data-theme="night"] .fcback,html[data-theme="night"] .q,html[data-theme="night"] .stats,html[data-theme="night"] .vitem,html[data-theme="night"] .qo{color:#1c1917}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.75;padding:0 0 120px;max-width:760px;margin:0 auto;box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18)}
+header{padding:22px 18px 14px;background:linear-gradient(135deg,#1e3a5f,#0f766e);color:#fff}
+header h1{font-size:21px;line-height:1.4;margin-bottom:8px}
+header .meta{font-size:12.5px;opacity:.85}
+.stats{display:flex;gap:8px;padding:12px 14px;flex-wrap:wrap;background:#fff;
+border-bottom:1px solid #e7e5e4;position:sticky;top:0;z-index:5}
+.chip{font-size:12.5px;padding:4px 10px;border-radius:20px;border:1.5px solid;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d;border-color:#16a34a;background:#f0fdf4}
+.chip-cet6{color:#1d4ed8;border-color:#2563eb;background:#eff6ff}
+.chip-ielts{color:#c2410c;border-color:#ea580c;background:#fff7ed}
+.chip-toefl{color:#7e22ce;border-color:#9333ea;background:#faf5ff}
+#doc.hide-cet4 .lv-cet4,#doc.hide-cet6 .lv-cet6,#doc.hide-ielts .lv-ielts,#doc.hide-toefl .lv-toefl
+{background:none!important;border-bottom:none!important;color:inherit!important}
+article{padding:6px 18px}
+.intro{font-size:14px;color:#57534e;background:#f5f5f4;border-left:3px solid #0f766e;
+padding:10px 12px;margin:14px 0;border-radius:0 8px 8px 0}
+p.para{margin:13px 0;font-size:16.5px}
+.speaker{font-weight:700;color:#0f766e;font-size:14px;margin-right:6px}
+.w{cursor:pointer;border-radius:3px;padding:0 1px}
+.w:active{background:#fde68a!important}
+.lv-cet4{background:rgba(22,163,74,.13);border-bottom:2px solid #16a34a}
+.lv-cet6{background:rgba(37,99,235,.12);border-bottom:2px solid #2563eb}
+.lv-ielts{background:rgba(234,88,12,.13);border-bottom:2px solid #ea580c}
+.lv-toefl{background:rgba(147,51,234,.12);border-bottom:2px solid #9333ea}
+h2.sec{font-size:17px;margin:30px 0 6px;padding-top:18px;border-top:1px solid #e7e5e4}
+.sec-sub{font-size:12.5px;color:#78716c;margin-bottom:10px}
+.vgroup{margin-bottom:14px}
+.vgroup>h3{font-size:14px;margin:10px 0 6px;display:flex;align-items:center;gap:8px}
+.vgroup>h3 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.vitem{display:flex;gap:10px;align-items:baseline;padding:8px 10px;background:#fff;
+border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px;cursor:pointer}
+.vitem .vw{font-weight:700;font-size:15px;min-width:110px;color:#1c1917}
+.vitem .vp{font-size:12px;color:#a8a29e;min-width:90px}
+.vitem .vt{font-size:13px;color:#57534e;flex:1}
+#sheet{position:fixed;top:0;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;
+padding:18px;opacity:0;pointer-events:none;transition:opacity .2s ease}
+#sheet.open{opacity:1;pointer-events:auto}
+#backdrop{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.35);z-index:40;display:none}
+#backdrop.open{display:block}
+.card{background:#fff;border-radius:18px;padding:24px 20px 28px;max-height:78vh;overflow:auto;
+width:100%;max-width:520px;box-shadow:0 12px 40px rgba(0,0,0,.25);
+overflow-wrap:break-word;word-break:break-word}
+@media (max-width:640px){
+  #sheet{padding:12px;align-items:center}
+  .card{max-width:none;width:calc(100vw - 24px);max-height:86vh;padding:22px 18px 26px;border-radius:16px}
+  .card .cw{font-size:28px}
+  .card .cp{font-size:15px}
+  .csec{font-size:16px;line-height:1.8}
+  .clab{font-size:13px;padding:2px 10px}
+  .card .spk{font-size:17px;padding:10px 20px}
+  .card .cpy{font-size:16px;padding:12px 22px}
+  .card .x{font-size:30px;padding:8px 12px}
+}
+.card .cw{font-size:27px;font-weight:800;line-height:1.3}
+.card .cp{color:#78716c;font-size:14px;margin:4px 0 10px}
+.csec{margin-top:10px;font-size:15px;line-height:1.75}
+.clab{display:inline-block;font-size:12px;color:#fff;background:#a8a29e;border-radius:8px;
+padding:1px 9px;margin-right:8px;vertical-align:2px}
+.cen{margin-top:3px;color:#44403c}
+.cen.ex{color:#78716c;font-style:italic}
+.card .ct{font-size:17px;line-height:2;white-space:pre-line}
+.card .tags{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.card .tag{font-size:13px;padding:4px 12px;border-radius:12px;color:#fff}
+.card .note{font-size:13px;color:#a8a29e;margin-top:8px}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card .x{font-size:26px;color:#a8a29e;cursor:pointer;padding:10px 14px}
+.card .spk{font-size:16px;color:#0f766e;border:1.5px solid #0f766e;border-radius:10px;
+padding:9px 18px;cursor:pointer;background:#fff}
+.card .spk:active{background:#f0fdfa}
+.card .cpy{display:inline-block;margin-top:12px;font-size:15px;color:#fff;background:#e60012;
+border:0;border-radius:10px;padding:10px 20px;cursor:pointer}
+.card .cpy:active{opacity:.85}
+.review{margin:26px 0 10px}
+.fcwrap{max-width:520px;margin:0 auto}
+.fccard{perspective:800px;cursor:pointer}
+.fcinner{position:relative;height:250px;transform-style:preserve-3d;transition:transform .35s}
+.fccard.flipped .fcinner{transform:rotateY(180deg)}
+.fcfront,.fcback{position:absolute;inset:0;backface-visibility:hidden;
+-webkit-backface-visibility:hidden;background:#fff;border:1.5px solid #e7e5e4;
+border-radius:16px;display:flex;flex-direction:column;align-items:center;
+justify-content:center;gap:6px;padding:20px;text-align:center}
+.fcback{transform:rotateY(180deg);background:#f0fdfa}
+.fcw{font-size:30px;font-weight:800;line-height:1.3}
+.fcp{color:#78716c;font-size:15px}
+.fct{font-size:18px;line-height:1.8}
+.fcback .spk{margin-top:8px}
+.fcctl{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.fcctl button{font-size:15px;border-radius:12px;padding:10px 22px;cursor:pointer;border:1.5px solid}
+#fcNo{color:#b91c1c;border-color:#fca5a5;background:#fef2f2}
+#fcYes{color:#15803d;border-color:#86efac;background:#f0fdf4}
+.fcctl button:active{opacity:.7}
+.fcprog{font-size:13px;color:#78716c}
+.fcpp{color:#78716c;font-size:13px}
+.fccn{font-size:12px;color:#0f766e;background:#fff;border:1px solid #99f6e4;border-radius:8px;padding:3px 10px;line-height:1.55;display:none}
+.fcex{font-size:13.5px;font-style:italic;color:#44403c;line-height:1.7;padding:0 8px}
+.fcexzh{font-size:13px;color:#78716c}
+.fcuse{font-size:13px;color:#0f766e;margin-top:4px;line-height:1.6}
+.fcinner.t2{height:520px}
+.fcinner.t3{height:640px}
+.fcfront.tall,.fcback.tall{justify-content:flex-start;overflow-y:auto;padding-top:16px}
+.fcfront.tall{padding-top:42px}
+.fcgloss{color:#57534e;font-size:16px;margin-top:2px}
+.fcscenes{width:100%;text-align:left;margin-top:10px}
+.fcsc-t{font-size:12.5px;font-weight:700;color:#b91c1c;margin-bottom:2px;text-align:center;line-height:1.6}
+.fcsc1{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:8px 10px;margin:6px 0;font-size:13px;line-height:1.65;text-align:left}
+.fcsc1 .sqq{display:block;margin-top:2px;font-style:italic;color:#44403c}
+.fcsc1 .stw{display:block;margin-top:4px;color:#b91c1c;font-size:12.5px;font-weight:700}
+.fcscb{width:100%;margin-top:10px}
+.fcscb .fcsc1{background:#fff;border-color:#a7f3d0}
+.fcscb .fcsc1 .sex{font-weight:600}
+.fcscb .fcsc1 .sezh{display:block;color:#78716c;font-size:12.5px}
+.fcnote{font-size:12.5px;color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:6px 10px;margin-top:8px;line-height:1.6;text-align:left;width:100%}
+.fcsc1 .stag{display:inline-block;background:#ffedd5;color:#9a3412;font-size:11px;font-weight:700;border-radius:20px;padding:1px 9px;margin-bottom:4px}
+.fcfoot{margin-top:12px;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:10px 8px;font-size:15px;color:#7c4a10;text-align:center;line-height:1.7}
+.fcw.small{font-size:21px}
+.fcfoot b{color:#b91c1c}
+.fcpat{width:100%;margin-top:10px;text-align:left}
+.fcpat1{font-size:13px;line-height:1.7;margin:3px 0}
+.fcpat1 b{color:#047857}
+.fctrig{font-size:13px;color:#7c2d12;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:8px 11px;margin-top:10px;line-height:1.7;text-align:left;width:100%}
+.fctrig b{color:#c2410c}
+/* quiz + translation */
+.quiz{margin:14px 0}
+.q{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.qstem{font-size:15px;margin-bottom:10px;line-height:1.9}
+.qn{color:#c0392b;font-weight:800;margin-right:6px}
+.qopts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.qo{font-size:14px;padding:9px 10px;border-radius:10px;border:1.5px solid #e7e5e4;background:#fafaf9;cursor:pointer;font-family:inherit}
+.qo.ok{background:#f0fdf4;border-color:#16a34a;color:#15803d;font-weight:700}
+.qo.bad{background:#fef2f2;border-color:#dc2626;color:#b91c1c}
+.qo:active{opacity:.75}
+.qexp{margin-top:10px;font-size:13.5px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.8}
+.qfull{color:#78716c;font-size:12.5px;font-style:italic}
+.qfullzh{color:#0f766e;font-size:12.5px}
+.qscore{font-size:14px;font-weight:700;color:#0f766e;margin:8px 2px}
+.trans{margin:14px 0}
+.titem{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.tzh{font-size:15px;margin-bottom:10px;line-height:1.8}
+.tin{width:100%;font-size:14px;border:1.5px solid #e7e5e4;border-radius:8px;padding:8px 10px;font-family:inherit;resize:vertical;box-sizing:border-box}
+.tshow{margin-top:8px;font-size:13.5px;color:#0f766e;background:#f0fdfa;border:1.5px solid #0f766e;border-radius:20px;padding:6px 20px;cursor:pointer;font-family:inherit}
+.tans{margin-top:10px;font-size:14px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.9}
+.fcdone{text-align:center;padding:26px 10px;font-size:17px}
+.fcdone button{display:block;margin:14px auto 0;font-size:15px;color:#0f766e;
+background:#fff;border:1.5px solid #0f766e;border-radius:12px;padding:10px 26px;cursor:pointer}
+.pwrap{margin:0}
+.trow{text-align:right;margin:-4px 0 8px}
+.trbtn{font-size:12.5px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;
+border-radius:12px;padding:3px 12px;cursor:pointer}
+.trbtn:active{background:#ccfbf1}
+.trtext{font-size:14.5px;color:#44403c;background:#f0fdfa;border-radius:10px;
+padding:12px 14px;margin:0 0 12px;line-height:1.9}
+.trtext[hidden]{display:none}
+.chip-spk{color:#0f766e;border-color:#0f766e;background:#f0fdfa}
+.chip-voice{color:#7c3aed;border-color:#7c3aed;background:#f5f3ff}
+.zh-toggle{display:inline-block;margin:8px 0 0;font-size:12px;color:#a8a29e;background:transparent;border:1px solid #e7e5e4;border-radius:999px;padding:2px 12px;cursor:pointer}
+.zh-toggle.on{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.zhwrap .zh{margin-top:6px}
+.speedbar{display:flex;align-items:center;gap:10px;margin:10px 0 4px;flex-wrap:wrap}
+.speed-btn{font-size:13px;color:#0f766e;background:#f0fdfa;border:1px solid #0f766e;border-radius:999px;padding:4px 14px;cursor:pointer}
+.speed-btn.running{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.speed-res{font-size:12.5px;color:#a8a29e}
+.fcmode{font-size:12px;color:#7c3aed;background:#f5f3ff;border:1px solid #7c3aed;border-radius:999px;padding:2px 12px;cursor:pointer;margin-left:6px;vertical-align:1px}
+footer{padding:20px 18px;font-size:12px;color:#a8a29e;text-align:center}
+.prow{display:flex;gap:10px;margin:13px 0}
+.prow .para{margin:0;font-size:15.5px}
+.pencol{flex:1.15;min-width:0}
+.pzhcol{flex:1;min-width:0;font-size:13.5px;line-height:1.8;color:#44403c;border-left:1px solid #e7e5e4;padding-left:10px}
+.kvlist{margin-bottom:6px}
+.kvitem{padding:9px 10px;background:#fff;border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px}
+.kvrow{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.kvw{font-weight:700;font-size:15.5px}
+.kvp{font-size:12.5px;color:#a8a29e}
+.kvpos{font-size:12px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;border-radius:10px;padding:1px 8px}
+.kvzh{font-size:13.5px;color:#44403c;flex:1}
+.kvex{font-size:13px;color:#78716c;margin-top:3px;line-height:1.6}
+/* ---- TED-notes (PDF) style overrides ---- */
+html{background:var(--tbg)}
+body{font-family:Georgia,'Times New Roman','Songti SC','SimSun','Noto Serif SC',serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.7;padding:18px 18px 120px;max-width:760px;margin:0 auto;
+box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18);font-size:11pt}
+.doc-head{border-bottom:3px double #c0392b;padding-bottom:14px;margin-bottom:18px;background:none;color:var(--tink)}
+.doc-brand{color:#eb0028;font-weight:900;font-size:24pt;letter-spacing:4px;line-height:1.2}
+.doc-head h1{font-size:16pt;margin:8px 0 4px}
+.doc-head .meta{font-size:9.5pt;color:var(--tsub);margin-top:4px}
+.stats{display:flex;gap:14px;padding:10px 0;flex-wrap:wrap;border-bottom:1px solid #e8e2da;position:static;background:transparent}
+.chip{font-size:10pt;padding:0;border:0;background:none;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d}
+.chip-cet6{color:#1d4ed8}
+.chip-ielts{color:#c2410c}
+.chip-toefl{color:#7e22ce}
+.chip-spk{color:#0f766e}
+article{padding:6px 0}
+.intro{font-size:10.5pt;color:var(--tsub);line-height:1.8;text-align:justify;margin:6px 0 14px;background:none;border:0;padding:0;border-radius:0}
+.para{break-inside:avoid;padding-top:8px;margin-bottom:16px}
+.pnum{font-size:8pt;color:#c9bfae;letter-spacing:3px;margin-bottom:4px}
+.cols{display:table;width:100%;border-collapse:collapse}
+.text{display:table-cell;width:72%;vertical-align:top;padding-right:16px}
+.notes{display:table-cell;vertical-align:top;border-left:1px solid #e8e2da;padding-left:12px;font-size:9.5pt;line-height:1.65}
+.ni{margin-bottom:5px;break-inside:avoid}
+.nw{font-weight:700;color:var(--tink)}
+.phon{color:#5a7d9a;font-size:8.5pt}
+.pos{color:#8a6d3b;font-style:italic;font-size:8.5pt}
+.ex{display:block;font-size:8.5pt;color:var(--tsub);font-style:italic;margin-top:2px;line-height:1.5}
+.use{display:block;font-size:8.5pt;color:#0f766e;margin-top:2px;line-height:1.5}
+.en{font-size:11pt;line-height:1.8;text-align:justify;margin:0 0 6px}
+.zh{font-size:10pt;line-height:1.8;color:var(--tsub);margin:0;text-align:justify}
+.speaker{font-size:10.5pt}
+.vw{font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:#c0392b}
+h2.sec{font-size:13pt;border-left:4px solid #c0392b;padding-left:10px;margin:30px 0 10px;border-top:0;padding-top:0}
+.sec-sub{font-size:9.5pt;color:var(--tsub);margin-bottom:10px}
+.vocab-all{columns:2;column-gap:20px;font-size:9.5pt;line-height:1.7}
+footer{padding:20px 0;font-size:9pt;color:var(--tsub);text-align:center}
+
+.artsec{border-top:3px double #c0392b;padding-top:14px;margin:22px 0}
+.artsec>h2{font-size:15pt;margin:0 0 4px}
+.artsec .ameta{font-size:9.5pt;color:#777;padding-bottom:10px}
+.artsec .abody{padding:0}
+.art-head{display:flex;align-items:flex-start;gap:16px}
+.art-text{flex:1;min-width:0}
+.art-img{width:180px;max-width:32%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;flex:none}
+.idx{margin:6px 0 18px}
+.idx a{display:block;padding:7px 0;color:#1a1a1a;text-decoration:none;
+font-size:11pt;border-bottom:1px solid #f0ede8}
+.idx a:last-child{border-bottom:none}
+.idx a small{display:block;color:#999;font-size:9.5pt;margin-top:2px}
+.idx a .n{color:#c0392b;font-weight:700;margin-right:6px}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+</style></head>
+<body>
+<header class="doc-head"><div class="doc-brand">每日英语精读</div><h1>2026-12-31 · 1 篇热点新闻</h1><div class="meta">共 223 词 ｜ 点击任意单词查词发音 ｜ 正文左英文右中文，右侧为本段重点词汇</div></header>
+<div class="stats"><span class="chip chip-cet4 off" data-lv="cet4">四级<small>35</small></span><span class="chip chip-cet6 off" data-lv="cet6">六级<small>1</small></span><span class="chip chip-ielts off" data-lv="ielts">雅思<small>28</small></span><span class="chip chip-toefl off" data-lv="toefl">托福<small>6</small></span><span class="chip chip-spk" id="autospk">🔊 点词发音：开</span><span class="chip chip-voice" id="voiceMode">🎙 语音：本机</span>
+<span style="font-size:9.5pt;color:#999;align-self:center">点按级别显示该级别标色（默认关闭）</span></div>
+<article id="doc" class="hide-cet4 hide-cet6 hide-ielts hide-toefl">
+<div class="idx"><a href="#art0"><span class="n">1</span>Why people stutter<small>News in Levels · Level 3 · 223 词</small></a></div><section class="artsec" id="art0"><div class="art-head"><div class="art-text"><h2>1. Why people stutter</h2><div class="ameta">News in Levels · Level 3 · 2026-12-29 · <a href="https://www.newsinlevels.com/products/why-people-stutter-level-3/" style="color:#0f766e">原文链接</a></div></div><img class="art-img" src="data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD//gAfQ29tcHJlc3NlZCBieSBqcGVnLXJlY29tcHJlc3P/2wBDAAcFBQYFBAcGBgYIBwcICxILCwoKCxYPEA0SGhYbGhkWGRgcICgiHB4mHhgZIzAkJiorLS4tGyIyNTEsNSgsLSz/2wBDAQcICAsJCxULCxUsHRkdLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCwsLCz/wAARCAC0AWgDASIAAhEBAxEB/8QAHAAAAQUBAQEAAAAAAAAAAAAABgACAwQFBwEI/8QAURAAAgEDAQUEBQYJCQUHBQAAAQIDAAQRBQYSITFBE1FhcQcUIoGRIzJSobHRFRYkQmJyk7LBFzNERVWCg5LhJTRTY/AmNTZDc6LxRlSjwtL/xAAbAQACAwEBAQAAAAAAAAAAAAABAgADBAUGB//EADIRAAICAQQABAMHBAMBAAAAAAABAhEDBBIhMQUTQVEUImEGQlJxkaHBMoHR4RUW8PH/2gAMAwEAAhEDEQA/ACsnA99TykdjVNpVIwM58qbqEzpp0zR/OAqwrsluLhUwo9pz0FZt1vgBp3VN44XeOBVzSLX5EO3F24kmpfVYJNVc3argRjs94ZHDO9jx5UyVCmNZv6td5LZU88dKJYZMpkGg+PULDULmR9Jk3owSHBUgEjqPCtGzjvooi5mKcchW4g0e+QWbV6+bWUfomheJ8qK0zfmfctzhJCfaOeB8qzNXRbDUhEpysiBxx5UKDZOpzVG8+cvnUkE28cUy74486hAj2i47K258U+ygNnC5zR7ro3tk4P7n2Vzq/YohxQIwi0HZ4X/Z39yR2YOY48fO8TRrFmNcFcjw6VlbJvHPs/aOiyAbuDvd9bTKd0gD2qzz5fJqxTcFwDW1m0r6FHa7kC3EdwSrKSQwx1rN0LaGfV9Y9UjtYxCclZgzYYDoKyNqReJdXc+rRXCRwZ9WeKUIjqeBGMHj31S2S1OCy2itxLKyxyru26rJvrGW6N3GqrfR6nFo8GTTOe25UdHGoSQ3E0MljMscIz2ikMG8utXzZLdoGmXeGOCkcKrygxSGTtECheJJ4Y76WjarNfwu8ls8UacFYnKyDvBo89HFcIxi5pdGTe7JZuGktnWNW/NxwBoa1q3ls7aWOZCrAdetdNaVQPa4A0FekB4vwWkisN8ZGOpFaISfRy8lN2jI0dw1smPoitf0jKX07QlHM3a/uGhrZ+UtAAegFE3pEI9Q0LOcetDl+oasXZW+hsewuo3cgIeBGI3so4YKPHFcx24s49OlvbSOdJ+zIDOnLPWup6jtLBHo0lpp0sgllUqWWDsyDjw+2uO6+pj02dDne3gCT50wnB1rZO+hs9krdmt0eVIVAYnPEjhUHaPPJJJKoYtxzVTZ+5jsdP0+fcEw7Jd+NlJB4UQ6xLo0tqJ7ITwzMP5sL7P+lVmhnH9POdYkP/Pf7aM4G4CgnSzvakT3yufroxgOBTopfZoplyFHEk4HnRHdaJBcaKbN1yjr7R7m7/jQrHqB0+5ilS2Ny6e0IwcE+Pjij61u0vLNZEXG8AStYtRK3tR0cGJxW+S7OE6jDJo2rTWNwvtIfZP0hVC4u3jYbnDqvca6nt9sqmrWBvLZcXUHEY5sO6uZWQt59+1vAY3HUjkf4UkZcWSUadFMzyzLlSRkYqBYZXkw2QR31tTaY1tGXXig45HTx8RUUskVzbFMqkyjg3fVifqimS9GZyrGrMGcBufgaY1wI5UeM7pUgg+PQ1SuGIYnjnrTFcuv/XOraKj6G2c1JtV0G0vVLAyp7QHHBHA1sI7Zwd8+YoB9Fd+02z0sGc9jJw94/wBKP42JPE5z4Vpi7RRJUYO2V12VhFCDxYlj7v8AU1zK9T8qtvE5o12xuTPqfYqeCAJ/E0KajHi9tR3Vnj805S/saJcQjH+5o6aOLVrx1macvBq00FWlRobQHc9GV3+kuPiwoB0ofIjzo72rO56Mn/SKD/3UD6WPkV86Ij7NPHClTulKlHDlbt7nVmt4bpVCgDsxHvEnzq/fabcvaMqTrxHEFazNmrGJrJpzKVlcZLg8WJrev2eO3dY51JHDeA44qckByDai5sJhDDpk96gABlgx9hrRuLr8Jaf2kkU9sfnAEYkX4VisJPXpTFgMp5IOFDe0W1F/Zu1usnZgnAIGDw50XJJWwKLbDCC1tYNLuuwSVnkwD9PdzxAx1q4sttFZdmXPbooxG7gMFPInPGuOXO1d/ZKhM8kivzUuR8Kfbazd6s0Rt965liI7AuTvRcckEAHeHA8D59KqeWuaLoYHOW1Pk69BZJJDLdOSCihlXPPz8KFbi6mvNWlmmdXx7K7nzQo5Yq1s9tTBqFxLZ38zQ3UTFSsbYTA4H2hwIzW2dl9Af5YCQSZ3/ZnOCauUk+UUyg4umZFswDDjT7uRcDj1q1qGnW9uYvVXYls7y53se+qEtnI+Mlhx7qgqCvVsNsjAfBK5xqjAK3Guh6xv/iZEEG82E4Vzq9s7qYEdi3uFAZh+usLpOzVjcW9usiS7kYUvuAZHPNTQ7QrqGmiaxMQuiu92cjHC4ODkjpzrI2KvR+C20fU4mGCRGXXKlT0opWzt4YlSERIiDAQDC48qx5YZG3tdGqMobUmuRlxaW2u6W0U6pLHKmMjiD4iuWarsvqum+sWkAaeESCVCi+0SORzXWUMVmvshYxjARcYFQQywzNJIzc+mKjVL6m3R62emb28r2BjRrLV9bW2i1EultCAZM4BkPdw6UVPqENvqMOmJA+WXIKgboAq1YyxFCFKjpxqlqWmi5v7O6jdBLbOSDvEZBGCKZIz6nUPPK2qXsTwXQupJ4jDIixEAM64DZ6igjb5UDlFYndjJIzyotvbiDSLaSdYyzOd7cTJLtXP9WF9qzzSzR7jScMZ5CroIxSK+zy/JDyFFHpDx6roOeXrI/cNYui6fJbxKrcxW36Qwps9D3s7q3GTj/wBM1YuxH0eX+kQafEdR7aWBQgZcurhuHLIrj+0U3bWlw/H25AePnRlq2q9vEtvHGUh5bu9QXr7q9juRo3zwOXOmYnqdQ0HVlsdCtYfVt4mJcM3EDhUN7dSpBIwfG/xIzWbb7QCPQ4LM2aNuKPb3sHlVW41YzRFRDgcTwPGqzU0C+it+VoSfzmP10Z2oaZ0jjUu7HCqoySaDdEtp2dJBE2OOPZPfR7s1qEuj35ne1395d0MVJK+VFulaKkk5Uxa1sr6xrdjp1xNIj+rNPIYyQR7YGARyNT6R6O7yGIvca7qlpLk7i290WwvTOcjNFtzex6i0FzHAyPu8WYd/TNXLaYbo765rnK3ydqSjKEY10v8AYMXGzO0VvAwttq7iVcfNurZH+sYNA19sPrs+omRntZZScl41ZPfXaCGlU91VuxEFu2F3yMnHeaO9ropeOL7AIbEGDRJJY9QeS9hGSvZbkbd4Bz5jPWub3Pqt9mW0YRydVHAE+XQ13YxS2OlO940RnkT2zHwDOe4GuCbR6DdaHfu4BMTMcSLyPXjTY+XTYuWNRTSM6dN/JYYbkwqqoKvirCXaycJRhuW93140REoIOQTWlNrhmRpPlHVvRJbvHot5MV9mWYBfcOP210cEIhdjwUZNcv2Wj2ig2ctfwdDJ2DgsCMcck99bedsZI2ja3kZWGCPYHCistKqYHht3aMq7n9a1eSVuIyW+J+6s3UiG1O3A7q249mNaeZpGsmTeOcbw4VI2x+qSXCyNbZK9d4UcSqPIMrTlwVdPiPZk1oKmBV602e1KBMG3H+YVbGh3hHGEA/rCriozdtDuejmNfpPGProL00fJJRp6QkMGxFvCwwwmjBHxoM0wfJJ5VBPU08cKVOIpUpYG0ey8lszer6hJAp/NXl9dOl0O4cEPq8uDzGBV6XSo5OefjVOTQoSSTn40aFGLplvbZK3ADnm29xP11yzbmGSHVhcF+2hMjRjB5Ef/ADXSPUNJ7Tc9agL8sdoKC/SDa6elrHFb3COzsWZEO9ggYycUkqotjFrtAM0Sy4SYEluCcKmspBpHbvFNLb30e6UQIHVlPXP5p59DwNQWI34RvNkxNnjTrt2uLeQlt2YN84cyO6qGr4NGHJ5Ut67JdAa8g1RLuycJPE2+CcHn4dR4UXrtRtTGxK6mitz7P1dN37KDdJT1eZY2DPnipU8R34+6jGCKOUIBcKwPRhxqOTj0BpZHZah9Je0VmPyu3tJ0+kF3K3bP0oSSQFpdJAdcAgvj38uIrIj2eiu03BCmDz4CrEezXZqLeNd5VyefKl+IoPw9hzc7Rm22UTVxaiQkKey3sDie+hg+lKQEg6Kh/wAX/StGWIN6PWgIw0ZCsO45oGW0Bc8K1xe5WjFJbXTCf+VRh/Ug90v+lOHpVJ56If2w+6hr1AHoKeunr3CmoWwmHpSDc9EP7UfdTh6T0/sRv2o+6sCPTVP5oqZdMX6NSg2bg9Jyf2K4/wAUfdTh6Tojz0aT9oPurEGlr9EU4aWv0RUolmz/ACmQEYOiyEf+ov3U2X0lWkcRdtCcgfpr91ZQ0tfoiotQ0xRYSeyOVSiWb9v6QrWcLu6Iw3v0l4fVWztTtFDoOmWtzLYC7ErboTIG7wz1FAlnahIouHQUU+kCISaHp6n/AIg/dqEsxz6TLUctnh/nX7qjPpOtz/8ATw/zr91YXqClOQqP8HDuFGgWEH8p0fTQFH+IPupp9JgPLQ0H+IPurDGmrnkKkGmL3ChQUzXX0lSfm6LGP8T/AEpx9I9wykLpMSnHPtOX1VkrpY7qkGmDuoUMmFmi7Rw63EsRTsbiNfaTp5g91aqBo5aFdAj9WmMQjBeQ53wOOByFFkZZgN4YrmZI1KjsQknG0zTjb5OqGqalHpduJ5FZ031TCjPPh8KT3Swr7TCo1mNwRug7veaDZEueSOJG1Ne3nGAMhExgKKy9b0OK/sZIHUFSMYxRJDgezjFNmg3gw76KXArk7Pm7aLZy50e6cbuY88CKn2M0+31HWI11K67GyQjfUDLP+iO7zrtGsaFZ3ETm7hDoBkk91cy1DZ61jmkuLC3KIOS7xPvp/iYxVTLdJ4Xl1c28XS7DRNqrcyrp+hlNPhhBSJHj/nMHiePLjnhT5tc2ihOGuVGeRES4Nc3geeK9jNyH7FZAZH6qDwznvzxo5tdVSew7JzvtC26T/HyPOp50ou+0UZNPGLcH2iSXaPaMf03H+Gv3VDZ7S7RS6ukEl+xQqSRuKP4VbheKUKrAAnl417a2ijXQcfmGtkZKStGJxqVM0fwhq7D/AH2Qe4VJHd6h+ffTMfOpWjCimqnM04WkUPSSx/FOyDHJadCT7jQhpo9hPKiz0mHGz+mp3zD92hXTR7CeVN6GT7xpEcKVenlSoFp0q9vobGAyTNjuUc28qBta1+6vCwEnZxcgin7e+p9S1E6jqlyqYKQuYwWPDh3VjX9syjLqQGGQazZMjbpHodJ4ftipzXLMa4vCj/KgY6HFULuSOLfuSAUK9BS1F8F4n59/fWUZXmt3gZudLttWV6nJ3BlOYswbsBuAneIqOHfaQM5xkYOetW4otxS5x7PBhn7KqZ7WfCkjjhR4ZqxHGkmjQiKowXOCpyprTsbuee7VGYbw5Hlmm22jiWVXlZkVkyp5AGtXTbSNnjQoHbvzgr4eI61VJothFoNtElAt1VgvEce/3mtizhLb82DjkoHWq2gaOGsC+M+Aq9qmoDSbDdhhaSYjCgDr/AVRts0qVcGZdzdla3du5AMy7271GDQlvYlNbmyekXes6deajcqBdXBIBOcjwOaxLqGW1vZIZkaORDgqw4it2n4jtMGpXzbiZWqZDVRGzVmOtJkLsVWUFVYjVlDQGJwK9wKYDXu9UISAVFfgeoSeVO38ChrafaCTTreLs1V1Z911PdjpUBZqwfNj8hRHt2f9jaf+v/8ArXMX2lkt7y0ZGWW1uCAoK4ZfCukbcvvaLp5/TH7tBcjXwCYPsUgajDewKfEryk7ilsc8DNM3StiomTiasomelV4+fdW9Bok0m6IpreRmGQqycarlJR7ZbCEp/wBKsoLHT+zFXJdOuYI+0eMFQcEqwOPOq9RNPoLi4umMjZoJVlTgy1bl1ydk3VjVT35qm/KoSKqljjLsuhklFcD2mmlk33kJNbuk3gYdnIMMOvQ1hKMmtbSFDXDgjI3aEsEK4RI553yzeD/KjpVxCHXxoWsNbS4nltpjuyxOVUn84A1sre9grF/mqpY+VY38rpm1JyqjJ2wvxFAlhGfbl9qQ9y9B76Ewh3cHiB0qzeXMmoX0t1JzkOQO4dBXkYrjZcm+Vn0zw/SrSadY/Xt/mD2q7PyXhZhctHvcSmMg91ZLX2oaM+LiBZIgvZl1GQR0z3UdbgPA1XuLG2kRhIvPmQcVbj1LjxLlGXWeFYdV864l7gta7RqRuKN0K2VOeX/Qo70/5TVQ3fFmgGey0WG73kWdWR8lUwFai7Q9esrnVRvOIWdN0BuAz3ZrsYMsHx0eN1ng2qwfM1aXt/gJpVwtNRfZqzMnsVGicBWw4rQP+lE407S0/wCYx/8AbQ3pw9lPKiD0pN7OlL4ufqFYOnDgvlVnoYvvGiR7NKnMOFKlLiSwMUO0WqWkwyGmfdPcc1LqxRomRAQBxx05CqWrxNYbbXK72e1xICeuRV24USKGP5w/6+2sUu2e30j3Y4S+gE63CRGJOqnn4VhA4fI68aLtXg37d1I6UIMd1lz5VZj6o4/imPZlUl6jEk3b5o5chJeOe7xqS3txHeRtyDHqMiiXZ/R7bXdLu7aQpHPCRNFIRxHQjy4Ch+5glt7wxwnfKEhwnHBHXyov6HHrmmdM0+ws59G7a4QS8goZyo4nnw4k1atNFiRHe3B3jww3HA7qxtkVhudPZbhO0fOOBwR5UXQuYbtSsbrEAFJbhjA51h9TocVwa+iyNbwiN1wBz8DV277B4zvqDkVUilXBZahmkeRwq8RVq4VFVW7JbK6i01EREbcyTuoOJoF2n1C4v9ZZ7i29XZRuhSOOPPrRHf3c2nyieOA3MiKSsW8F3j4k9KCL28mv7xrq4dmlk4tnp4e6tGnXJl1XEeB8bVbiaqEdW4zW05xoRmrKNVKI1ZRqlBLAavc1GDXuahBxb2TQDticwr4PR2TwNAm14zCf1xQZDFmObbS8dJF+2uzban/Yenfrj92uLuc2eneEi/bXZNuGxoOnk8t4fu1XjIgPllCw5zQ7fajMswEVw6YUg7jkfZV281aOCxnj3N6eT2UP0R1NP2YtNnbnS7mTVplS5DHG8+6QuOBHeaqz51ji3KLaKpx8x+XF8mxo8rS2MBJOSo4mt+7u7XQLi1mt7k3N0hDyKi+zu9RmhrS2UWqBCSgGFPeKIL6K2u0tLewB7dG32kKgru8sUupb2qjqaBK3YU3bx3lmmsaQvaNjiA3Bx1BHfVO/slexW/iQR5+eoPDzFW9mIhbrcQIg7HOcDq3U+dQazqapaT2TJukuNw94zyqiDppo15VuTj7GG9RY405jTc1uOciWMVraN/vEh/R/jWXGOFUtd1dtL0mWOJt2e6HZqe5fzj/D31Jy2xbY+l08tTmjij2zL0+WS/24+SYerxtI0h6FScAe8kYoy1SfsNAUvntZcwoe8fnH4YHvoX2KsZILY3ckZD3fyiZ6RLkJ8TvHyArc2lk/2hFab3C0iCsP0z7TfaB7q4+eTjBt9s9hpccNTr4xgvkh/H+WZCg4A608ypGvE8+VRk4HiazbqYtOQDwUYrlKNnt6s1O3DHhVaSYyMR0qsJCYg4PEV5HLvNTbaHSHm1geMq8atnwqv+A4N/KOM91WxJ3UySbs1JUZamUpLpiNBPo98zWQs7iQtLGMIx/OHd5itiJMqtcke91GzuO1MrBc8COQrqezV62q6FbXbjDsCGx1IOM/VXb0uSTW2XJ4Dxvw+OF+fj6b6+oLelN/yvS07lc/ZWRp3TyrQ9KT/wC19NXuiY/+4Vn6b08q6PoeNX9RqN82lSblSpS4dtlaNZ63Y3HISIV+B/1qdR2toCDxFBV5rs2pbUXMTXM80EQHZpI5YKwxvEd2aLtPl+RxzBFZciqR63wue/Tr6Mz9TjDbxA4HjQHep2c7D6LV0G/4x8uWRQNrcZivW4fOGRQxvkHi0LxqQ/S9Yn0yST1Vd+WaMoBjPjn6qVlpwutQSPtCzg70jg9T0qPS9PubydvU4RNPu4AYkKPfW/pGwm2qTb0ENpGx5mSVTVri2uDzTdSTkFehafHaMvZcuvjRBd3KwQFiuRjjQtbybUbOg/hvQnnthzubEdpu+airV3rlne6c8tpcJMuOO6eKnuI5isLxzh2a1ljPomXayOAqksEiq3LA51pxa7aTJvRTAMehODQbFo13NpMWqpJHdQsPa7NsmPjyI8OtZ92vCtccFxuzJLU1KqDe8ia+cMj9oiAySEcgAOAz54oUuFxcNwxRjs1/4Efw36Ebkr6w3HrWnFBQRlzZN7s8TlVmM1V31VM5r2K6DE7q5A4GrHJRVspSb4RqRmp0asz1xI/n+z5mpBqMQGd4edJ5sH6jbJexqhuFPB4VlDVYPpipBqkOMh1+NTzI+5NkvY0elA+14+Qb9YUTpqsLtgNQptZKr27sD1FTfF8JkcZJW0YXOwsfCUfbXY9u/wDw7YfrD92uOJx020P/ADR9tdi28cJs5YZ+kP3aEAI5JqDflC92DVdYxc8E3UZASS5xkeFWNSYGZAvFsnIHQUR7JzaBBABqMYeYk7297S46eVU6jK8UdyTf5GaGPzMrjdDdM1CDso4gzbxwuAp+2irRXT15FkAKsMY6VgXU+nvek6cGSDHI8ONejWIrC9to2J3nbII6VdBPNj67NcH5U02+jp9pcG2uypOFYBh9lY21ITtYps/nj7a07O8ttTtY5YSGZeBHUVJqNhBqFnung6HIz9lYapHVtWCjNXinJpupwzaakbzKd2UEoR141Ttrlncb+ASeAFb0rju9Dm+YlPy/U2UGOFDL2o2q2uFmHItIBmZxyWMfOPhk8BW9dy7tsqCQRNO6wq7HAUscZ9woqfR7bS7CCxso1iiHtSYHtS46sevGs+Z3x7HW0Uvh8by/elaX093/AAUbDshO95KgjgUghPooo9lfgAKGru4a5u5rh/nyuXb3nNausT9jELVTxf2m8qw2OeFcPVZN0tp7TwHSeXjeaXcuvyPGfdjaQ9BwrIjYu0jVe1CTs7bdzVC34Qk99UQXFnqIriz0S7m8ufGlG+CeNV5Xw9eRvlM1bt4GovrNmn53hwIPvqkj1J2faD2WwaSgNEd0mUIdcAjrRh6O78HTpdMkBV4CXjycgqeePI/bQe4vIvmjtB48aZb6nJp97FOgNvOjBvZ5HwI7jWvT5HjdnH8T0PxWFwXfp+Zqek9s7RWK90B/eqrptQbc6pDq2t2F1AfYe3GR9E7xyKl00137TVo+SOEseRwkqaNZjwpVGWpUBzmOkyldWRy3FmIPjmunaO4eJPLBrlUCmK7WRfmh/wCNdK0SUbvhnNUZ10z0Pgs/lnAu6ggUOO7jQjtXEkcFpcHqrKfdijLU8srFFySOXL/rlWNeaCNXtLdJW9oSqhCn81jg1RF0zp6+LnhoKtjNno9I2ds7xlEklyBI7Hpnl9VdEtbdNxZAADzrA2UK32x8dsF3ZLPEBH6vI+8UT2x3bKItwJFajyUuC0kQZd5eGe6hbabYTR9aJnMXqd6f6XbgI/8Ae6MPMURNfW1ooWe5hiY8QJJAv2mnTSLPDvIQykZBBzmoIcAvm2o9GmpOrW8U1hO2c4JhmPLIPNGI5g/XVnUmt7y0ttStFWO3vIxIIwwbsm6ocd32V2C5htNS0m5sb6NJoJPk2RxkMD0865vqOnaRsjYXVnohXtLm83HkmO+AyLlkGe4HGeeTToqlH1ZsbOBRsNNg5A3+Ncz1p0uLyI20km6Ad/B3T9ddS2TWKTZaSEsI1aRwcnlmql7sPpN7MJJL/D4xlWA/jV+GUYyufRmzRlKNR7OXdkCP526H98VobP61eaBLKws4b0SDAEr43aOP5PtFH9ZN+0FL8QNDH9Zt+0H31qyPS5I7ZJ0ZYR1OOW6LRh/j7eNz0CxP+J/pT/x8uSPa2esz0/nR91bQ2C0H+02/aj769Gwegf2q37YVm+G0P4X+pe82t/EjG/HmXOfxcsv2o/8A5pybckON/Zy0CZ4kSA/wrZ/EXZ8f1q37YV6uw+zgYE6qWx0MwxQem0NcJ/qRZtbfMl+hQTbGw/sW35dMfdWRthqlrrezbxWumxQSKwfeUDOB05UZrsvs4o/323/zL99PGz2ziIQNQgUdfaWsMdNCMtyRulmlJU2cVt0/2RanulH71do2ztxPoNgpTfwwIH92qw2P2SwB69EV3t8DtRjNE+qQae9pbLe3SQRL8xmYDPDxq+KaM6RxCDZjVbm7lkawlOCSMYIqR9jtXc8LB182A/jXWQdnYhga1EB4SCmNd7Mj52sxn/EFVOOX3X6f7M/w0HLc2zlkOx+txSKwEcQBBwZc/ZWprNkIbi1dLdpbkOg3BESoXPE71HLahsop46tGf7x+6mtreygGDqaEc+Gfup4KcXbkXxxxiqQ3SbCYdpPAOzCYyqjix8qJbKznZjLdKIo88EHzn8T3VgQ7VbM2km/DqQDcuTEfZRFaavaX2nrfxXUZtcEmTOAMc855UJRV2ascm1tQtatLe402VJwiog3yxHBMUD6W9tqNotxAFKE4PDBBHQ1W2z2v/CpbTtPlzZ5zJIP/ADj3fqj66FtE119D1JndTLZu4E0Y+0eI+us61K37fQ9Kvs9mekeZ8TfNfT6/UINURdR2s0nSN0tFJcxxuo48M7zfUMV0m4eLeuppW3YLclSe5VAzj38KDth4otR2zvtTC7y28ZKDHEdo2M+e6v11pbTXzQabJZ/Nee6kY/qhj9p+yqZzrG8j9b/0CWm8zVY9GvupL+WDt7dNd3ck7DG8eA7h0FQAjOO7nUEsoBCcyRk1AbvdUrugeOa4jTlyfRMeNQiox6RBqUu82O+o4jiPHhUU7iSTIbHupqOR+cp+qr1Hg0JcEcpxKc8qh7QxT7p+Y/LwNTSe37S9eNQOokjwedWxJJNrgtIxxmpAWxlTiqkMnDDfOHPxqzE2W4ngKRqgEi3c0YGeIpksls6FriJhnqKmjwcu3IU1IluJTPMMRJyBpeEBpMzp7GJgrROSAcqG4GtLTzgVUeEanPJIWZI4xhMDgPGnabLuyNFvq+PmsOtdTSZfuM8P9o/DlJfFY1yu/qvf+xsF6VQluFKukeGs52I2dGCjlxz3UabOTF7eEsCCyA8aFIQj4Urk9QD9tFOjyfzB81+H/wA1VqJL+k7/AIRjkp+Yuuv5CW6XMYPhVKG4NtMyjmPaXPeONX5AfVlJ6GsXUMo4cc6yLs9FkipY2jomzd5HBdesQ/7tdqBIv0G6Z+OPfWZt56Qn0IRaVpQEmqyqMEjKwg8iR1J6D3mqOzt2HgQZ9oDcbjjI++hnXNnru09IMN/LHLcWV7IGMxU/JkDG6x6chg1sbpWeIyJ7tv1om0/YC418tqGsX88083tMx4kk+Jrw/jZ6OZC2nXJvtMzlonXeVfMc18xXR9PI7BQAAOmKfeRI8Z3lB86yrPLt8lktNHpcA5Y7dPr2zOoalptjINQt1x6vjfHaY4MO8cz7q5ubi4vbKYXqFp7eeOVYnBYSO+Q6FfEDPu7zXVNmrGz07UdSaAmATshdIkySQDxHdmufbX6Jp9tt9g3MoF7mfdViHibBOQe8kDHvrdilGSswZoSjwQbNyzzWTrLJIQjlN185Xwz1HnxFbqwkiqVvb3doZfwnIGu1lZJJGGCxwCM+JGDnrz76uJdRAfz8Y99CWSKZpxaDPkipRXH5oT2u8OVQNY56VbFzE39IiFSK0Df0qKh5sCz/AIvU+y/UzPUfCvPUfAVriNXB7OeJ/JqhkVkOGGDTxnCXCZny6LUYVunHgzvUT3CvRY+Aq5vV6GqykYrKosM9BSudPAspDgcquq1e3TfkUg8KlEszLG3URxHdHIdKOPSDHv7O6cP0x+7QbZH5KPyoz29P/ZzTv1x+7S1yN6HPHthjlUPq1XWPs1H1pqFsq+qk04WJNWl51OgGKVoZGf6kRUVzLd29v6t2zi1Zt/cDeyWxzI762CoxUMsKSxlHGQaqy498aOl4bq1o9Qssla/919TEimZTkGvJ5cQhEADu2M0+5s3tW3h7UeeB7vOoY2DXEY7jmuTKDi+T6lg1mPU4t2KV2Gfo91iOHaLU7dpTGzojJjmd0kEfWK0dpL83mtysGysYCDPhz+vNcoW8uLPVEvbWQpOkm8p9/I+FG7Tu7F5Dlm4nzoal1jjBHE8Kw+Zrs2of/r/+HsqdtI7HmuAKgZXHKRj516s+6zceZ414XyKwq0ewXBAYiWJOK9VAOJzjzpxJJ4UySQLw50/I5GzBeABqJ5ABgD40nfJqFjVqRHwRTu5Hstu4qaxve2Uo/CRefjVeY+yaqqGyzKcMMEGrdqlE5mXLKGRNBGjdqwTko509y15IIIzuQrzNZNpf9orIfZkxx8avrLu2u4pAMnM+FZpQcWbsc45I7oksmboerW57O2T57/Sqq0QR1ktoyipyc/nVdVlWNYlHs9fGvZN0rjeUAdMihGTi+CvLijki4y9R8coliDjr9VKqNvMsc5QMCr8sHrSrv4snmRTPkXiOjek1EsXp6fkbll6NntmkZDIpkGCGwaq32hSbOz20buXErFh4chiukzduQd2UjyoJ2zWZJLJ5ZWk9pgM9OVTJDiw+HZpRzRgumTH2rE1iaoeHLkSP4/xrXilHqXE8xWFqcwMZP6R+wVlPY38rLWz12iXUsZYIS4wWPsNwHAn80/UaP2Qz6PcRYdd6M46jPurj2l3zxbSywK4Uyou6G4qxA+afPoe+upaBfdpEFMIB5MEYqR7jWxK4nisjrI69y1odx21qjE8wK0bnilDWkym1vbi1fI7OQgA88ZyPqNb8ku9H38K5fXBvfLsraO8Meq3aSyCPfRWHPjgkH7aFtvtA7a7OoZiniYKiOEdpEYDgAoHU1vaezrtJEAVXtFZMsMjv/hRfEtyinDKeHAquK3aaVQOfqoJyObQ3Nlrnri6ppgh1aWEIllHNvTHcTG8UyADyxnj4UGQaVZ3eXSa5TBwUbgynuI762dv9mtTsto5NV06zmSOck5jUs3aDmw3eI8M1kajql/rFjPexJ6pKjohhijO8c/OdieOSRnFa1BSVsxLNPG6iS/gG3znt5/8AMKcNGt1P8/Pj9YVYtmb1KIkyMMYLOpUkjnkd9OL8aXZH2LPisy6kysNLCKOyupVI5Zwas2d7NFILO9O8p4K/PNedoar3xDQo35ysMGkyY1Vo6Oh8QyrKoTdp8GmW3XZGPFa9DZqhNMfWo+OcpxqVJasxSco8mPxLDHDqJRj12XVavblvyR/KoFevZ3/JmHhVpzyKzPycflRlt42dmtO/XX92gm0bESeVF+3T/wDZjTv11/dpPUb0Asn2ajpb3s03NOISoeNWEPCqiGp0alY6LBPCmk03erQ0fRrvWrns4FxGvz5SOC/efCkbS5Y8U3wjNfBUgjIPQ1i3dmbeVpI8srAgAcSDXZ7DYbR4AGnR7psf+a+B8BWza6VY2LA2lpbQHvSPj8ay5XGaOvoM+TR5NyfHqj5l7Mi4RXBU744MMHnRX2+cgEHyrukthbzt8tBDJn6UYNVX2Z0WckSaXat/hgfZWTJic6O/oPGMel3bot2cSChhvNKB4Yr3fHRsCuy/iTs8eelQfA/fUsGyOg28quml2wYEEEpnr41X8NL3Os/tNgXUH+xxMy4BwwJ86hLHv519LS2Vs0bqIIhvgg+wOvuri9wewuHibGY2Kcu44qrPDyK9bN/hfjK8Q3JRqq9QPwzthFZj3AZperzsxVYJWYdAhosM3XPwppnA61m85+x2G2wSfTr14TItrIVHhx+HOkmh6kXH5OAGXOSwosMw5551GZsEj4Uy1EvYzy06k7bBkbNX/aI4kijbPHJzj4VpxaG6Ke0u8sfopwHxNX2uBzzUL3RFB5ZyDi08cTbjfP1Kj6YUbPrBkHcTu/ZVaSNFJRlkXvC4IP31ZluCapzO0iEHpxpo7n2aKohlEYIMTMrDowxSqKUlk3s8RSrVFtLhnL1OnxZZ7po7ubKY/R+ND21OzGoavHai17EGJyW33xzHlRdhqWGzzrqt2qPk+KTxzU49oBV2N1bst3Nty/4h+6s679HutzJhHtBxzxkP3V00Bq9Cmq9iOm/E87VcHGf5KNo21L1kyWBUkZHan5vLuo50fZjWbVVF49tIw4dokh3sePDjRgoNSAGrE2kcxybbYJXmymoSaut3BJBhkCyBmIJI5Hl3VopoN/uAM8P+Y/dW8oNOw1UyxRbstWeaVAudmtRW/huUa2JifewzHB+qt62ivVYdsbeNR/wlyfrq2N6vCDTwgocISeWU+zN1i31W8VY7OSKOEN8orSENIMHmwBxx6UH3Gy15s9tA2sW9zA1tcZNxDcM7Kw58gDxHQ/VXQwDXkkSzRtHIoZW5g1ZbXRXw38xy65vtDh1I3VrqtvDaSjNxZmBnQHvQ4GPIisvUtS2TlUm3nmik+kkR3T7iaI9rfR+Ji95p+FY8WHIHz7vOgNdk75pMG1cjuHE0q23b4YzU6qKtDk1DSdwlpbxsNgFIRgj3mmzX2kyoB+V7oIJ+aDVmLYbVZTlLWVRnGSjfwFWo/R3rDgZtpOPdEc/XTuSfbFiskGnFU0Q6faWet6iiwalHaKV3VS5U5B814GitPRjqOARqNmQeIIDcfqrEj9GutYBWJlIPAlQD9bUd7LaXtFpW7b3s6zWo+mRvDywTSqW3iJZl3Znvy9mIvo21Ec7+1+DfdXsno21B4iov7QZH0W+6ui7ppbtPvZn2I5vD6MdQjQKdQtTj9FvurZ1/Yy81fSba0jvLeNoWBLMGIOBijDdPfS3T30NzJtRzAeizUAP+87X/ACNS/kr1D+07X/I1dO3TXm6aO9k2I5mvosvhz1O1/wAjVKvowvQP+87b9m1dH3T316FPfQ3MO1HPrf0bSQzh7y7E8K8SkSlc+BJ5CiSOWy0mKK0XcgXO6kMYyzHy5mt9cg86duKxyVUnvxxqqScvUvxzUFVGMslw8g7OARDvkPH4Cni9USlJLlQ3cCB9VXbnS7O8/n4Q/vI+w1TOyeis2Tp8JPjk0igyx5Yv0JBPvKSH3u409JARk8KZHs3pMP8AN2SJ+qSP41OukWKrgW648z99FRYHkTInukQcTgeNU59esLXBmuok4gDeatL8E2HP1SI+a5r06bZn+iQfsxUpi70XZJMpyrj218C2m1F4gGFkbtV/vcftzXWXs7Zwd6FSD35rMutntJuJN6XTrdz3smTVeoxebFI6fhHiHwGZzatNUce7Qry5V4ZAemPKustsjoTc9LtvcuKibYzQD/VcXuJH8aw/BP3PUr7UYfXG/wBjk5kIyM1G0jDyFdZOxOgH+rl90jffTDsPoH9n/wD5G++j8JL3Lf8As+m/A/2/yclaTPHeqJpF6muuHYXZ/wDs8f52++vDsPoH9nqP7xplpX7iv7T4PSD/AGOQNIvfUTOvQ12H8SNBH9BX414diNC/+yX4060zXqVP7T4/wP8AU4w+OOKVdmGxuhpxFitKnWB+5nn9pIt8Q/c3Qa9BpoYU8EVuPDnoJ76cM14PKvWYIjO3BVGSaARyHfk7NSC+M7ueOKnEEx/MqloMbTNNqEqkGY4j8FFbYx401C2VBbzfR+unC2mP5v11aDLn5311ibVas2jaJLcwz7k+QsanBBJ8KO0lmkLSfu+uvfU5j0HxrF2O1LUNY0t7y/nHtOVjVAF4Dr8aJR5n41KoCdlUWc3ePjXvqUw7vjVr3n414yluUjr5GpQSt6nN4fGl6pMO741WvoLiMdomtPagcu0CFfrrOXXtRiJCJa6qi8CbRyH+B4fXR2gs2vVZj1Hxr31OTqyim2t61zFvPa3Vu30XX7jQTtbtBqmna61vZ308UXZht044E+dRRsjdB2ti3VxTxYoOJkNR6epNhA0kjyOyKxZmyScVBtCsMmhXC3FwbaLhvSqcFeI60KCOvp7S1szMsgYK26Sp3iKjjcSoHXOGGRWFqR01NnL5NMv1uZQyNJibfI4/VWvYOGsoT+iKDIizilivQa9zQCNpV7mlUIKlilnFLe8KhBCva83jSzQIe17Tc0s1CDqVNDUi3nUCe5pU3epZoBHZqNhxr3Nee+oFDeNNOaeTTSwoBsaaaadvDNeEioSxpphp+RTSR31A2MNMOe6nnzppPjUoFkTZpUiaVGhbEKcKVKmFQ4VR1ZibeOLOFlkCNjupUqiCEUKLFEsaKAqgACpOYpUqYQrLplkJDILaMOeOQONPmsbS4VRNbRShTkB1BwaVKiQkit4IF3YoY4x3KuKmB8KVKoE9z4Ut7wFKlUIZWtaFYayqm8iZmQYUqxGKo6XaDRENtaSydjne3XwcH4UqVN6C+prety7vMfCsDU9nbPV9Qa6unmMhAX2WAGB7qVKoiPoJLQsluiBiQgCjOM8Kfd2sF/aSW11Gs0Egw6MODDuNKlShMa52a0ew0a8is9PhtllX2+yXdzjlU2jjGmRL9EYGaVKoyepfpUqVIE8NKlSqEFSpUqhD2lSpVAirylSqEFSpUqBBGm0qVQY8Nec6VKgQbivCKVKoEaabSpVAHhFNIpUqgRjVG1KlUAMbhSpUqIp//9k=" alt=""></div><div class="abody"><div class="intro">📖 全球约百分之一的人口说话时会卡住、重复音节，也就是口吃。研究发现，口吃与大脑的神经差异和遗传因素有关，而且常常在家族中出现。读这篇既能学一组谈健康与治疗的实用表达，也能记住文中那句很温暖的话：你说什么，远比你怎么说更重要。</div><div class="speedbar"><button type="button" class="speed-btn" data-words="184" data-title="Why people stutter">⏱ 测速</button><span class="speed-res"></span></div><section class="para"><div class="pnum">¶ 1</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="more">More</span> <span class="w" data-k="than">than</span> 70 <span class="w lv-ielts" data-k="million">million</span> <span class="w" data-k="people">people</span> <span class="w lv-cet4" data-k="worldwide">worldwide</span> <span class="w vw" data-k="stutter">stutter</span>, <span class="w" data-k="which">which</span> <span class="w" data-k="is">is</span> <span class="w" data-k="about">about</span> <span class="w lv-ielts" data-k="one">one</span> <span class="w lv-cet4" data-k="percent">percent</span> <span class="w" data-k="of">of</span> <span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="global">global</span> <span class="w lv-cet4" data-k="population">population</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>全球有超过 7000 万人口吃，约占全球人口的百分之一。</p></div></div><aside class="notes"><div class="ni"><span class="nw">stutter</span> <span class="phon">/&#x27;stʌtә/</span> <span class="pos">n.</span> 口吃；结结巴巴<span class="ex">e.g. He tends to stutter when he gets nervous in class.</span><span class="use">💡 场合：日常和健康话题都常用，作动词指说话卡住、重复音节；也可作名词。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 2</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="five">Five</span> <span class="w lv-cet4" data-k="percent">percent</span> <span class="w" data-k="of">of</span> <span class="w lv-ielts" data-k="all">all</span> <span class="w lv-ielts" data-k="children">children</span> <span class="w lv-ielts" data-k="go">go</span> <span class="w" data-k="through">through</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="period">period</span> <span class="w" data-k="of">of</span> <span class="w" data-k="stuttering">stuttering</span>, <span class="w" data-k="and">and</span> <span class="w lv-ielts" data-k="most">most</span> <span class="w lv-cet4 vw" data-k="recover">recover</span> <span class="w" data-k="by">by</span> <span class="w" data-k="late">late</span> <span class="w lv-cet4" data-k="childhood">childhood</span>. <span class="w lv-cet4" data-k="however">However</span>, <span class="w" data-k="some">some</span> <span class="w" data-k="have">have</span> <span class="w" data-k="a">a</span> <span class="w lv-toefl" data-k="long">long</span>-<span class="w lv-cet4" data-k="term">term</span> <span class="w vw" data-k="stutter">stutter</span>, <span class="w" data-k="and">and</span> <span class="w lv-ielts" data-k="scientists">scientists</span> <span class="w lv-toefl" data-k="still">still</span> <span class="w" data-k="don">don</span>’<span class="w" data-k="t">t</span> <span class="w" data-k="fully">fully</span> <span class="w lv-toefl" data-k="understand">understand</span> <span class="w" data-k="why">why</span>. <span class="w" data-k="they">They</span> <span class="w" data-k="studied">studied</span> <span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="brains">brains</span> <span class="w" data-k="of">of</span> <span class="w" data-k="people">people</span> <span class="w" data-k="who">who</span> <span class="w vw" data-k="stutter">stutter</span> <span class="w" data-k="or">or</span> <span class="w" data-k="who">who</span> <span class="w lv-cet4" data-k="recovered">recovered</span> <span class="w" data-k="from">from</span> <span class="w" data-k="a">a</span> <span class="w vw" data-k="stutter">stutter</span>; <span class="w" data-k="they">they</span> <span class="w lv-cet4" data-k="found">found</span> <span class="w" data-k="they">they</span> <span class="w" data-k="are">are</span> <span class="w lv-ielts" data-k="different">different</span> <span class="w" data-k="from">from</span> <span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="brains">brains</span> <span class="w" data-k="of">of</span> <span class="w" data-k="people">people</span> <span class="w" data-k="who">who</span> <span class="w" data-k="don">don</span>’<span class="w" data-k="t">t</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>所有儿童中有百分之五会经历一段口吃期，大多数人在童年后期会恢复。然而，有些人会长期口吃，科学家至今仍不完全明白原因。他们研究了口吃者或已从口吃中恢复的人的大脑，发现他们的大脑与不口吃的人不同。</p></div></div><aside class="notes"><div class="ni"><span class="nw">recover</span> <span class="phon">/ri&#x27;kʌvә/</span> <span class="pos">vt.</span> 重新获得；恢复；复原；拯救<span class="ex">e.g. She recovered quickly after a good night of sleep.</span><span class="use">💡 场合：日常口语高频词，指病后、累后或挫折后恢复；也可指找回丢失的东西。</span></div><div class="ni"><span class="nw">go through a period of</span> <span class="pos">短语</span> 经历一段……时期<span class="ex">e.g. Many new teachers go through a period of nervousness in their first term.</span><span class="use">💡 场合：日常口语和书面都常用，讲人生中一段暂时的阶段，常带“熬过去”的意味。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 3</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="this">This</span> <span class="w lv-ielts" data-k="study">study</span> <span class="w lv-cet4" data-k="means">means</span> <span class="w" data-k="that">that</span> <span class="w" data-k="a">a</span> <span class="w vw" data-k="stutter">stutter</span> <span class="w" data-k="has">has</span> <span class="w" data-k="a">a</span> <span class="w vw" data-k="neurological">neurological</span> <span class="w lv-cet4" data-k="origin">origin</span>, <span class="w" data-k="and">and</span> <span class="w" data-k="it">it</span> <span class="w lv-ielts" data-k="comes">comes</span> <span class="w" data-k="from">from</span> <span class="w lv-cet4 vw" data-k="genetic">genetic</span> <span class="w lv-cet4" data-k="differences">differences</span>. <span class="w" data-k="the">The</span> <span class="w lv-cet4 vw" data-k="condition">condition</span> <span class="w" data-k="often">often</span> <span class="w" data-k="runs">runs</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w lv-ielts" data-k="families">families</span>, <span class="w" data-k="and">and</span> <span class="w" data-k="some">some</span> <span class="w" data-k="of">of</span> <span class="w" data-k="the">the</span> <span class="w lv-cet4 vw" data-k="genetic">genetic</span> <span class="w lv-cet4" data-k="differences">differences</span> <span class="w" data-k="are">are</span> <span class="w lv-ielts" data-k="related">related</span> <span class="w" data-k="to">to</span> <span class="w lv-cet4" data-k="sex">sex</span>. <span class="w" data-k="men">Men</span> <span class="w" data-k="are">are</span> <span class="w" data-k="more">more</span> <span class="w lv-cet4" data-k="likely">likely</span> <span class="w" data-k="to">to</span> <span class="w vw" data-k="stutter">stutter</span> <span class="w lv-ielts" data-k="as">as</span> <span class="w lv-ielts" data-k="children">children</span> <span class="w" data-k="and">and</span> <span class="w" data-k="more">more</span> <span class="w lv-cet4" data-k="likely">likely</span> <span class="w" data-k="to">to</span> <span class="w lv-cet4" data-k="continue">continue</span> <span class="w" data-k="to">to</span> <span class="w vw" data-k="stutter">stutter</span> <span class="w" data-k="into">into</span> <span class="w" data-k="adulthood">adulthood</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>这项研究意味着，口吃源于神经系统，来自遗传差异。这种状况常常在家族中出现，其中一些遗传差异与性别有关。男性在儿童时期更可能口吃，也更可能一直口吃到成年。</p></div></div><aside class="notes"><div class="ni"><span class="nw">neurological</span> <span class="phon">/.njurә&#x27;lɒdʒikl/</span> <span class="pos">a.</span> 神经病学上的<span class="ex">e.g. The doctor ordered a neurological test for the patient.</span><span class="use">💡 场合：医学和新闻报道用语，指与大脑和神经系统有关的，日常口语较少用。</span></div><div class="ni"><span class="nw">genetic</span> <span class="phon">/dʒi&#x27;netik/</span> <span class="pos">a.</span> 创始的；遗传的；起源的；遗传学的<span class="ex">e.g. Eye color is a genetic trait passed from parents to children.</span><span class="use">💡 场合：健康、科学新闻常用，指基因的、遗传的；日常说“天生的”也常用。</span></div><div class="ni"><span class="nw">condition</span> <span class="phon">/kәn&#x27;diʃәn/</span> <span class="pos">n.</span> 情况；条件<span class="ex">e.g. His heart condition means he must avoid heavy exercise.</span><span class="use">💡 场合：健康话题常用，指身体的健康状况或某种疾病；也可指“条件”。</span></div><div class="ni"><span class="nw">run in families</span> <span class="pos">短语</span> 在家族中遗传；家族中常见<span class="ex">e.g. Good eyesight does not run in my family, sadly.</span><span class="use">💡 场合：日常口语常用，谈遗传的体质、性格或疾病；单数家庭说 runs in the family。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 4</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="the">The</span> <span class="w lv-cet4 vw" data-k="treatment">treatment</span> <span class="w" data-k="of">of</span> <span class="w vw" data-k="stutter">stutter</span> <span class="w lv-cet4" data-k="differs">differs</span> <span class="w" data-k="and">and</span> <span class="w lv-cet4" data-k="depends">depends</span> <span class="w lv-ielts" data-k="on">on</span> <span class="w" data-k="whether">whether</span> <span class="w" data-k="the">the</span> <span class="w lv-ielts" data-k="person">person</span> <span class="w" data-k="is">is</span> <span class="w" data-k="a">a</span> <span class="w" data-k="young">young</span> <span class="w lv-ielts" data-k="child">child</span> <span class="w" data-k="very">very</span> <span class="w lv-toefl" data-k="close">close</span> <span class="w" data-k="to">to</span> <span class="w lv-ielts vw" data-k="onset">onset</span>, <span class="w" data-k="a">a</span> <span class="w lv-ielts" data-k="school">school</span>-<span class="w lv-toefl" data-k="aged">aged</span> <span class="w lv-ielts" data-k="child">child</span>, <span class="w" data-k="or">or</span> <span class="w" data-k="an">an</span> <span class="w lv-cet4" data-k="adult">adult</span>. <span class="w" data-k="some">Some</span> <span class="w lv-ielts" data-k="techniques">techniques</span> <span class="w lv-toefl" data-k="can">can</span> <span class="w" data-k="help">help</span> <span class="w lv-cet4 vw" data-k="reduce">reduce</span> <span class="w" data-k="the">the</span> <span class="w vw" data-k="stutter">stutter</span>; <span class="w lv-cet4" data-k="however">however</span>, <span class="w" data-k="they">they</span> <span class="w" data-k="don">don</span>’<span class="w" data-k="t">t</span> <span class="w lv-cet4" data-k="fix">fix</span> <span class="w" data-k="the">the</span> <span class="w vw" data-k="neurological">neurological</span> <span class="w lv-cet4" data-k="differences">differences</span>. <span class="w lv-cet6" data-k="therapies">Therapies</span> <span class="w" data-k="help">help</span> <span class="w" data-k="people">people</span> <span class="w lv-toefl" data-k="understand">understand</span> <span class="w" data-k="that">that</span> <span class="w" data-k="what">what</span> <span class="w" data-k="they">they</span> <span class="w lv-ielts" data-k="say">say</span> <span class="w" data-k="is">is</span> <span class="w" data-k="far">far</span> <span class="w" data-k="more">more</span> <span class="w lv-ielts" data-k="important">important</span> <span class="w" data-k="than">than</span> <span class="w" data-k="how">how</span> <span class="w" data-k="they">they</span> <span class="w lv-ielts" data-k="say">say</span> <span class="w" data-k="it">it</span>. <span class="w lv-cet4" data-k="however">However</span>, <span class="w lv-cet4" data-k="society">society</span> <span class="w" data-k="isn">isn</span>’<span class="w" data-k="t">t</span> <span class="w" data-k="always">always</span> <span class="w lv-cet4" data-k="accepting">accepting</span> <span class="w" data-k="and">and</span> <span class="w vw" data-k="supportive">supportive</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>口吃的治疗方法各不相同，取决于当事人是刚接近发病期的小幼儿、学龄儿童，还是成年人。有些技巧可以帮助减轻口吃；然而，它们并不能修复神经系统的差异。治疗帮助人们理解：他们说什么，远比他们怎么说更重要。然而，社会并不总是接纳和支持他们的。</p></div></div><aside class="notes"><div class="ni"><span class="nw">treatment</span> <span class="phon">/&#x27;tri:tmәnt/</span> <span class="pos">n.</span> 治疗；待遇；处理<span class="ex">e.g. The new treatment helped many patients feel better.</span><span class="use">💡 场合：医疗和日常都常用，指治疗或疗法；也可指对待某人的方式。</span></div><div class="ni"><span class="nw">technique</span> <span class="phon">/tek&#x27;ni:k/</span> <span class="pos">n.</span> 技巧；技术；方法<span class="ex">e.g. She uses a simple technique to remember new words.</span><span class="use">💡 场合：学习、运动、艺术等场合常用，指具体的技巧或方法，比 method 更强调手法。</span></div><div class="ni"><span class="nw">reduce</span> <span class="phon">/ri&#x27;dju:s/</span> <span class="pos">vt.</span> 减少；分解；降低；使衰退；把...分解；把...归纳<span class="ex">e.g. Drinking less coffee can reduce your headaches.</span><span class="use">💡 场合：日常和正式场合都高频，指减少数量、程度或风险。</span></div><div class="ni"><span class="nw">supportive</span> <span class="phon">/sә&#x27;pɔ:tiv/</span> <span class="pos">a.</span> 支撑；支承；资助；赞助；支援；经受；忍受；扶养；证实；鼓励；维持；伴奏<span class="ex">e.g. A supportive teacher makes students feel safe to ask questions.</span><span class="use">💡 场合：谈人际关系、课堂和职场氛围时常用，指给人支持和鼓励的。</span></div><div class="ni"><span class="nw">onset</span> <span class="phon">/&#x27;ɒnset/</span> <span class="pos">n.</span> 开始；攻击；进攻<span class="ex">e.g. At the onset of winter, we put away the summer clothes.</span><span class="use">💡 场合：偏正式，新闻和医学里常用，指某事的开始阶段，尤其疾病发作之初。</span></div><div class="ni"><span class="nw">depend on whether</span> <span class="pos">短语</span> 取决于是否……<span class="ex">e.g. Our picnic plan depends on whether it rains on Saturday.</span><span class="use">💡 场合：日常和书面都常用，引出决定结果的那个条件；whether 后面接完整小句。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 5</div><div class="cols"><div class="text"><p class="en"><span class="w lv-ielts" data-k="difficult">Difficult</span> <span class="w lv-ielts" data-k="words">words</span>: <span class="w vw" data-k="stutter">stutter</span> (<span class="w" data-k="to">to</span> <span class="w" data-k="speak">speak</span> <span class="w" data-k="with">with</span> <span class="w lv-cet4" data-k="difficulty">difficulty</span>, <span class="w" data-k="for">for</span> <span class="w lv-ielts" data-k="example">example</span>, <span class="w" data-k="to">to</span> <span class="w lv-cet4" data-k="pause">pause</span> <span class="w" data-k="before">before</span> <span class="w lv-ielts" data-k="saying">saying</span> <span class="w" data-k="a">a</span> <span class="w" data-k="word">word</span> <span class="w" data-k="or">or</span> <span class="w lv-cet4" data-k="repeat">repeat</span> <span class="w" data-k="it">it</span> <span class="w lv-ielts" data-k="several">several</span> <span class="w lv-ielts" data-k="times">times</span>), <span class="w vw" data-k="neurological">neurological</span> (<span class="w lv-ielts" data-k="related">related</span> <span class="w" data-k="to">to</span> <span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="brain">brain</span> <span class="w" data-k="and">and</span> <span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="nervous">nervous</span> <span class="w lv-cet4" data-k="system">system</span>), <span class="w lv-ielts vw" data-k="onset">onset</span> (<span class="w" data-k="the">the</span> <span class="w lv-cet4" data-k="beginning">beginning</span> <span class="w" data-k="of">of</span> <span class="w" data-k="something">something</span>).</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>难词：stutter（说话困难，例如在说某个词之前停顿，或把一个词重复好几次），neurological（与大脑和神经系统有关的），onset（某事物的开始）。</p></div></div><aside class="notes"><div class="ni"><span class="nw">therapy</span> <span class="phon">/&#x27;θerәpi/</span> <span class="pos">n.</span> 治疗<span class="ex">e.g. Speech therapy helped the little girl speak clearly.</span><span class="use">💡 场合：健康话题常用，指治疗、疗法，尤其康复、心理、语言方面的治疗。</span></div><div class="ni"><span class="nw">be more likely to</span> <span class="pos">短语</span> 更有可能做……<span class="ex">e.g. You are more likely to catch a cold if you do not sleep enough.</span><span class="use">💡 场合：新闻、健康报道和日常都极常用，比较两种可能性大小；反义是 be less likely to。</span></div></aside></div></section><h2 class="sec">📚 重点词汇与短语</h2><div class="vocab-all"><div class="ni"><span class="nw">stutter</span> <span class="phon">/&#x27;stʌtә/</span> <span class="pos">n.</span> 口吃；结结巴巴<span class="ex">e.g. He tends to stutter when he gets nervous in class.</span><span class="use">💡 场合：日常和健康话题都常用，作动词指说话卡住、重复音节；也可作名词。</span></div><div class="ni"><span class="nw">recover</span> <span class="phon">/ri&#x27;kʌvә/</span> <span class="pos">vt.</span> 重新获得；恢复；复原；拯救<span class="ex">e.g. She recovered quickly after a good night of sleep.</span><span class="use">💡 场合：日常口语高频词，指病后、累后或挫折后恢复；也可指找回丢失的东西。</span></div><div class="ni"><span class="nw">neurological</span> <span class="phon">/.njurә&#x27;lɒdʒikl/</span> <span class="pos">a.</span> 神经病学上的<span class="ex">e.g. The doctor ordered a neurological test for the patient.</span><span class="use">💡 场合：医学和新闻报道用语，指与大脑和神经系统有关的，日常口语较少用。</span></div><div class="ni"><span class="nw">genetic</span> <span class="phon">/dʒi&#x27;netik/</span> <span class="pos">a.</span> 创始的；遗传的；起源的；遗传学的<span class="ex">e.g. Eye color is a genetic trait passed from parents to children.</span><span class="use">💡 场合：健康、科学新闻常用，指基因的、遗传的；日常说“天生的”也常用。</span></div><div class="ni"><span class="nw">condition</span> <span class="phon">/kәn&#x27;diʃәn/</span> <span class="pos">n.</span> 情况；条件<span class="ex">e.g. His heart condition means he must avoid heavy exercise.</span><span class="use">💡 场合：健康话题常用，指身体的健康状况或某种疾病；也可指“条件”。</span></div><div class="ni"><span class="nw">treatment</span> <span class="phon">/&#x27;tri:tmәnt/</span> <span class="pos">n.</span> 治疗；待遇；处理<span class="ex">e.g. The new treatment helped many patients feel better.</span><span class="use">💡 场合：医疗和日常都常用，指治疗或疗法；也可指对待某人的方式。</span></div><div class="ni"><span class="nw">technique</span> <span class="phon">/tek&#x27;ni:k/</span> <span class="pos">n.</span> 技巧；技术；方法<span class="ex">e.g. She uses a simple technique to remember new words.</span><span class="use">💡 场合：学习、运动、艺术等场合常用，指具体的技巧或方法，比 method 更强调手法。</span></div><div class="ni"><span class="nw">reduce</span> <span class="phon">/ri&#x27;dju:s/</span> <span class="pos">vt.</span> 减少；分解；降低；使衰退；把...分解；把...归纳<span class="ex">e.g. Drinking less coffee can reduce your headaches.</span><span class="use">💡 场合：日常和正式场合都高频，指减少数量、程度或风险。</span></div><div class="ni"><span class="nw">therapy</span> <span class="phon">/&#x27;θerәpi/</span> <span class="pos">n.</span> 治疗<span class="ex">e.g. Speech therapy helped the little girl speak clearly.</span><span class="use">💡 场合：健康话题常用，指治疗、疗法，尤其康复、心理、语言方面的治疗。</span></div><div class="ni"><span class="nw">supportive</span> <span class="phon">/sә&#x27;pɔ:tiv/</span> <span class="pos">a.</span> 支撑；支承；资助；赞助；支援；经受；忍受；扶养；证实；鼓励；维持；伴奏<span class="ex">e.g. A supportive teacher makes students feel safe to ask questions.</span><span class="use">💡 场合：谈人际关系、课堂和职场氛围时常用，指给人支持和鼓励的。</span></div><div class="ni"><span class="nw">onset</span> <span class="phon">/&#x27;ɒnset/</span> <span class="pos">n.</span> 开始；攻击；进攻<span class="ex">e.g. At the onset of winter, we put away the summer clothes.</span><span class="use">💡 场合：偏正式，新闻和医学里常用，指某事的开始阶段，尤其疾病发作之初。</span></div><div class="ni"><span class="nw">go through a period of</span> <span class="pos">短语</span> 经历一段……时期<span class="ex">e.g. Many new teachers go through a period of nervousness in their first term.</span><span class="use">💡 场合：日常口语和书面都常用，讲人生中一段暂时的阶段，常带“熬过去”的意味。</span></div><div class="ni"><span class="nw">run in families</span> <span class="pos">短语</span> 在家族中遗传；家族中常见<span class="ex">e.g. Good eyesight does not run in my family, sadly.</span><span class="use">💡 场合：日常口语常用，谈遗传的体质、性格或疾病；单数家庭说 runs in the family。</span></div><div class="ni"><span class="nw">be more likely to</span> <span class="pos">短语</span> 更有可能做……<span class="ex">e.g. You are more likely to catch a cold if you do not sleep enough.</span><span class="use">💡 场合：新闻、健康报道和日常都极常用，比较两种可能性大小；反义是 be less likely to。</span></div><div class="ni"><span class="nw">depend on whether</span> <span class="pos">短语</span> 取决于是否……<span class="ex">e.g. Our picnic plan depends on whether it rains on Saturday.</span><span class="use">💡 场合：日常和书面都常用，引出决定结果的那个条件；whether 后面接完整小句。</span></div></div><h2 class="sec">📝 语义小测</h2><div class="sec-sub">根据英文语境，选出填空处最合适的单词或短语（14 题）</div><div class="quiz"><div class="q" data-ans="0"><div class="qstem"><span class="qn">1.</span> Drinking less coffee can ____ your headaches.</div><div class="qopts"><button class="qo" data-i="0">reduce</button><button class="qo" data-i="1">supportive</button><button class="qo" data-i="2">condition</button><button class="qo" data-i="3">stutter</button></div><div class="qexp" hidden>✓ <b>reduce</b>　减少；分解；降低；使衰退；把...分解；把...归纳<br><span class="qfull">Drinking less coffee can reduce your headaches.</span><br><span class="qfullzh">少喝咖啡可以减轻你的头痛。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">2.</span> You ____ catch a cold if you do not sleep enough.</div><div class="qopts"><button class="qo" data-i="0">run in families</button><button class="qo" data-i="1">go through a period of</button><button class="qo" data-i="2">are more likely to</button><button class="qo" data-i="3">depend on whether</button></div><div class="qexp" hidden>✓ <b>are more likely to</b>（be more likely to 的变形）　更有可能做……<br><span class="qfull">You are more likely to catch a cold if you do not sleep enough.</span><br><span class="qfullzh">如果你睡眠不足，就更有可能感冒。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">3.</span> Our picnic plan ____ it rains on Saturday.</div><div class="qopts"><button class="qo" data-i="0">go through a period of</button><button class="qo" data-i="1">run in families</button><button class="qo" data-i="2">be more likely to</button><button class="qo" data-i="3">depends on whether</button></div><div class="qexp" hidden>✓ <b>depends on whether</b>（depend on whether 的变形）　取决于是否……<br><span class="qfull">Our picnic plan depends on whether it rains on Saturday.</span><br><span class="qfullzh">我们的野餐计划取决于周六是否下雨。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">4.</span> The doctor ordered a ____ test for the patient.</div><div class="qopts"><button class="qo" data-i="0">neurological</button><button class="qo" data-i="1">onset</button><button class="qo" data-i="2">recover</button><button class="qo" data-i="3">therapy</button></div><div class="qexp" hidden>✓ <b>neurological</b>　神经病学上的<br><span class="qfull">The doctor ordered a neurological test for the patient.</span><br><span class="qfullzh">医生为病人安排了一项神经系统检查。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">5.</span> He tends to ____ when he gets nervous in class.</div><div class="qopts"><button class="qo" data-i="0">therapy</button><button class="qo" data-i="1">genetic</button><button class="qo" data-i="2">stutter</button><button class="qo" data-i="3">treatment</button></div><div class="qexp" hidden>✓ <b>stutter</b>　口吃；结结巴巴<br><span class="qfull">He tends to stutter when he gets nervous in class.</span><br><span class="qfullzh">他在课堂上紧张时容易口吃。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">6.</span> Speech ____ helped the little girl speak clearly.</div><div class="qopts"><button class="qo" data-i="0">supportive</button><button class="qo" data-i="1">therapy</button><button class="qo" data-i="2">genetic</button><button class="qo" data-i="3">technique</button></div><div class="qexp" hidden>✓ <b>therapy</b>　治疗<br><span class="qfull">Speech therapy helped the little girl speak clearly.</span><br><span class="qfullzh">语言治疗帮助小女孩把话说清楚了。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">7.</span> Eye color is a ____ trait passed from parents to children.</div><div class="qopts"><button class="qo" data-i="0">neurological</button><button class="qo" data-i="1">genetic</button><button class="qo" data-i="2">technique</button><button class="qo" data-i="3">therapy</button></div><div class="qexp" hidden>✓ <b>genetic</b>　创始的；遗传的；起源的；遗传学的<br><span class="qfull">Eye color is a genetic trait passed from parents to children.</span><br><span class="qfullzh">眼睛颜色是父母传给孩子的遗传特征。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">8.</span> She uses a simple ____ to remember new words.</div><div class="qopts"><button class="qo" data-i="0">treatment</button><button class="qo" data-i="1">therapy</button><button class="qo" data-i="2">technique</button><button class="qo" data-i="3">recover</button></div><div class="qexp" hidden>✓ <b>technique</b>　技巧；技术；方法<br><span class="qfull">She uses a simple technique to remember new words.</span><br><span class="qfullzh">她用一种简单的方法来记新单词。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">9.</span> She ____ quickly after a good night of sleep.</div><div class="qopts"><button class="qo" data-i="0">reduce</button><button class="qo" data-i="1">stutter</button><button class="qo" data-i="2">neurological</button><button class="qo" data-i="3">recovered</button></div><div class="qexp" hidden>✓ <b>recovered</b>（recover 的变形）　重新获得；恢复；复原；拯救<br><span class="qfull">She recovered quickly after a good night of sleep.</span><br><span class="qfullzh">好好睡了一觉后，她很快恢复了。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">10.</span> His heart ____ means he must avoid heavy exercise.</div><div class="qopts"><button class="qo" data-i="0">reduce</button><button class="qo" data-i="1">onset</button><button class="qo" data-i="2">technique</button><button class="qo" data-i="3">condition</button></div><div class="qexp" hidden>✓ <b>condition</b>　情况；条件<br><span class="qfull">His heart condition means he must avoid heavy exercise.</span><br><span class="qfullzh">他的心脏状况意味着他必须避免剧烈运动。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">11.</span> A ____ teacher makes students feel safe to ask questions.</div><div class="qopts"><button class="qo" data-i="0">supportive</button><button class="qo" data-i="1">reduce</button><button class="qo" data-i="2">genetic</button><button class="qo" data-i="3">condition</button></div><div class="qexp" hidden>✓ <b>supportive</b>　支撑；支承；资助；赞助；支援；经受；忍受；扶养；证实；鼓励；维持；伴奏<br><span class="qfull">A supportive teacher makes students feel safe to ask questions.</span><br><span class="qfullzh">一位支持学生的老师会让学生敢于提问。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">12.</span> The new ____ helped many patients feel better.</div><div class="qopts"><button class="qo" data-i="0">therapy</button><button class="qo" data-i="1">treatment</button><button class="qo" data-i="2">supportive</button><button class="qo" data-i="3">technique</button></div><div class="qexp" hidden>✓ <b>treatment</b>　治疗；待遇；处理<br><span class="qfull">The new treatment helped many patients feel better.</span><br><span class="qfullzh">这种新疗法帮助许多病人感觉好转。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">13.</span> Many new teachers ____ nervousness in their first term.</div><div class="qopts"><button class="qo" data-i="0">depend on whether</button><button class="qo" data-i="1">run in families</button><button class="qo" data-i="2">go through a period of</button><button class="qo" data-i="3">be more likely to</button></div><div class="qexp" hidden>✓ <b>go through a period of</b>　经历一段……时期<br><span class="qfull">Many new teachers go through a period of nervousness in their first term.</span><br><span class="qfullzh">许多新老师在第一个学期都会经历一段紧张期。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">14.</span> At the ____ of winter, we put away the summer clothes.</div><div class="qopts"><button class="qo" data-i="0">reduce</button><button class="qo" data-i="1">onset</button><button class="qo" data-i="2">recover</button><button class="qo" data-i="3">therapy</button></div><div class="qexp" hidden>✓ <b>onset</b>　开始；攻击；进攻<br><span class="qfull">At the onset of winter, we put away the summer clothes.</span><br><span class="qfullzh">冬天刚开始时，我们把夏天的衣服收了起来。</span></div></div><div class="qscore"></div></div><h2 class="sec">🖊 汉译英</h2><div class="sec-sub">把中文翻成英文——答案就是原文中的句子，先自己动手，再点"显示答案"对照</div><div class="trans"><div class="titem"><div class="tzh"><span class="qn">1.</span> 男性在儿童时期更可能口吃，也更可能一直口吃到成年。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>Men are more likely to stutter as children and more likely to continue to stutter into adulthood.</div></div><div class="titem"><div class="tzh"><span class="qn">2.</span> 有些技巧可以帮助减轻口吃；然而，它们并不能修复神经系统的差异。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>Some techniques can help reduce the stutter; however, they don’t fix the neurological differences.</div></div><div class="titem"><div class="tzh"><span class="qn">3.</span> 治疗帮助人们理解：他们说什么，远比他们怎么说更重要。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>Therapies help people understand that what they say is far more important than how they say it.</div></div></div></div></section><h2 class="sec">📇 生词复习 · 抽认卡</h2><div class="sec-sub" id="fcsub">点卡片翻面看释义；“记住了”过掉，“还不会”会重排回来，直到全记住<button type="button" class="fcmode" id="fcmode">🔁 切到英→汉</button></div><div class="review"><div class="fcwrap"><div class="fccard" id="fccard"><div class="fcinner"><div class="fcfront"><div class="fcw" id="fcw"></div><div class="fcp" id="fcp"></div><div class="fcscenes" id="fcscenes"></div></div><div class="fcback"><div class="fct" id="fct"></div><div class="fcgloss" id="fcgloss"></div><div class="fcpp" id="fcpp"></div><div class="fccn" id="fccn"></div><div class="fcex" id="fcex"></div><div class="fcexzh" id="fcexzh"></div><div class="fcuse" id="fcuse"></div><div class="fcscb" id="fcscb"></div><div class="fcpat" id="fcpat"></div><div class="fctrig" id="fctrig"></div><div class="fcnote" id="fcnote"></div><button class="spk" id="fcspk">🔊 朗读</button></div></div></div><div class="fcctl" id="fcctl"><button id="fcNo">✗ 还不会</button><div class="fcprog" id="fcprog"></div><button id="fcYes">✓ 记住了</button></div><div class="fcdone" id="fcdone" hidden><div class="fdmsg"></div><button id="fcrestart">🔀 再来一轮</button></div></div></div>
+</article>
+<footer>释义来源 ECDICT · 点击单词即可查词 · 每日更新</footer>
+<div id="backdrop"></div>
+<div id="sheet"><div class="card"><div id="cardBody"></div></div></div>
+<button id="themeBtn" title="背景颜色">🎨</button>
+<div id="themePanel"><div class="tp-t">背景颜色（选一次，整站记住）</div><div class="tp-row">
+<button class="tdot" data-t="paper" style="background:#fafaf9" title="纸白"></button>
+<button class="tdot" data-t="cream" style="background:#fdf6e0" title="奶油黄"></button>
+<button class="tdot" data-t="mint" style="background:#f1f9f3" title="薄荷绿"></button>
+<button class="tdot" data-t="sky" style="background:#f3f8fd" title="雾蓝"></button>
+<button class="tdot" data-t="rose" style="background:#fdf3f4" title="藕粉"></button>
+<button class="tdot" data-t="lav" style="background:#f7f5fd" title="薰衣草紫"></button>
+<button class="tdot" data-t="peach" style="background:#fdf5ea" title="蜜桃杏"></button>
+<button class="tdot" data-t="night" style="background:#22242a" title="夜读"></button>
+</div></div>
+<script>
+(function(){var btn=document.getElementById('themeBtn'),pn=document.getElementById('themePanel');
+function cur(){return document.documentElement.dataset.theme||'paper'}
+function mark(){pn.querySelectorAll('.tdot').forEach(function(d){d.classList.toggle('on',d.dataset.t===cur())})}
+btn.addEventListener('click',function(){pn.classList.toggle('open');mark()});
+pn.querySelectorAll('.tdot').forEach(function(d){d.addEventListener('click',function(){document.documentElement.dataset.theme=d.dataset.t;try{localStorage.setItem('erdTheme',d.dataset.t)}catch(e){}mark()})});
+document.addEventListener('click',function(e){if(!pn.contains(e.target)&&e.target!==btn)pn.classList.remove('open')});
+})();
+</script>
+<script>
+const VOCAB = {"more": {"w": "more", "p": "mɒ:", "t": "n. 更多\na. 多的, 程度较大的, 更大的\nadv. 多, 更多, 进一步\n[计] DOS外部命令:显示满屏后自动暂停, 并显示:\"--More--\", 按任意键继续", "g": "", "note": "", "pos": "n./a./adv./[计]", "zh": "更多；多的, 程度较大的, 更大的；多, 更多, 进一步；DOS外部命令:显示满屏后自动暂停, 并显示:\"--More--\", 按任意键继续", "en": ["A carrot; a parsnip."], "enex": [], "ex": ""}, "than": {"w": "than", "p": "ðæn", "t": "conj. 比, 除...外\nprep. 比", "g": "", "note": "", "pos": "conj./prep.", "zh": "比, 除...外；比", "en": [], "enex": [], "ex": ""}, "million": {"w": "million", "p": "'miljәn", "t": "n. 百万, 无数\nnum. 百万", "g": "ielts", "note": "", "pos": "n./num.", "zh": "百万, 无数；百万", "en": ["The cardinal number 1 000 000: 10; a thousand thousand (1,000)."], "enex": ["SLM parameters usually range from a few million to a few billion."], "ex": ""}, "people": {"w": "people", "p": "'pi:pl", "t": "n. 人, 人民, 民族, 平民\nvt. 使住满人, 居住于", "g": "", "note": "", "pos": "n./vt.", "zh": "人, 人民, 民族, 平民；使住满人, 居住于", "en": ["plural of person: a body of persons considered generally or collectively; a group of two or more persons."], "enex": ["There were so many people at the restaurant last night."], "ex": "These six people are waiting for the bus."}, "worldwide": {"w": "worldwide", "p": "'wә:ldwaid", "t": "a. 全世界的", "g": "cet4 toefl", "note": "", "pos": "a.", "zh": "全世界的", "en": ["Spanning the world; global."], "enex": ["A large meteorite impact would cause worldwide extinction of life."], "ex": ""}, "stutter": {"w": "stutter", "p": "'stʌtә", "t": "n. 口吃, 结结巴巴\nv. 结结巴巴地说", "g": "", "note": "", "pos": "n./v.", "zh": "口吃, 结结巴巴；结结巴巴地说", "en": ["A stuttering sound.", "A speech disorder characterized by stuttering."], "enex": [], "ex": "He tends to stutter when he gets nervous in class."}, "which": {"w": "which", "p": "hwitʃ", "t": "pron. 哪一个, 那一个", "g": "", "note": "", "pos": "pron.", "zh": "哪一个, 那一个", "en": [], "enex": [], "ex": ""}, "is": {"w": "is", "p": "iz", "t": "be的现在式第三人称\n[计] 加下标次序, 信息系统, 国际标准, 中间系统", "g": "", "note": "", "pos": "[计]", "zh": "be的现在式第三人称；加下标次序, 信息系统, 国际标准, 中间系统", "en": [], "enex": [], "ex": ""}, "about": {"w": "about", "p": "ә'baut", "t": "prep. 在...周围, 大约, 有关, 关于\nadv. 大约, 四处, 在附近, 周围", "g": "", "note": "", "pos": "prep./adv.", "zh": "在...周围, 大约, 有关, 关于；大约, 四处, 在附近, 周围", "en": [], "enex": [], "ex": ""}, "one": {"w": "one", "p": "wʌn", "t": "n. 一(个)\npron. 一, 任何人\nnum. 一, 一个\na. 一致的, 完整的", "g": "ielts", "note": "", "pos": "n./pron./num./a.", "zh": "一(个)；一, 任何人；一, 一个；一致的, 完整的", "en": [], "enex": [], "ex": ""}, "percent": {"w": "percent", "p": "pә'sent", "t": "n. 百分比, 百分数, 部分\n[机] 百分率", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[机]", "zh": "百分比, 百分数, 部分；百分率", "en": ["A percentage, a proportion (especially per hundred).", "One part per hundred; one percent, hundredth."], "enex": ["only a small percent attain the top ranks"], "ex": ""}, "of": {"w": "of", "p": "ɒv", "t": "prep. 的, 属于", "g": "", "note": "", "pos": "prep.", "zh": "的, 属于", "en": [], "enex": [], "ex": ""}, "the": {"w": "the", "p": "ðә", "t": "art. 那", "g": "", "note": "", "pos": "art.", "zh": "那", "en": [], "enex": [], "ex": ""}, "global": {"w": "global", "p": "'glәubl", "t": "a. 通用的, 全球的, 球形的, 综合的, 普遍的\n[计] 共用", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[计]", "zh": "通用的, 全球的, 球形的, 综合的, 普遍的；共用", "en": ["Concerning all parts of the world.", "Pertaining to the whole of something; total, universal:\n\n Of a variable, accessible by all parts of a program."], "enex": ["Pollution is a global problem.", "World War I, World War II, the Cold War, and the War on Terror are global conflicts."], "ex": "Global variables keep support engineers employed."}, "population": {"w": "population", "p": ".pɒpju'leiʃәn", "t": "n. 人口, 人口数\n[化] 群体; 总体", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[化]", "zh": "人口, 人口数；群体; 总体", "en": ["The people living within a political or geographical boundary.", "The people with a given characteristic."], "enex": ["The population of New Jersey will not stand for this!", "India has the third-largest population of English-speakers in the world."], "ex": "The town’s population is only 243."}, "five": {"w": "five", "p": "faiv", "t": "num. 五, 五个", "g": "", "note": "", "pos": "num.", "zh": "五, 五个", "en": ["A numerical value equal to 5; the number following four and preceding six.", "Describing a group or set with five elements."], "enex": [], "ex": ""}, "all": {"w": "all", "p": "ɒ:l", "t": "a. 所有的, 全部的, 一切的\nadv. 全部, 全然\npron. 全部\nn. 全部", "g": "ielts", "note": "", "pos": "a./adv./pron./n.", "zh": "所有的, 全部的, 一切的；全部, 全然；全部；全部", "en": [], "enex": [], "ex": ""}, "children": {"w": "children", "p": "'tʃildrәn", "t": "pl. 孩子, 孩子们", "g": "ielts", "note": "", "pos": "pl.", "zh": "孩子, 孩子们", "en": ["plural of child", "plural of childer"], "enex": [], "ex": ""}, "go": {"w": "go", "p": "gou", "t": "vi. 去, 走, 达到, 运转, 查阅, 消失, 结束, 放弃, 花费, 流传, 趋于, 打算, 剩下\nvt. 以...打赌, 对付, 忍受, 出产, 为被捕者出(保释金)\nn. 去, 尝试, 进行", "g": "ielts", "note": "", "pos": "vi./vt./n.", "zh": "去, 走, 达到, 运转, 查阅, 消失, 结束, 放弃, 花费, 流传, 趋于, 打算, 剩下；以...打赌, 对付, 忍受, 出产, 为被捕者出(保释金)；去, 尝试, 进行", "en": ["To move, either physically or in an abstract sense:", "To move through space (especially to or through a place)."], "enex": ["Why don’t you go with us?", "This train goes through Cincinnati on its way to Chicago."], "ex": "Yesterday was the second-wettest day on record; you have to go all the way back to 1896 to find a day when more rain fell."}, "through": {"w": "through", "p": "θru:", "t": "adv. 穿越, 从头至尾, 到底, 因为\nprep. 经过, 穿过\na. 对穿的, 直达的, 完结的", "g": "", "note": "", "pos": "adv./prep./a.", "zh": "穿越, 从头至尾, 到底, 因为；经过, 穿过；对穿的, 直达的, 完结的", "en": [], "enex": [], "ex": ""}, "a": {"w": "a", "p": "ei", "t": "第一个字母 A; 一个; 第一的\\r\nart. [计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "g": "", "note": "", "pos": "art.", "zh": "第一个字母 A; 一个; 第一的\\r；[计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "en": [], "enex": [], "ex": ""}, "period": {"w": "period", "p": "'piәriәd", "t": "n. 时期, 节段, 节, 句点, 学时, 周期\na. 当时特有的, 过去某段时期的\ninterj. 就是这话, 就是这么回事", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./a./interj.", "zh": "时期, 节段, 节, 句点, 学时, 周期；当时特有的, 过去某段时期的；就是这话, 就是这么回事", "en": ["A length of time. .mw-parser-output .defdate{font-size:smaller}"], "enex": ["There was a period of confusion following the announcement."], "ex": "You'll be on probation for a six-month period."}, "stuttering": {"w": "stuttering", "p": "", "t": "n. 口吃, 结巴\n[医] 口吃, 讷吃", "g": "", "note": "", "pos": "n./[医]", "zh": "口吃, 结巴；口吃, 讷吃", "en": ["A speech disorder in which the flow of speech is disrupted by involuntary repetitions and prolongations of sounds, syllables, words or phrases, and by involuntary silent pauses or blocks in which the stutterer is unable to produce sounds.", "An instance of stuttering."], "enex": [], "ex": ""}, "and": {"w": "and", "p": "ænd", "t": "conj. 和, 与\n[计] 与", "g": "", "note": "", "pos": "conj./[计]", "zh": "和, 与；与", "en": [], "enex": [], "ex": ""}, "most": {"w": "most", "p": "mәust", "t": "n. 最多, 最大\na. 大多数的, 几乎全部的, 最多的\nadv. 最, 最多, 极其", "g": "ielts", "note": "", "pos": "n./a./adv.", "zh": "最多, 最大；大多数的, 几乎全部的, 最多的；最, 最多, 极其", "en": ["The greatest amount.", "The greater part."], "enex": ["The most I can offer for the house is $150,000.", "Most of the penguins were friendly and curious."], "ex": "Most of the rice was spoiled."}, "recover": {"w": "recover", "p": "ri'kʌvә", "t": "vt. 重新获得, 恢复, 复原, 拯救\nvi. 痊愈, 复原, 胜诉\n[计] 恢复", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "vt./vi./[计]", "zh": "重新获得, 恢复, 复原, 拯救；痊愈, 复原, 胜诉；恢复", "en": ["To get back, to regain (a physical thing; in astronomy and navigation, sight of a thing or a signal).", "To salvage, to extricate, to rescue (a thing or person)."], "enex": ["After days of inquiries, he finally recovered his lost wallet.", "For days telescopes surveyed the skies to recover the small asteroid."], "ex": "She recovered quickly after a good night of sleep."}, "by": {"w": "by", "p": "bai", "t": "prep. 被, 经, 由, 在...之旁\nadv. 经过, 在近处", "g": "", "note": "", "pos": "prep./adv.", "zh": "被, 经, 由, 在...之旁；经过, 在近处", "en": [], "enex": [], "ex": ""}, "late": {"w": "late", "p": "leit", "t": "a. 迟的, 晚的, 已故的\nadv. 很晚, 很迟, 晚", "g": "", "note": "", "pos": "a./adv.", "zh": "迟的, 晚的, 已故的；很晚, 很迟, 晚", "en": ["Near the end of a period of time.", "Specifically, near the end of the day."], "enex": ["The seedlings appeared to be coming along nicely until a late frost killed them.", "The meeting is convened for late morning."], "ex": "It was getting late and I was tired."}, "childhood": {"w": "childhood", "p": "'tʃaildhud", "t": "n. 孩童时期\n[医] 儿童期", "g": "cet4", "note": "", "pos": "n./[医]", "zh": "孩童时期；儿童期", "en": ["The state of being a child."], "enex": [], "ex": ""}, "however": {"w": "however", "p": "hau'evә", "t": "adv. 然而, 无论如何, 究竟怎样\nconj. 然而, 可是", "g": "cet4", "note": "", "pos": "adv./conj.", "zh": "然而, 无论如何, 究竟怎样；然而, 可是", "en": [], "enex": [], "ex": ""}, "some": {"w": "some", "p": "sʌm", "t": "pron. 一些, 一部分, 若干\nadv. 大约\na. 一些的, 少许的, 某一的", "g": "", "note": "", "pos": "pron./adv./a.", "zh": "一些, 一部分, 若干；大约；一些的, 少许的, 某一的", "en": [], "enex": [], "ex": ""}, "have": {"w": "have", "p": "hæv", "t": "vt. 有, 怀有, 拿, 进行\naux. 已经", "g": "", "note": "", "pos": "vt./aux.", "zh": "有, 怀有, 拿, 进行；已经", "en": [], "enex": [], "ex": ""}, "long": {"w": "long", "p": "lɒŋ", "t": "a. 长的, 长久的, 冗长的, 做多头的\nvi. 渴望, 热望, 极想\nadv. 长久, 始终\nn. 长时间, 长信号, 长整型\n[计] 长, 长整型", "g": "toefl", "note": "", "pos": "a./vi./adv./n./[计]", "zh": "长的, 长久的, 冗长的, 做多头的；渴望, 热望, 极想；长久, 始终；长时间, 长信号, 长整型；长, 长整型", "en": ["Having much distance in space from one end to the other."], "enex": ["I need a long piece of wood.", "It’s a long way from the Earth to the Moon."], "ex": "This table is long but not very high."}, "term": {"w": "term", "p": "tә:m", "t": "n. 术语, 专有名词, 期限, 学期, 任期, 条件, 价钱, 关系, 地位, 项, 界石\nvt. 称, 呼\n[计] 检索词; 项", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt./[计]", "zh": "术语, 专有名词, 期限, 学期, 任期, 条件, 价钱, 关系, 地位, 项, 界石；称, 呼；检索词; 项", "en": ["That which limits the extent of anything; limit, extremity, bound, boundary, terminus."], "enex": ["Be sure to read the terms and conditions before signing."], "ex": "Alright, look...we can spend the holidays with your parents, but this time it will be on my terms."}, "scientists": {"w": "scientists", "p": "'saɪəntɪsts", "t": "n. 科学家( scientist的名词复数 )", "g": "ielts", "note": "", "pos": "n.", "zh": "科学家( scientist的名词复数 )", "en": ["plural of scientist"], "enex": [], "ex": ""}, "still": {"w": "still", "p": "stil", "t": "n. 蒸馏室, 寂静, 剧照\nv. 蒸馏, (使)平静, (使)静止\na. 静止的, 不动的, 静寂的, 不起泡的, 静物摄影的\nadv. 仍然, 更, 静止地\nconj. 然而, 但是", "g": "toefl", "note": "", "pos": "n./v./a./adv./conj.", "zh": "蒸馏室, 寂静, 剧照；蒸馏, (使)平静, (使)静止；静止的, 不动的, 静寂的, 不起泡的, 静物摄影的；仍然, 更, 静止地；然而, 但是", "en": [], "enex": [], "ex": ""}, "don": {"w": "don", "p": "dɒn", "t": "n. 西班牙贵族(或绅士), 先生, 阁下\nvt. 穿上", "g": "", "note": "", "pos": "n./vt.", "zh": "西班牙贵族(或绅士), 先生, 阁下；穿上", "en": ["A university professor, particularly one at Oxford or Cambridge.", "An employee of a university residence who lives among the student residents."], "enex": [], "ex": ""}, "t": {"w": "t", "p": "ti:", "t": "[计] 表, 终端, 测试, 磁道, 树, 真, 太, 万亿\n[医] 温度, 胸的, 胸廓的, 眼球内压, 眼压, 垓, 千京, 兆兆", "g": "", "note": "", "pos": "[计]/[医]", "zh": "表, 终端, 测试, 磁道, 树, 真, 太, 万亿；温度, 胸的, 胸廓的, 眼球内压, 眼压, 垓, 千京, 兆兆", "en": ["The twentieth letter of the basic modern Latin alphabet."], "enex": [], "ex": ""}, "fully": {"w": "fully", "p": "'fuli", "t": "adv. 十分地, 完全地, 充分地", "g": "", "note": "", "pos": "adv.", "zh": "十分地, 完全地, 充分地", "en": ["In a full manner; without lack or defect; completely, entirely.", "Used as an intensifier for a quantity."], "enex": ["He is fully capable of meeting his responsibilities."], "ex": "it was fully four hours before we arrived home."}, "understand": {"w": "understand", "p": ".ʌndә'stænd", "t": "vt. 理解, 了解, 领会, 听说, 懂\nvi. 懂得, 认为", "g": "toefl", "note": "", "pos": "vt./vi.", "zh": "理解, 了解, 领会, 听说, 懂；懂得, 认为", "en": ["To know the meaning of; to parse or have parsed correctly; to comprehend.", "To know the meaning of."], "enex": ["Can you repeat what you just said? I didn't understand."], "ex": "The students understood the assignment."}, "why": {"w": "why", "p": "hwai", "t": "adv. 为什么\nn. 原因, 理由", "g": "", "note": "", "pos": "adv./n.", "zh": "为什么；原因, 理由", "en": [], "enex": [], "ex": ""}, "they": {"w": "they", "p": "ðei", "t": "pron. 他们, 它们", "g": "", "note": "", "pos": "pron.", "zh": "他们, 它们", "en": [], "enex": [], "ex": ""}, "studied": {"w": "studied", "p": "'stʌdid", "t": "a. 有计划的, 慎重的", "g": "", "note": "", "pos": "a.", "zh": "有计划的, 慎重的", "en": ["Practiced; self-conscious; careful; not spontaneous.", "Qualified by, or versed in, study; learned."], "enex": ["She gave a studied reply."], "ex": "He is well studied in theology."}, "brains": {"w": "brains", "p": "'breinz", "t": "n. 智力, 脑髓\n[法] 智能, 智囊", "g": "cet4 toefl", "note": "", "pos": "n./[法]", "zh": "智力, 脑髓；智能, 智囊", "en": ["plural of brain"], "enex": [], "ex": ""}, "who": {"w": "who", "p": "hu:", "t": "pron. 谁", "g": "", "note": "", "pos": "pron.", "zh": "谁", "en": [], "enex": [], "ex": ""}, "or": {"w": "or", "p": "ɒ:", "t": "conj. 或, 或者\n[计] 或", "g": "", "note": "", "pos": "conj./[计]", "zh": "或, 或者；或", "en": [], "enex": [], "ex": ""}, "recovered": {"w": "recovered", "p": "", "t": "v. 重新获得；恢复（recover的过去分词）", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "v.", "zh": "重新获得；恢复（recover的过去分词）", "en": ["simple past and past participle of recover"], "enex": [], "ex": ""}, "from": {"w": "from", "p": "frɒm", "t": "prep. 从, 来自, 根据", "g": "", "note": "", "pos": "prep.", "zh": "从, 来自, 根据", "en": [], "enex": [], "ex": ""}, "found": {"w": "found", "p": "faund", "t": "vt. 建立, 创立, 铸造\nfind的过去式和过去分词", "g": "cet4 cet6", "note": "", "pos": "vt.", "zh": "建立, 创立, 铸造；find的过去式和过去分词", "en": ["simple past and past participle of find"], "enex": [], "ex": ""}, "are": {"w": "are", "p": "ɑ:", "t": "be的现在时复数或第二人称单数", "g": "", "note": "", "pos": "", "zh": "be的现在时复数或第二人称单数", "en": [], "enex": [], "ex": ""}, "different": {"w": "different", "p": "'difәrәnt", "t": "a. 不同的\n[机] 差动, 微分的, 差速器", "g": "ielts", "note": "", "pos": "a./[机]", "zh": "不同的；差动, 微分的, 差速器", "en": ["Not the same; exhibiting a difference."], "enex": ["— Is your grandpa any better?— No different. Still ill."], "ex": ""}, "this": {"w": "this", "p": "θis", "t": "pron. 这, 本\na. 这, 本\nadv. 这么", "g": "", "note": "", "pos": "pron./a./adv.", "zh": "这, 本；这, 本；这么", "en": [], "enex": [], "ex": ""}, "study": {"w": "study", "p": "'stʌdi", "t": "n. 学习, 研究, 学科, 论文, 求学, 书房, 试作\nvt. 学习, 读书, 研究, 考虑, 计划\nvi. 学习, 思索", "g": "ielts", "note": "", "pos": "n./vt./vi.", "zh": "学习, 研究, 学科, 论文, 求学, 书房, 试作；学习, 读书, 研究, 考虑, 计划；学习, 思索", "en": ["Mental effort to acquire knowledge or learning.", "The act of studying or examining; examination."], "enex": ["The study of languages is fascinating."], "ex": "I made a careful study of his sister."}, "means": {"w": "means", "p": "mi:nz", "t": "n. 方法, 手段, 工具, 财产, 收入\n[经] 方法, 手段, 工具; 意谓", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./[经]", "zh": "方法, 手段, 工具, 财产, 收入；方法, 手段, 工具; 意谓", "en": ["plural of mean"], "enex": [], "ex": ""}, "that": {"w": "that", "p": "ðæt", "t": "a. 那, 那个\nconj. 以致, 因为\npron. 那\nadv. 那么, 那样", "g": "", "note": "", "pos": "a./conj./pron./adv.", "zh": "那, 那个；以致, 因为；那；那么, 那样", "en": [], "enex": [], "ex": ""}, "has": {"w": "has", "p": "hæz", "t": "have的第三人称单数现在式", "g": "", "note": "", "pos": "", "zh": "have的第三人称单数现在式", "en": [], "enex": [], "ex": ""}, "neurological": {"w": "neurological", "p": ".njurә'lɒdʒikl", "t": "a. 神经病学上的", "g": "", "note": "", "pos": "a.", "zh": "神经病学上的", "en": ["Of or pertaining to neurology."], "enex": [], "ex": "The doctor ordered a neurological test for the patient."}, "origin": {"w": "origin", "p": "'ɒridʒin", "t": "n. 起源, 起因, 出身, 开端\n[计] 原点; 起始地址; 信件来源的相关数据", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./[计]", "zh": "起源, 起因, 出身, 开端；原点; 起始地址; 信件来源的相关数据", "en": ["The beginning of something.", "The source of a river, information, goods, etc."], "enex": ["place of origin"], "ex": "trace the origin of something"}, "it": {"w": "it", "p": "it", "t": "pron. 它\n[计] 信息论, 输入终端, 智能终端, 内捕获", "g": "", "note": "", "pos": "pron./[计]", "zh": "它；信息论, 输入终端, 智能终端, 内捕获", "en": [], "enex": [], "ex": ""}, "comes": {"w": "comes", "p": "'kɔmis", "t": "v. 来自；从…来（come的三单形式）", "g": "ielts", "note": "", "pos": "v.", "zh": "来自；从…来（come的三单形式）", "en": ["third-person singular simple present indicative of come"], "enex": [], "ex": ""}, "genetic": {"w": "genetic", "p": "dʒi'netik", "t": "a. 创始的, 遗传的, 起源的, 遗传学的\n[医] 生殖的, 遗传的", "g": "cet4 toefl ielts", "note": "", "pos": "a./[医]", "zh": "创始的, 遗传的, 起源的, 遗传学的；生殖的, 遗传的", "en": ["Relating to genetics or genes. .mw-parser-output .defdate{font-size:smaller}", "Caused by genes."], "enex": [], "ex": "Eye color is a genetic trait passed from parents to children."}, "differences": {"w": "differences", "p": "", "t": "n. 偏差, 差异（difference复数形式）", "g": "cet4 ielts", "note": "", "pos": "n.", "zh": "偏差, 差异（difference复数形式）", "en": ["plural of difference"], "enex": [], "ex": ""}, "condition": {"w": "condition", "p": "kәn'diʃәn", "t": "n. 情况, 条件\nvt. 使健康, 以...为条件, 决定, 使适应\n[计] 条件", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt./[计]", "zh": "情况, 条件；使健康, 以...为条件, 决定, 使适应；条件", "en": ["A state or quality.", "A particular state of being."], "enex": ["National reports on the condition of public education are dismal.", "The condition of man can be classified as civilized or uncivilized."], "ex": "His heart condition means he must avoid heavy exercise."}, "often": {"w": "often", "p": "'ɒ:fn", "t": "adv. 时常, 常常", "g": "", "note": "", "pos": "adv.", "zh": "时常, 常常", "en": ["Frequently; many times on different occasions."], "enex": ["I often walk to work when the weather is nice."], "ex": "I’ve been going to the movies more often since a new theatre opened near me."}, "runs": {"w": "runs", "p": "", "t": "n. 顺串；泻肚子；流量（run的复数形式）", "g": "", "note": "", "pos": "n.", "zh": "顺串；泻肚子；流量（run的复数形式）", "en": ["plural of run"], "enex": [], "ex": ""}, "in": {"w": "in", "p": "in", "t": "prep. 在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着\nadv. 进入, 朝里, 在里面, 在屋里\na. 在里面的, 在朝的\nn. 执政者, 交情", "g": "ielts", "note": "", "pos": "prep./adv./a./n.", "zh": "在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着；进入, 朝里, 在里面, 在屋里；在里面的, 在朝的；执政者, 交情", "en": [], "enex": [], "ex": ""}, "families": {"w": "families", "p": "", "t": "n. 家族；家庭（family的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "家族；家庭（family的复数）", "en": ["plural of family"], "enex": [], "ex": ""}, "related": {"w": "related", "p": "ri'leitid", "t": "a. 讲述的, 叙述的；有关系的, 有关联的", "g": "ielts", "note": "", "pos": "a.", "zh": "讲述的, 叙述的；有关系的, 有关联的", "en": ["Standing in relation or connection.", "Being a relative of."], "enex": ["Electric and magnetic forces are closely related.", "on a related note"], "ex": "Everyone is related to their parents."}, "to": {"w": "to", "p": "tu:", "t": "prep. 到, 向, 趋于\nadv. 向前", "g": "", "note": "", "pos": "prep./adv.", "zh": "到, 向, 趋于；向前", "en": [], "enex": [], "ex": ""}, "sex": {"w": "sex", "p": "seks", "t": "n. 性别, 性欲\nvt. 区别...的性别, 引起...的性欲", "g": "cet4 cet6 ielts", "note": "", "pos": "n./vt.", "zh": "性别, 性欲；区别...的性别, 引起...的性欲", "en": ["A category into which sexually-reproducing organisms are divided on the basis of their reproductive roles in their species; the system of such categories, which can differ by organism or by taxonomic branch."], "enex": ["The effect of the medication is dependent upon age, sex, and other factors."], "ex": ""}, "men": {"w": "men", "p": "men", "t": "pl. man的复数", "g": "", "note": "", "pos": "pl.", "zh": "man的复数", "en": ["ISO 639-2 & ISO 639-3 language code for Mende (Sierra Leone)."], "enex": [], "ex": ""}, "likely": {"w": "likely", "p": "'laikli", "t": "a. 有可能的, 合适的, 前途有望的\nadv. 或许, 可能", "g": "cet4 cet6", "note": "", "pos": "a./adv.", "zh": "有可能的, 合适的, 前途有望的；或许, 可能", "en": ["Probable; having a greater-than-even chance of occurring.", "Reasonably to be expected; apparently destined, probable."], "enex": ["Rain is likely later this afternoon.", "Do you think there's likely to be snow?"], "ex": "He is likely to succeed at anything he tries."}, "as": {"w": "as", "p": "æz", "t": "adv. 同样地, 例如\nprep. 做为, 当作\nconj. 当...之时, 以...的方式, 像...一样, 因为\n[计] 高级系统, 先进系统, 辅助存储器, 自治系统", "g": "ielts", "note": "", "pos": "adv./prep./conj./[计]", "zh": "同样地, 例如；做为, 当作；当...之时, 以...的方式, 像...一样, 因为；高级系统, 先进系统, 辅助存储器, 自治系统", "en": [], "enex": [], "ex": ""}, "continue": {"w": "continue", "p": "kәn'tinju:", "t": "vi. 继续, 延续, 延长\nvt. 使继续, 使延长", "g": "cet4 cet6", "note": "", "pos": "vi./vt.", "zh": "继续, 延续, 延长；使继续, 使延长", "en": ["To proceed with ; to prolong .", "To make last; to prolong."], "enex": ["Shall I continue speaking, or will you just interrupt me again?"], "ex": "Do you want me to continue to unload these?"}, "into": {"w": "into", "p": "'intu:", "t": "prep. 进入...之内, 朝..., 深入...之中, 成为...状况", "g": "", "note": "", "pos": "prep.", "zh": "进入...之内, 朝..., 深入...之中, 成为...状况", "en": [], "enex": [], "ex": ""}, "adulthood": {"w": "adulthood", "p": "ә'dʌlthud", "t": "n. 成年\n[医] 成人期", "g": "", "note": "", "pos": "n./[医]", "zh": "成年；成人期", "en": ["The state or condition, for humans and other animals, of physical and psychological maturity: being an adult.", "The time period of a person's majority, following puberty and lasting until death."], "enex": ["Adulthood enables us to survive in the wilderness.", "The boy entered adulthood by undergoing a rite of passage."], "ex": "The things learned in childhood affect us throughout our adulthood."}, "treatment": {"w": "treatment", "p": "'tri:tmәnt", "t": "n. 治疗, 待遇, 处理\n[医] 疗法, 治疗; 处理", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./[医]", "zh": "治疗, 待遇, 处理；疗法, 治疗; 处理", "en": ["The process or manner of treating someone or something."], "enex": ["He still has nightmares resulting from the abusive treatment he received from his captors.", "A treatment or cure is applied after a medical problem has already started."], "ex": "The new treatment helped many patients feel better."}, "differs": {"w": "differs", "p": "ˈdifəz", "t": "v. 不同, 有异( differ的第三人称单数 ); 持异议", "g": "cet4 cet6 ielts", "note": "", "pos": "v.", "zh": "不同, 有异( differ的第三人称单数 ); 持异议", "en": ["third-person singular simple present indicative of differ"], "enex": [], "ex": ""}, "depends": {"w": "depends", "p": "", "t": "v. 依赖；信赖（depend的三单形式）", "g": "cet4 cet6", "note": "", "pos": "v.", "zh": "依赖；信赖（depend的三单形式）", "en": ["third-person singular simple present indicative of depend"], "enex": [], "ex": ""}, "on": {"w": "on", "p": "ɒn", "t": "prep. 在...之上\nadv. ...上去\na. 正起作用的\n[计] 打开", "g": "ielts", "note": "", "pos": "prep./adv./a./[计]", "zh": "在...之上；...上去；正起作用的；打开", "en": [], "enex": [], "ex": ""}, "whether": {"w": "whether", "p": "'hweðә", "t": "conj. 是否, 不论\npron. 两个中的哪一个", "g": "", "note": "", "pos": "conj./pron.", "zh": "是否, 不论；两个中的哪一个", "en": ["Introduces a simple indirect question (with no correlative).", "Indicates doubt between possibilities (usually with correlative or)."], "enex": ["Whether we'll be on time I'm unsure.", "Do you know whether he's coming?"], "ex": "He chose the correct answer, but whether by luck or by skill I don't know."}, "person": {"w": "person", "p": "'pә:sn", "t": "n. 人, 人身, 人称\n[法] 人, 法人, 人身", "g": "ielts", "note": "", "pos": "n./[法]", "zh": "人, 人身, 人称；人, 法人, 人身", "en": ["An individual who has been granted personhood; usually a human being. .mw-parser-output .defdate{font-size:smaller}", "A character or part, as in a play; a specific kind or manifestation of individual character, whether in real life, or in literary or dramatic representation; an assumed character."], "enex": ["Each person is unique, both mentally and physically."], "ex": "Jack's always been a dog person, but I prefer cats."}, "young": {"w": "young", "p": "jʌŋ", "t": "a. 年轻的, 无经验的, 朝气蓬勃的\nn. 青年们, 幼小动物, 崽", "g": "", "note": "", "pos": "a./n.", "zh": "年轻的, 无经验的, 朝气蓬勃的；青年们, 幼小动物, 崽", "en": ["In the early part of growth or life; born not long ago.", "At an early stage of existence or development; having recently come into existence."], "enex": ["a lamb is a young sheep", "these picture books are for young readers"], "ex": "the age of space travel is still young"}, "child": {"w": "child", "p": "tʃaild", "t": "n. 孩子, 产物, 追随者\n[医] 儿童", "g": "ielts", "note": "", "pos": "n./[医]", "zh": "孩子, 产物, 追随者；儿童", "en": ["A person who has not yet reached adulthood, whether natural (puberty), cultural (initiation), or legal (majority)."], "enex": ["Go easy on him: he is but a child."], "ex": "Regular chores can be appropriate for children, given age-appropriate limits on difficulty level and time on task."}, "very": {"w": "very", "p": "'veri", "t": "a. 真正的, 恰好的, 十足的, 特有的\nadv. 非常, 完全", "g": "", "note": "", "pos": "a./adv.", "zh": "真正的, 恰好的, 十足的, 特有的；非常, 完全", "en": [], "enex": [], "ex": ""}, "close": {"w": "close", "p": "klәuz", "t": "n. 结束, 完结\na. 靠近的, 亲近的, 亲密的, 严密的, 关闭的, 狭窄的, 秘密的\nvt. 关, 结束, 使靠近, 封闭, 使接近\nvi. 关闭, 结束, 靠近\nadv. 接近地, 紧密地\n[计] 关闭", "g": "toefl", "note": "", "pos": "n./a./vt./vi./adv./[计]", "zh": "结束, 完结；靠近的, 亲近的, 亲密的, 严密的, 关闭的, 狭窄的, 秘密的；关, 结束, 使靠近, 封闭, 使接近；关闭, 结束, 靠近；接近地, 紧密地；关闭", "en": ["An end or conclusion.", "The manner of shutting; the union of parts; junction."], "enex": ["We owe them our thanks for bringing the project to a successful close."], "ex": ""}, "onset": {"w": "onset", "p": "'ɒnset", "t": "n. 开始, 攻击, 进攻\n[医] 起始, 开始", "g": "toefl ielts", "note": "", "pos": "n./[医]", "zh": "开始, 攻击, 进攻；起始, 开始", "en": ["The initial phase of a disease or condition, in which symptoms first become apparent.", "The initial portion of a syllable, preceding the syllable nucleus."], "enex": ["the onset of schizophrenia"], "ex": "At the onset of winter, we put away the summer clothes."}, "school": {"w": "school", "p": "sku:l", "t": "n. 学校, 鱼群, 门派, 学派\nvt. 教育, 训练, 培养\nvi. 成群地游", "g": "ielts", "note": "", "pos": "n./vt./vi.", "zh": "学校, 鱼群, 门派, 学派；教育, 训练, 培养；成群地游", "en": ["An institution dedicated to teaching and learning; an educational institution.", "An educational institution providing primary and secondary education, prior to tertiary education (college or university)."], "enex": ["Our children attend a public school in our neighborhood.", "Harvard University is a famous American postsecondary school."], "ex": "Divinity, history and geography are studied for two schools per week."}, "aged": {"w": "aged", "p": "'eidʒid", "t": "a. 老的, 陈的, 有...岁的\n[化] 老化的; 老化了的; 陈化的; 陈化了的", "g": "toefl", "note": "", "pos": "a./[化]", "zh": "老的, 陈的, 有...岁的；老化的; 老化了的; 陈化的; 陈化了的", "en": ["Old.", "Having the age of."], "enex": ["I knocked on the door and an aged man opened it.", "Aged 18, he had no idea what to do with his life."], "ex": "aged whiskey"}, "an": {"w": "an", "p": "æn", "t": "art. 一", "g": "", "note": "", "pos": "art.", "zh": "一", "en": [], "enex": [], "ex": ""}, "adult": {"w": "adult", "p": "'ædʌlt", "t": "n. 成人, 成虫\na. 成年的, 成熟的", "g": "cet4 ielts", "note": "", "pos": "n./a.", "zh": "成人, 成虫；成年的, 成熟的", "en": ["An animal that is full-grown.", "A person who has reached the legal age of majority."], "enex": [], "ex": ""}, "techniques": {"w": "techniques", "p": "", "t": "n. 方法；技巧；技术（technique的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "方法；技巧；技术（technique的复数）", "en": ["plural of technique"], "enex": [], "ex": ""}, "can": {"w": "can", "p": "kæn", "t": "vt. 装罐\nn. 罐头, 容器\naux. 能, 可以\n[计] 作废字符", "g": "toefl", "note": "", "pos": "vt./n./aux./[计]", "zh": "装罐；罐头, 容器；能, 可以；作废字符", "en": [], "enex": [], "ex": ""}, "help": {"w": "help", "p": "help", "t": "n. 帮忙, 帮助者, 补救办法, 有益的东西\nvt. 帮助, 帮忙, 接济, 治疗, 款待\nvi. 有用, 救命, 招待\n[计] 帮助, 帮助程序; DOS外部命令: DOS命令的电子文件帮助程序", "g": "", "note": "", "pos": "n./vt./vi./[计]", "zh": "帮忙, 帮助者, 补救办法, 有益的东西；帮助, 帮忙, 接济, 治疗, 款待；有用, 救命, 招待；帮助, 帮助程序; DOS外部命令: DOS命令的电子文件帮助程序", "en": ["Action given to provide assistance; aid.", "Something or someone which provides assistance with a task."], "enex": ["I need some help with my homework.", "He was a great help to me when I was moving house."], "ex": "I can't find anything in the help about rotating an image."}, "reduce": {"w": "reduce", "p": "ri'dju:s", "t": "vt. 减少, 分解, 降低, 使衰退, 把...分解, 把...归纳\nvi. 减少, 减肥, 缩小\n[计] 缩小", "g": "cet4 cet6 toefl", "note": "", "pos": "vt./vi./[计]", "zh": "减少, 分解, 降低, 使衰退, 把...分解, 把...归纳；减少, 减肥, 缩小；缩小", "en": ["To bring down the size, quantity, quality, value or intensity of something; to diminish, to lower.", "To lose weight."], "enex": ["to reduce weight, speed, heat, expenses, price, personnel etc.", "to reduce a sergeant to the ranks"], "ex": "Drinking less coffee can reduce your headaches."}, "fix": {"w": "fix", "p": "fiks", "t": "vt. 使固定, 修理, 准备, 安装, 凝视, 牢记, 确定, 整理\nvi. 固定, 注视, 确定\nn. 困境, 方位, 维修, 贿赂", "g": "cet4 cet6", "note": "", "pos": "vt./vi./n.", "zh": "使固定, 修理, 准备, 安装, 凝视, 牢记, 确定, 整理；固定, 注视, 确定；困境, 方位, 维修, 贿赂", "en": ["To pierce; now generally replaced by transfix.\n (Of a piercing look) to direct at someone.", "(Of a piercing look) to direct at someone."], "enex": ["He fixed me with a sickly grin, and said, \"I told you it wouldn't work!\"", "A dab of chewing gum will fix your note to the bulletin board."], "ex": "A leech can fix itself to your skin without you feeling it."}, "therapies": {"w": "therapies", "p": "ˈθerəpiz", "t": "n. 疗法( therapy的复数形式 )", "g": "cet6 toefl ielts", "note": "", "pos": "n.", "zh": "疗法( therapy的复数形式 )", "en": ["plural of therapy"], "enex": [], "ex": ""}, "what": {"w": "what", "p": "hwɒt", "t": "pron. 什么\ninterj. 怎么, 多么\na. 什么的\nadv. 到什么程度", "g": "", "note": "", "pos": "pron./interj./a./adv.", "zh": "什么；怎么, 多么；什么的；到什么程度", "en": [], "enex": [], "ex": ""}, "say": {"w": "say", "p": "sei", "t": "vt. 说, 讲, 念, 说明, 指明\nvi. 说, 讲\nn. 意见, 发言权", "g": "ielts", "note": "", "pos": "vt./vi./n.", "zh": "说, 讲, 念, 说明, 指明；说, 讲；意见, 发言权", "en": ["To pronounce.", "To recite."], "enex": ["Please say your name slowly and clearly.", "Martha, will you say the Pledge of Allegiance?"], "ex": "He said he would be here tomorrow."}, "far": {"w": "far", "p": "fɑ:", "t": "a. 远的, 久远的, 遥远的\nadv. 甚远地, 很, 到很深的程度, 到很远的距离", "g": "", "note": "", "pos": "a./adv.", "zh": "远的, 久远的, 遥远的；甚远地, 很, 到很深的程度, 到很远的距离", "en": ["Distant; remote in space."], "enex": ["He went to a far land."], "ex": "the far far future"}, "important": {"w": "important", "p": "im'pɒ:tәnt", "t": "a. 重要的, 有地位的, 大量的, 显要的, 自负的\n[计] 要点", "g": "ielts", "note": "", "pos": "a./[计]", "zh": "重要的, 有地位的, 大量的, 显要的, 自负的；要点", "en": ["Having relevant and crucial value; having import."], "enex": ["We thought it important for there to be a fire escape at the back of every building."], "ex": ""}, "how": {"w": "how", "p": "hau", "t": "adv. 如何, 怎样, 多少, 多么\nn. 方式", "g": "", "note": "", "pos": "adv./n.", "zh": "如何, 怎样, 多少, 多么；方式", "en": [], "enex": [], "ex": ""}, "society": {"w": "society", "p": "sә'saiәti", "t": "n. 社会；社交界；交往；社团", "g": "cet4 cet6", "note": "", "pos": "n.", "zh": "社会；社交界；交往；社团", "en": ["A long-standing group of people sharing cultural aspects such as language, dress, norms of behavior and artistic forms.", "A group of people who meet from time to time to engage in a common interest; an association or organization."], "enex": ["This society has been known for centuries for its colorful clothing and tight-knit family structure."], "ex": "It was then that they decided to found a society of didgeridoo-playing unicyclists."}, "isn": {"w": "isn", "p": "", "t": "abbr. 信息系统网络（InformationSystemNetwork）；综合业务网（IntegratedServicesNetwork）；国际信令网（InternationalSignalingNetwork）；内码（internal statement number）", "g": "", "note": "", "pos": "abbr.", "zh": "信息系统网络（InformationSystemNetwork）；综合业务网（IntegratedServicesNetwork）；国际信令网（InternationalSignalingNetwork）；内码（internal statement number）", "en": ["ISO 639-3 language code for Isanzu."], "enex": [], "ex": ""}, "always": {"w": "always", "p": "'ɒ:lweiz", "t": "adv. 总是, 始终", "g": "", "note": "", "pos": "adv.", "zh": "总是, 始终", "en": ["At all times; throughout all time; since the beginning.", "Constantly during a certain period, or regularly at stated intervals (opposed to sometimes or occasionally)."], "enex": ["God is always the same.", "Green has always been my favorite color. I’ve loved it for as long as I can remember."], "ex": "In this street, the shops always close during lunchtime."}, "accepting": {"w": "accepting", "p": "әk'septiŋ", "t": "a. 易接受的；赞同的；[商业]承兑的", "g": "cet4", "note": "", "pos": "a.", "zh": "易接受的；赞同的；[商业]承兑的", "en": ["Characterized by acceptance."], "enex": ["open and accepting"], "ex": "genuinely accepting"}, "supportive": {"w": "supportive", "p": "sә'pɔ:tiv", "t": "a. 支撑, 支承, 资助, 赞助, 支援, 经受, 忍受, 扶养, 证实, 鼓励, 维持, 伴奏", "g": "", "note": "", "pos": "a.", "zh": "支撑, 支承, 资助, 赞助, 支援, 经受, 忍受, 扶养, 证实, 鼓励, 维持, 伴奏", "en": ["Providing support."], "enex": ["I had a very supportive coach who helped me."], "ex": "A supportive teacher makes students feel safe to ask questions."}, "difficult": {"w": "difficult", "p": "'difikәlt", "t": "a. 困难的", "g": "ielts", "note": "", "pos": "a.", "zh": "困难的", "en": ["Hard, not easy, requiring much effort.", "Hard to manage, uncooperative, troublesome."], "enex": ["difficult of accomplishment", "However, the difficult weather conditions will ensure Yunnan has plenty of freshwater."], "ex": "Stop being difficult and eat your broccoli—you know it's good for you."}, "words": {"w": "words", "p": "", "t": "n. 言语；话语；字（word的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "言语；话语；字（word的复数）", "en": ["plural of word"], "enex": ["Words have a longer life than deeds. — Pindar (translated)"], "ex": ""}, "speak": {"w": "speak", "p": "spi:k", "t": "vi. 说, 说话, 演说, 发言\nvt. 说, 讲, 说出", "g": "", "note": "", "pos": "vi./vt.", "zh": "说, 说话, 演说, 发言；说, 讲, 说出", "en": ["To communicate with one's voice, to say words out loud.", "To have a conversation."], "enex": ["I was so surprised I couldn't speak.", "You're speaking too fast."], "ex": "It's been ages since we've spoken."}, "with": {"w": "with", "p": "wið", "t": "prep. 和...在一起, 以, 由于", "g": "", "note": "", "pos": "prep.", "zh": "和...在一起, 以, 由于", "en": [], "enex": [], "ex": ""}, "difficulty": {"w": "difficulty", "p": "'difikәlti", "t": "n. 困难, 难点", "g": "cet4 ielts", "note": "", "pos": "n.", "zh": "困难, 难点", "en": ["The state of being difficult, or hard to do.", "An obstacle that hinders achievement of a goal."], "enex": ["My mom is old and has a lot of difficulty (in) remembering all her grandchildren's names."], "ex": "We faced a difficulty in trying to book a flight so late."}, "for": {"w": "for", "p": "fɒ:", "t": "prep. 为, 因为, 至于\nconj. 因为\n[计] DOS批处理命令:对一组参数重复执行指定的命令", "g": "", "note": "", "pos": "prep./conj./[计]", "zh": "为, 因为, 至于；因为；DOS批处理命令:对一组参数重复执行指定的命令", "en": [], "enex": [], "ex": ""}, "example": {"w": "example", "p": "ig'zæmpl", "t": "n. 例子, 样本, 实例\n[化] 实例", "g": "ielts", "note": "", "pos": "n./[化]", "zh": "例子, 样本, 实例；实例", "en": ["Something that is representative of all such things in a group.", "Something that serves to illustrate or explain a rule."], "enex": ["Nelson Mandela was an example for many to follow."], "ex": ""}, "pause": {"w": "pause", "p": "pɒ:z", "t": "n. 暂停, 中止, 停顿, 间歇, 踌躇, 休止符\nvi. 暂停, 中止, 停顿, 踌躇\n[计] DOS内部命令:暂时停止批处理文件的执行", "g": "cet4 cet6", "note": "", "pos": "n./vi./[计]", "zh": "暂停, 中止, 停顿, 间歇, 踌躇, 休止符；暂停, 中止, 停顿, 踌躇；DOS内部命令:暂时停止批处理文件的执行", "en": ["A temporary stop or rest; an intermission of action; interruption; suspension; cessation.", "A short time for relaxing and doing something else."], "enex": ["to take pause"], "ex": "to give pause"}, "before": {"w": "before", "p": "bi'fɒ:", "t": "prep. 在...之前\nconj. 在...之前\nadv. 在前", "g": "", "note": "", "pos": "prep./conj./adv.", "zh": "在...之前；在...之前；在前", "en": [], "enex": [], "ex": ""}, "saying": {"w": "saying", "p": "'seiiŋ", "t": "n. 叙述, 话, 说, 言论", "g": "ielts", "note": "", "pos": "n.", "zh": "叙述, 话, 说, 言论", "en": ["A proverb or maxim.", "That which is said; an utterance."], "enex": [], "ex": ""}, "word": {"w": "word", "p": "wә:d", "t": "n. 话, 消息, 词, 诺言, 命令\nvt. 用言辞表达\n[计] 字", "g": "", "note": "", "pos": "n./vt./[计]", "zh": "话, 消息, 词, 诺言, 命令；用言辞表达；字", "en": ["The smallest unit of language that has a particular meaning and can be expressed by itself; the smallest discrete, meaningful unit of language. \n\nThe smallest discrete unit of spoken language with a particular meaning, composed of one or more phonemes and one or more morphemes.\n\nThe smallest discrete unit of written language with a particular meaning, composed of one or more letters or symbols and one or more morphemes.\n\nA discrete, meaningful unit of language approved by an authority or native speaker (compare non-word).\n\nA sign used in a sign language."], "enex": [], "ex": ""}, "repeat": {"w": "repeat", "p": "ri'pi:t", "t": "n. 重复, 反复\nvt. 重做, 重复, 复述, 使再现, 复制\nvi. 重复\n[计] 重复", "g": "cet4 cet6 toefl", "note": "", "pos": "n./vt./vi./[计]", "zh": "重复, 反复；重做, 重复, 复述, 使再现, 复制；重复；重复", "en": ["An iteration; a repetition.", "A television program shown after its initial presentation; a rerun."], "enex": ["We gave up after the third repeat because it got boring."], "ex": ""}, "several": {"w": "several", "p": "'sevәrәl", "t": "a. 几个的, 一些的, 各自的\npron. 几个", "g": "ielts", "note": "", "pos": "a./pron.", "zh": "几个的, 一些的, 各自的；几个", "en": ["Separate, distinct; particular. .mw-parser-output .defdate{font-size:smaller}", "A number of different; various."], "enex": [], "ex": ""}, "times": {"w": "times", "p": "taimz", "t": "n. 时代, 境遇, 时报", "g": "ielts", "note": "", "pos": "n.", "zh": "时代, 境遇, 时报", "en": ["plural of time", "The circumstances of a certain time."], "enex": ["It's been ten times more difficult than expected.", "Modern times are so very different from the past."], "ex": "The concept has existed since times unknown."}, "brain": {"w": "brain", "p": "brein", "t": "n. 脑\nvt. 打碎脑部", "g": "cet4 toefl", "note": "", "pos": "n./vt.", "zh": "脑；打碎脑部", "en": ["The control center of the central nervous system of an animal located in the skull, consisting of the cerebrum, cerebellum, and brainstem, which is responsible for perception, cognition, attention, memory, emotion, and action."], "enex": [], "ex": ""}, "nervous": {"w": "nervous", "p": "'nә:vәs", "t": "a. 神经紧张的, 不安的, 神经的\n[医] 神经的; 神经质的, 神经过敏的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[医]", "zh": "神经紧张的, 不安的, 神经的；神经的; 神经质的, 神经过敏的", "en": ["Of sinews and tendons.\n Full of sinews. .mw-parser-output .defdate{font-size:smaller}\n  Having strong or prominent sinews; sinewy, muscular. \n\n Of a piece of writing, literary style etc.: forceful, powerful.", "Full of sinews. .mw-parser-output .defdate{font-size:smaller}"], "enex": [], "ex": ""}, "system": {"w": "system", "p": "'sistәm", "t": "n. 系统, 体系, 制度, 方式, 秩序, 分类原则\n[计] 系统; 体制; 体系", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./[计]", "zh": "系统, 体系, 制度, 方式, 秩序, 分类原则；系统; 体制; 体系", "en": ["A group or set of related things that operate together as a complex whole. .mw-parser-output .defdate{font-size:smaller}", "A set of hardware and software operating in a computer."], "enex": ["the digestive system  the nervous system"], "ex": "There are eight planets in the solar system."}, "beginning": {"w": "beginning", "p": "bi'giniŋ", "t": "n. 开始", "g": "cet4 cet6 ielts", "note": "", "pos": "n.", "zh": "开始", "en": ["The act of doing that which begins anything; commencement of an action, state, or space of time; entrance into being or upon a course; the first act, effort, or state of a succession of acts or states.", "That which is begun; a rudiment or element."], "enex": ["What was the beginning of the dispute?"], "ex": ""}, "something": {"w": "something", "p": "'sʌmθiŋ", "t": "pron. 某事, 某物", "g": "", "note": "", "pos": "pron.", "zh": "某事, 某物", "en": ["An uncertain or unspecified thing; one thing.", "A quality to a moderate degree."], "enex": ["I must have forgotten to pack something, but I can't think what.", "I have something for you in my bag."], "ex": "The performance was something of a disappointment."}};
+const CN = {cet4:'四级',cet6:'六级',ielts:'雅思',toefl:'托福'};
+const COLOR = {cet4:'#16a34a',cet6:'#2563eb',ielts:'#ea580c',toefl:'#9333ea'};
+const sheet=document.getElementById('sheet'), backdrop=document.getElementById('backdrop');
+let autoSpk = true;
+let VOICES = [];
+/* voice source: 'local' (default, reliable offline) or 'net' (higher quality
+   when online, chosen manually via the 🎙 chip); persisted per device */
+let useNetVoice = false;
+try{ useNetVoice = localStorage.getItem('ttsMode')==='net'; }catch(e){}
+function loadVoices(){ try{ if('speechSynthesis' in window){ const vs=speechSynthesis.getVoices()||[]; if(vs.length) VOICES=vs; } }catch(e){} }
+if('speechSynthesis' in window){ loadVoices(); try{ speechSynthesis.onvoiceschanged = loadVoices }catch(e){} }
+/* Chrome often returns an empty voice list until voiceschanged fires;
+   the first taps used to race that load and speak with no usable voice
+   (phone Chrome: silent at first, works later). Wait briefly for it. */
+function ensureVoices(cb){
+  loadVoices();
+  if(VOICES.length || !('speechSynthesis' in window)){ cb(); return; }
+  let done=false;
+  const go=()=>{ if(done) return; done=true; loadVoices(); cb(); };
+  try{
+    const h=()=>{ try{ speechSynthesis.removeEventListener('voiceschanged', h); }catch(e){} go(); };
+    speechSynthesis.addEventListener('voiceschanged', h);
+  }catch(e){}
+  setTimeout(go, 700);
+}
+function _bestEnVoice(localOnly){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  let pool = good.length ? good : en;
+  if(localOnly){ pool = pool.filter(v=>v.localService); if(!pool.length) return null; }
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/microsoft/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = pool.find(p); if(f) return f; }
+  return pool[0];
+}
+/* Ordered, de-duplicated fallback candidates. Crucially this includes an
+   EXPLICIT on-device English voice and an explicit any-English voice
+   before the system default: on Chinese Windows the system default is a
+   Chinese voice and Chrome's unnamed default can be the same failing
+   Google network voice as the first pick, so the old single retry with
+   no voice could fail silently a second time. */
+function _voiceCandidates(){
+  const out=[]; const seen={};
+  const push=(v)=>{
+    const k = v ? (v.voiceURI || (v.name+'|'+v.lang)) : '__default__';
+    if(seen[k]) return; seen[k]=1; out.push(v);
+  };
+  push(pickVoice());
+  push(_bestEnVoice(true));
+  push(_bestEnVoice(false));
+  push(null);
+  return out;
+}
+let _fbAudio = null;
+/* Last resort: an online dictionary pronunciation (Youdao, American,
+   reachable in China without a proxy). This covers desktops whose
+   Windows has no English voice installed and whose only English voice
+   is a Google network voice that cannot be reached. */
+function _playFallbackAudio(w, seq){
+  if(seq!==_speakSeq) return;
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: 在线发音（有道美音）';
+    _fbAudio = new Audio('https://dict.youdao.com/dictvoice?audio='+encodeURIComponent(w)+'&type=2');
+    const p=_fbAudio.play();
+    if(p && p.catch) p.catch(()=>{});
+  }catch(e){}
+}
+function _cleanSpeakText(w){
+  return String(w||'').replace(/\s*\.\.\.\s*/g,' ').replace(/\s+/g,' ').trim();
+}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function pickVoice(){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  // skip known robotic voices when a better one exists
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  const pool = good.length ? good : en;
+  // default: on-device voices (network voices can fail silently when offline);
+  // the 🎙 chip lets the user switch to network voices manually
+  const local = pool.filter(v=>v.localService);
+  const net = pool.filter(v=>!v.localService);
+  const use = useNetVoice ? (net.length?net:pool) : (local.length?local:pool);
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/google/i.test(v.name||'') && /^en/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = use.find(p); if(f) return f; }
+  return use[0];
+}
+let _lastU = null;
+let _speakSeq = 0;
+function _voiceLabel(v){
+  return v ? v.name+' ('+v.lang+', '+(v.localService?'本机':'网络')+')' : '系统默认';
+}
+function speak(raw){
+  const w=_cleanSpeakText(raw);
+  if(!w) return;
+  const seq=++_speakSeq;
+  try{ if(_fbAudio){ _fbAudio.pause(); _fbAudio=null; } }catch(e){}
+  if(!('speechSynthesis' in window)){ _playFallbackAudio(w, seq); return; }
+  ensureVoices(()=>{ if(seq===_speakSeq) _speakAttempt(w, _voiceCandidates(), 0, seq); });
+}
+/* Speak with a fallback chain over explicit voice candidates: if a voice
+   errors or never starts (silent network-voice failure), try the next
+   candidate; if every speechSynthesis voice fails, play an online
+   dictionary pronunciation instead. seq guards against stale attempts
+   from an earlier tap. */
+function _speakAttempt(w, cands, n, seq){
+  if(seq!==_speakSeq) return;
+  if(n>=cands.length){ _playFallbackAudio(w, seq); return; }
+  const v=cands[n];
+  const u = new SpeechSynthesisUtterance(w);
+  u.lang='en-US'; u.rate=.85; u.pitch=1; u.volume=1;
+  if(v) u.voice = v;
+  _lastU = u; /* keep a reference: avoids GC-silenced utterances */
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: '+_voiceLabel(v)+(n>0?'（已自动切换）':'');
+  }catch(e){}
+  let started=false, done=false;
+  const finish=(ok)=>{
+    if(done||seq!==_speakSeq) return; done=true; clearTimeout(to); clearTimeout(to2);
+    if(!ok){
+      try{ speechSynthesis.cancel(); }catch(e){}
+      setTimeout(()=>_speakAttempt(w, cands, n+1, seq), 60);
+    }
+  };
+  u.onstart=()=>{ started=true; };
+  u.onend=()=>finish(true);
+  u.onerror=()=>finish(false);
+  const to=setTimeout(()=>{ if(!started) finish(false); }, 1400); /* no-start => failed */
+  const to2=setTimeout(()=>finish(false), 8000); /* started but never ends => failed */
+  /* Only cancel when something is actually queued: a bare cancel() right
+     before speak() silently swallows the utterance on some Chrome builds.
+     The short delay after a real cancel makes the queue reliable
+     (the Android no-sound bug). */
+  try{ if(speechSynthesis.speaking||speechSynthesis.pending) speechSynthesis.cancel(); }catch(e){}
+  try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){}
+  setTimeout(()=>{ try{ if(seq===_speakSeq){ speechSynthesis.speak(u); if(speechSynthesis.paused) speechSynthesis.resume(); } }catch(e){ finish(false); } }, 90);
+  setTimeout(()=>{ try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){} }, 350);
+}
+function showWord(key, surface){
+  const v=VOCAB[key];
+  let html='';
+  if(v){
+    const tags=v.g?v.g.split(' '):[];
+    html=`<div class="row"><div class="cw">${esc(surface||v.w)}</div><div style="display:flex;align-items:center;gap:4px"><button class="spk" data-say="${esc(v.w)}">\uD83D\uDD0A \u6717\u8BFB</button><span class="x" data-close="1">\u2715</span></div></div>
+    <div class="cp">/${esc(v.p)}/</div>
+    ${v.pos?`<div class="csec"><span class="clab">\u8BCD\u6027</span><span>${esc(v.pos)}</span></div>`:''}
+    <div class="csec"><span class="clab">\u4E2D\u6587\u610F\u601D</span><span>${esc(v.zh||v.t)}</span></div>
+    ${v.en&&v.en.length?`<div class="csec"><span class="clab">\u82F1\u8BED\u91CA\u4E49</span>${v.en.map((d,i)=>`<div class="cen">${i+1}. ${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.enex&&v.enex.length?`<div class="csec"><span class="clab">\u642D\u914D\u7528\u6CD5</span>${v.enex.map(d=>`<div class="cen ex">${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.ex?`<div class="csec"><span class="clab">\u4F8B\u53E5</span><div class="cen ex">${esc(v.ex)}</div></div>`:''}
+    ${v.note?`<div class="note">${esc(v.note)}</div>`:''}
+    ${tags.length?`<div class="tags">${tags.map(t=>`<span class="tag" style="background:${COLOR[t]}">${CN[t]}\u8BCD\u6C47</span>`).join('')}</div>`:''}
+    <div><button class="cpy" data-copy="${esc(v.w)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }else{
+    html=`<div class="row"><div class="cw">${esc(surface||key)}</div><span class="x" data-close="1">\u2715</span></div>
+    <div class="ct" style="color:#a8a29e">\u8BCD\u5E93\u6682\u672A\u6536\u5F55\u8FD9\u4E2A\u8BCD\uFF08\u53EF\u80FD\u662F\u4EBA\u540D\u3001\u5730\u540D\u6216\u4E13\u6709\u540D\u8BCD\uFF09\u3002</div>
+    <div><button class="cpy" data-copy="${esc(surface||key)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }
+  document.getElementById('cardBody').innerHTML=html;
+  sheet.classList.add('open');backdrop.classList.add('open');
+}
+function closeSheet(){sheet.classList.remove('open');backdrop.classList.remove('open')}
+function copyWord(w, btn){
+  const ta=document.createElement('textarea');
+  ta.value=w; ta.style.position='fixed'; ta.style.opacity='0';
+  document.body.appendChild(ta); ta.select();
+  let ok=false;
+  try{ ok=document.execCommand('copy') }catch(e){}
+  document.body.removeChild(ta);
+  if(ok && btn){ const old=btn.textContent; btn.textContent='\u5DF2\u590D\u5236 \u2713'; setTimeout(()=>{ btn.textContent=old },1500) }
+}
+function wordOf(el){
+  const v=VOCAB[el.dataset.k];
+  return v ? v.w : (el.dataset.s || el.textContent);
+}
+/* ---- reading speed timer ---- */
+let spd={on:false};
+function spdFmt(ms){const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function spdStop(rec){
+  if(!spd.on)return;
+  clearInterval(spd.int);
+  const secs=(Date.now()-spd.t0)/1000;
+  spd.btn.textContent='\u23F1 \u6D4B\u901F';spd.btn.classList.remove('running');
+  if(rec&&secs>3){
+    const wpm=Math.round(spd.words/(secs/60));
+    let hist=[];try{hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');}catch(e){}
+    hist.push({d:new Date().toISOString().slice(0,10),t:spd.title,w:wpm});
+    hist=hist.slice(-30);
+    try{localStorage.setItem('readSpeed',JSON.stringify(hist));}catch(e){}
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    spd.res.textContent='本次 '+wpm+' \u8BCD/\u5206 \u00B7 \u7528\u65F6 '+Math.round(secs)+' \u79D2 \u00B7 \u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+  }else{spd.res.textContent='';}
+  spd.on=false;
+}
+function spdToggle(btn){
+  if(spd.on&&spd.btn===btn){spdStop(true);return;}
+  spdStop(true); /* a different article's timer: record the running one first */
+  spd={on:true,t0:Date.now(),words:+btn.dataset.words||0,title:btn.dataset.title||'',btn:btn,res:btn.parentElement.querySelector('.speed-res')};
+  btn.textContent='\u23F9 00:00';btn.classList.add('running');
+  spd.res.textContent='\u8BA1\u65F6\u4E2D\u2026\u8BFB\u5B8C\u70B9\u300C\u7ED3\u675F\u300D';
+  spd.int=setInterval(function(){btn.textContent='\u23F9 '+spdFmt(Date.now()-spd.t0);},500);
+}
+document.addEventListener('click',e=>{
+  const say=e.target.closest('[data-say]');
+  if(say){ speak(say.dataset.say); return }
+  const cp=e.target.closest('[data-copy]');
+  if(cp){ copyWord(cp.dataset.copy, cp); return }
+  if(e.target.closest('[data-close]')){ closeSheet(); return }
+  const tb=e.target.closest('.trbtn');
+  if(tb){
+    const t=document.getElementById(tb.dataset.t);
+    if(t){ const hidden=t.hasAttribute('hidden');
+      if(hidden){ t.removeAttribute('hidden'); tb.textContent='\u6536\u8D77\u8BD1\u6587' }
+      else{ t.setAttribute('hidden',''); tb.textContent='\u8BD1\u6587' } }
+    return;
+  }
+  const zht=e.target.closest('.zh-toggle');
+  if(zht){
+    const p=zht.parentElement.querySelector('.zh');
+    const hidden=p.hasAttribute('hidden');
+    if(hidden){p.removeAttribute('hidden');zht.textContent='\u6536\u8D77\u8BD1\u6587';zht.classList.add('on');}
+    else{p.setAttribute('hidden','');zht.textContent='\u4E2D\u6587\u7FFB\u8BD1';zht.classList.remove('on');}
+    return;
+  }
+  const spb=e.target.closest('.speed-btn');
+  if(spb){ spdToggle(spb); return; }
+  const aspk=e.target.closest('#autospk');
+  if(aspk){
+    autoSpk=!autoSpk;
+    aspk.textContent = autoSpk ? '\uD83D\uDD0A \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5F00' : '\uD83D\uDD07 \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5173';
+    aspk.classList.toggle('off', !autoSpk);
+    return;
+  }
+  const vmode=e.target.closest('#voiceMode');
+  if(vmode){
+    useNetVoice=!useNetVoice;
+    try{ localStorage.setItem('ttsMode', useNetVoice?'net':'local'); }catch(e){}
+    vmode.textContent = useNetVoice ? '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC' : '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u672C\u673A';
+    return;
+  }
+  const w=e.target.closest('.w');
+  if(w){ if(autoSpk) speak(wordOf(w)); showWord(w.dataset.k, w.textContent); return }
+  const vi=e.target.closest('.vitem');
+  if(vi){ if(autoSpk) speak(wordOf(vi)); showWord(vi.dataset.k, vi.dataset.s); return }
+});
+backdrop.addEventListener('click',closeSheet);
+document.querySelectorAll('.chip[data-lv]').forEach(c=>c.addEventListener('click',()=>{
+  const lv=c.dataset.lv;c.classList.toggle('off');
+  document.getElementById('doc').classList.toggle('hide-'+lv, c.classList.contains('off'));
+}));
+/* ---- flashcards ---- */
+const FC = [{"w": "stutter", "p": "'stʌtә", "pos": "n.", "t": "口吃；结结巴巴", "ex": "He tends to stutter when he gets nervous in class.", "ex_zh": "他在课堂上紧张时容易口吃。", "use": "日常和健康话题都常用，作动词指说话卡住、重复音节；也可作名词。", "scenes": [{"scene": "班里一个男孩回答问题时，第一个字重复了好几次才说出来。", "tag": "课堂日常", "q": "What happened when the boy tried to answer?", "ex": "The boy began to stutter on the first word.", "ex_zh": "那个男孩在第一个词上开始口吃。"}, {"scene": "Andy 学说话时偶尔把“妈妈”说成“妈、妈、妈妈”，你耐心等他说完。", "tag": "家庭生活", "q": "How did Andy say the word just now?", "ex": "Andy stuttered a little before he finished the word.", "ex_zh": "Andy 在说完这个词之前有点口吃。"}, {"scene": "你紧张时打电话，第一句话卡了半天才说顺。", "tag": "生活场景", "q": "What happened at the start of your phone call?", "ex": "I stuttered at the start of the phone call.", "ex_zh": "我在电话开头口吃了。"}], "note": "拼写双 t；名词用法 a stutter，如 He has a stutter。", "patterns": [{"k": "紧张时口吃", "v": "stutter when nervous"}, {"k": "有点口吃", "v": "have a slight stutter"}], "cn": "", "trigger": "说话卡住、同一个音重复好几次时，第一时间想到：stutter。", "phrase": false}, {"w": "recover", "p": "ri'kʌvә", "pos": "vt.", "t": "重新获得；恢复；复原；拯救", "ex": "She recovered quickly after a good night of sleep.", "ex_zh": "好好睡了一觉后，她很快恢复了。", "use": "日常口语高频词，指病后、累后或挫折后恢复；也可指找回丢失的东西。", "scenes": [{"scene": "你感冒了三天，今天终于不发烧、能正常上课了。", "tag": "健康日常", "q": "How are you feeling today after three days of flu?", "ex": "I have recovered and can teach as usual today.", "ex_zh": "我已经恢复了，今天能正常上课。"}, {"scene": "跑完步你喘得厉害，坐下休息十分钟呼吸才平下来。", "tag": "健康日常", "q": "What happened after you sat down for ten minutes?", "ex": "I recovered my breath after ten minutes of rest.", "ex_zh": "休息十分钟后，我恢复了呼吸。"}, {"scene": "学生考试失利哭了一场，第二天又打起精神开始订正错题。", "tag": "课堂日常", "q": "How did the student feel the next day?", "ex": "She recovered from the disappointment and started correcting her mistakes.", "ex_zh": "她从失望中恢复过来，开始订正错题。"}], "note": "recover from + 疾病/挫折；不要说 recover back。", "patterns": [{"k": "从疾病中恢复", "v": "recover from an illness"}, {"k": "恢复得快", "v": "recover quickly"}], "cn": "", "trigger": "病好了、累缓过来、情绪平复了时，第一时间想到：recover。", "phrase": false}, {"w": "neurological", "p": ".njurә'lɒdʒikl", "pos": "a.", "t": "神经病学上的", "ex": "The doctor ordered a neurological test for the patient.", "ex_zh": "医生为病人安排了一项神经系统检查。", "use": "医学和新闻报道用语，指与大脑和神经系统有关的，日常口语较少用。", "scenes": [{"scene": "医院里有个科室专门看大脑和神经方面的问题，门口挂着牌子。", "tag": "健康日常", "q": "What kind of problems does that hospital department treat?", "ex": "It treats neurological problems of the brain and nerves.", "ex_zh": "它治疗大脑和神经方面的神经系统问题。"}, {"scene": "新闻里说某种疾病会影响大脑的信号传递，医生在研究原因。", "tag": "生活场景", "q": "How did the news describe the disease?", "ex": "The news called it a neurological disease.", "ex_zh": "新闻称它为一种神经系统疾病。"}], "note": "发音 nyoo-ruh-LOJ-i-kul，重音在 -loj-；词根 neuro- 指神经。", "patterns": [{"k": "神经系统疾病", "v": "a neurological disease"}, {"k": "神经系统检查", "v": "a neurological test"}], "cn": "", "trigger": "谈到大脑、神经系统方面的问题时，第一时间想到：neurological。", "phrase": false}, {"w": "genetic", "p": "dʒi'netik", "pos": "a.", "t": "创始的；遗传的；起源的；遗传学的", "ex": "Eye color is a genetic trait passed from parents to children.", "ex_zh": "眼睛颜色是父母传给孩子的遗传特征。", "use": "健康、科学新闻常用，指基因的、遗传的；日常说“天生的”也常用。", "scenes": [{"scene": "孩子眼睛的颜色和爸爸一模一样，家里人都说这是传下来的。", "tag": "家庭生活", "q": "Why does the child have the same eye color as her father?", "ex": "Eye color is genetic, so she got it from her father.", "ex_zh": "眼睛颜色是遗传的，所以她随了爸爸。"}, {"scene": "医生说有些疾病不是吃出来的，而是出生时就带着的因素决定的。", "tag": "健康日常", "q": "What did the doctor say about the cause of the disease?", "ex": "The doctor said the disease has a genetic cause.", "ex_zh": "医生说这种疾病有遗传方面的原因。"}], "note": "名词是 gene（基因）；genetic 是形容词，别和 general 混。", "patterns": [{"k": "遗传因素", "v": "genetic factors"}, {"k": "遗传病", "v": "a genetic disease"}], "cn": "", "trigger": "特点或疾病是父母传下来、出生就带着时，第一时间想到：genetic。", "phrase": false}, {"w": "condition", "p": "kәn'diʃәn", "pos": "n.", "t": "情况；条件", "ex": "His heart condition means he must avoid heavy exercise.", "ex_zh": "他的心脏状况意味着他必须避免剧烈运动。", "use": "健康话题常用，指身体的健康状况或某种疾病；也可指“条件”。", "scenes": [{"scene": "爷爷心脏不太好，医生叮嘱他不能爬高楼、不能太累。", "tag": "家庭生活", "q": "Why must Grandpa avoid climbing stairs?", "ex": "His heart condition makes heavy exercise dangerous.", "ex_zh": "他的心脏状况使剧烈运动变得危险。"}, {"scene": "体检报告说你的身体整体不错，只要注意睡眠。", "tag": "健康日常", "q": "What did the health report say about you?", "ex": "The report says I am in good condition overall.", "ex_zh": "报告说我整体身体状况良好。"}], "note": "condition 还有“条件”义，如 under one condition；健康语境里指状况/疾病。", "patterns": [{"k": "心脏状况", "v": "a heart condition"}, {"k": "身体状况良好", "v": "in good condition"}], "cn": "可数名词", "trigger": "谈某人的身体状况或长期疾病时，第一时间想到：condition。", "phrase": false}, {"w": "treatment", "p": "'tri:tmәnt", "pos": "n.", "t": "治疗；待遇；处理", "ex": "The new treatment helped many patients feel better.", "ex_zh": "这种新疗法帮助许多病人感觉好转。", "use": "医疗和日常都常用，指治疗或疗法；也可指对待某人的方式。", "scenes": [{"scene": "医院给病人换了一种新的治法，几周后症状明显减轻。", "tag": "健康日常", "q": "What helped the patient feel better in a few weeks?", "ex": "The new treatment helped the patient feel better.", "ex_zh": "这种新疗法帮助病人感觉好转。"}, {"scene": "你牙疼去看牙医，医生说需要做几次才能治好。", "tag": "健康日常", "q": "What did the dentist say about your tooth?", "ex": "The dentist said my tooth needs several treatments.", "ex_zh": "牙医说我的牙需要治疗几次。"}], "note": "动词是 treat；treatment for + 疾病，如 treatment for flu。", "patterns": [{"k": "接受治疗", "v": "receive treatment"}, {"k": "一种新疗法", "v": "a new treatment"}], "cn": "可数 & 不可数：可数时指「具体的治疗方法/疗程」；不可数时指「治疗（泛指）」", "trigger": "生病去医院、用某种方法治时，第一时间想到：treatment。", "phrase": false}, {"w": "technique", "p": "tek'ni:k", "pos": "n.", "t": "技巧；技术；方法", "ex": "She uses a simple technique to remember new words.", "ex_zh": "她用一种简单的方法来记新单词。", "use": "学习、运动、艺术等场合常用，指具体的技巧或方法，比 method 更强调手法。", "scenes": [{"scene": "你教学生用画思维导图的方法记单词，他们记得快多了。", "tag": "课堂日常", "q": "How do your students remember words faster now?", "ex": "They use a mind-map technique to remember words.", "ex_zh": "他们用思维导图技巧来记单词。"}, {"scene": "游泳教练纠正了你的划水动作，游起来立刻省力了。", "tag": "健康日常", "q": "What did the coach change about your swimming?", "ex": "The coach improved my swimming technique.", "ex_zh": "教练改进了我的游泳技巧。"}], "note": "发音 tek-NEEK，重音在后；拼写 -ique 结尾，别写成 technic。", "patterns": [{"k": "记忆技巧", "v": "a memory technique"}, {"k": "改进技巧", "v": "improve your technique"}], "cn": "可数名词", "trigger": "做事有具体手法、窍门时，第一时间想到：technique。", "phrase": false}, {"w": "reduce", "p": "ri'dju:s", "pos": "vt.", "t": "减少；分解；降低；使衰退；把...分解；把...归纳", "ex": "Drinking less coffee can reduce your headaches.", "ex_zh": "少喝咖啡可以减轻你的头痛。", "use": "日常和正式场合都高频，指减少数量、程度或风险。", "scenes": [{"scene": "你把每天的咖啡从三杯减到一杯，晚上睡得踏实多了。", "tag": "健康日常", "q": "What changed after you drank less coffee?", "ex": "Drinking less coffee reduced my sleep problems.", "ex_zh": "少喝咖啡减轻了我的睡眠问题。"}, {"scene": "学校要求减少作业量，学生晚上能早点休息。", "tag": "课堂日常", "q": "What did the school ask teachers to do with homework?", "ex": "The school asked teachers to reduce the amount of homework.", "ex_zh": "学校要求老师减少作业量。"}, {"scene": "超市打折，同样一袋米便宜了十块钱。", "tag": "生活场景", "q": "What happened to the price of the rice?", "ex": "The supermarket reduced the price of the rice.", "ex_zh": "超市降低了这袋米的价格。"}], "note": "reduce to 表示“减到”，reduce by 表示“减了多少”，别混。", "patterns": [{"k": "减少风险", "v": "reduce the risk"}, {"k": "降价", "v": "reduce the price"}], "cn": "", "trigger": "数量、程度、价格往下减时，第一时间想到：reduce。", "phrase": false}, {"w": "therapy", "p": "'θerәpi", "pos": "n.", "t": "治疗", "ex": "Speech therapy helped the little girl speak clearly.", "ex_zh": "语言治疗帮助小女孩把话说清楚了。", "use": "健康话题常用，指治疗、疗法，尤其康复、心理、语言方面的治疗。", "scenes": [{"scene": "小女孩说话不清楚，每周去医院做语言方面的训练，慢慢进步了。", "tag": "家庭生活", "q": "What is helping the little girl speak more clearly?", "ex": "Speech therapy is helping her speak more clearly.", "ex_zh": "语言治疗正在帮助她把话说得更清楚。"}, {"scene": "朋友压力大、睡不着，开始定期找专业人士聊聊疏导情绪。", "tag": "生活场景", "q": "What is your friend doing to deal with stress?", "ex": "She is having therapy to deal with stress.", "ex_zh": "她在接受心理治疗来应对压力。"}], "note": "therapist 是治疗师；therapy 偏康复/心理/语言，treatment 更泛指医疗治疗。", "patterns": [{"k": "语言治疗", "v": "speech therapy"}, {"k": "接受治疗", "v": "have therapy"}], "cn": "可数 & 不可数：可数时指「一种疗法」；不可数时指「治疗/理疗（泛指）」", "trigger": "靠专业训练或疏导慢慢康复时，第一时间想到：therapy。", "phrase": false}, {"w": "supportive", "p": "sә'pɔ:tiv", "pos": "a.", "t": "支撑；支承；资助；赞助；支援；经受；忍受；扶养；证实；鼓励；维持；伴奏", "ex": "A supportive teacher makes students feel safe to ask questions.", "ex_zh": "一位支持学生的老师会让学生敢于提问。", "use": "谈人际关系、课堂和职场氛围时常用，指给人支持和鼓励的。", "scenes": [{"scene": "学生答错了你也不批评，而是鼓励他再想想，班里气氛很安心。", "tag": "课堂日常", "q": "How would students describe your classroom atmosphere?", "ex": "They would say the classroom feels supportive.", "ex_zh": "他们会说这个课堂让人感到被支持。"}, {"scene": "你备课到很晚，家人主动带孩子、做晚饭，让你专心工作。", "tag": "家庭生活", "q": "How does your family help when you prepare lessons late?", "ex": "My family is very supportive when I work late.", "ex_zh": "我工作到很晚时，家人非常支持我。"}], "note": "supportive of + 人/事，如 supportive of her students。", "patterns": [{"k": "支持的氛围", "v": "a supportive atmosphere"}, {"k": "非常支持", "v": "very supportive"}], "cn": "", "trigger": "身边的人鼓励你、给你兜底时，第一时间想到：supportive。", "phrase": false}, {"w": "onset", "p": "'ɒnset", "pos": "n.", "t": "开始；攻击；进攻", "ex": "At the onset of winter, we put away the summer clothes.", "ex_zh": "冬天刚开始时，我们把夏天的衣服收了起来。", "use": "偏正式，新闻和医学里常用，指某事的开始阶段，尤其疾病发作之初。", "scenes": [{"scene": "秋天刚到，你就把厚外套找出来，夏天的裙子收进柜子。", "tag": "家庭生活", "q": "When do you put away summer clothes?", "ex": "At the onset of autumn, I put away summer clothes.", "ex_zh": "秋天刚开始时，我把夏天的衣服收起来。"}, {"scene": "孩子刚开始发烧时你就量了体温，及早发现了不对劲。", "tag": "健康日常", "q": "When did you first take his temperature?", "ex": "I took his temperature at the onset of the fever.", "ex_zh": "发烧刚开始时我就给他量了体温。"}], "note": "固定搭配 at the onset of；比 beginning 更正式。", "patterns": [{"k": "在……开始时", "v": "at the onset of ..."}, {"k": "发病初期", "v": "the onset of the illness"}], "cn": "可数名词（常用单数）", "trigger": "某件事刚开始、尤其疾病刚发作时，第一时间想到：onset。", "phrase": false}, {"w": "go through a period of", "p": "", "pos": "短语", "t": "经历一段……时期", "ex": "Many new teachers go through a period of nervousness in their first term.", "ex_zh": "许多新老师在第一个学期都会经历一段紧张期。", "use": "日常口语和书面都常用，讲人生中一段暂时的阶段，常带“熬过去”的意味。", "scenes": [{"scene": "Andy 刚上幼儿园那几周，每天早上都哭着不肯进门，过了一个月才慢慢好了。", "tag": "家庭生活", "q": "What happened to Andy in his first weeks at kindergarten?", "ex": "Andy went through a period of crying every morning at kindergarten.", "ex_zh": "Andy 经历了一段每天早上在幼儿园哭闹的时期。"}, {"scene": "班里一个学生上学期成绩下滑、情绪低落，这学期状态又回来了。", "tag": "课堂日常", "q": "How would you describe that student last term?", "ex": "He went through a period of low grades and bad moods last term.", "ex_zh": "他上学期经历了一段成绩下滑、情绪低落的时期。"}], "note": "go through 本义“穿过”，引申为“经历”；后面接名词，如 a period of change。", "patterns": [{"k": "经历一段时期", "v": "go through a period of ..."}, {"k": "熬过艰难阶段", "v": "go through a difficult period"}], "cn": "", "trigger": "一段暂时的状态持续几周、后来又过去了时，第一时间想到：go through a period of。", "phrase": true}, {"w": "run in families", "p": "", "pos": "短语", "t": "在家族中遗传；家族中常见", "ex": "Good eyesight does not run in my family, sadly.", "ex_zh": "可惜，好视力在我们家并不遗传。", "use": "日常口语常用，谈遗传的体质、性格或疾病；单数家庭说 runs in the family。", "scenes": [{"scene": "你、妈妈和外婆都有偏头痛，一家人里好几个都有这个毛病。", "tag": "家庭生活", "q": "Why do you, your mother and your grandmother all get headaches?", "ex": "Migraines run in our family.", "ex_zh": "偏头痛在我们家是遗传的。"}, {"scene": "同事一家三代都是高个子，孩子才十岁就快赶上妈妈了。", "tag": "职场日常", "q": "Why is her ten-year-old already so tall?", "ex": "Being tall runs in her family.", "ex_zh": "个子高是她们家遗传的。"}], "note": "主语是特点/疾病本身，不是人；单数主语动词加 s，如 Diabetes runs in his family。", "patterns": [{"k": "在家里遗传", "v": "run in the family"}, {"k": "家族中常见", "v": "run in families"}], "cn": "", "trigger": "家里好几代人都有同一个特点或毛病时，第一时间想到：run in families。", "phrase": true}, {"w": "be more likely to", "p": "", "pos": "短语", "t": "更有可能做……", "ex": "You are more likely to catch a cold if you do not sleep enough.", "ex_zh": "如果你睡眠不足，就更有可能感冒。", "use": "新闻、健康报道和日常都极常用，比较两种可能性大小；反义是 be less likely to。", "scenes": [{"scene": "天气预报说今晚降温，你提醒学生多穿一件，不然容易着凉。", "tag": "课堂日常", "q": "What may happen to students who wear too little tonight?", "ex": "They are more likely to catch a cold tonight.", "ex_zh": "他们今晚更有可能感冒。"}, {"scene": "你发现坐前排的学生听课更专注，成绩也往往更好。", "tag": "课堂日常", "q": "How do students in the front row usually do in class?", "ex": "Students in the front row are more likely to stay focused.", "ex_zh": "坐前排的学生更有可能保持专注。"}], "note": "likely 后面接 to do，不接 that 从句的口语说法虽有但正式写作优先 to do。", "patterns": [{"k": "更有可能", "v": "be more likely to do ..."}, {"k": "不太可能", "v": "be less likely to do ..."}], "cn": "", "trigger": "比较两边、哪边发生的机会更大时，第一时间想到：be more likely to。", "phrase": true}, {"w": "depend on whether", "p": "", "pos": "短语", "t": "取决于是否……", "ex": "Our picnic plan depends on whether it rains on Saturday.", "ex_zh": "我们的野餐计划取决于周六是否下雨。", "use": "日常和书面都常用，引出决定结果的那个条件；whether 后面接完整小句。", "scenes": [{"scene": "周末要不要带 Andy 去公园，你得先看天气预报有没有雨。", "tag": "家庭生活", "q": "What will decide your weekend plan for Andy?", "ex": "It depends on whether it rains this weekend.", "ex_zh": "这取决于这个周末是否下雨。"}, {"scene": "学生问明天要不要听写，你说看今天的单词背得怎么样。", "tag": "课堂日常", "q": "What will decide if there is a dictation tomorrow?", "ex": "It depends on whether you learn the words today.", "ex_zh": "这取决于你们今天是否把单词背下来。"}], "note": "depend on 后面也可以直接接名词，如 depend on the weather；接小句时用 whether，不用 if（正式）。", "patterns": [{"k": "取决于是否", "v": "depend on whether ..."}, {"k": "看情况", "v": "It depends."}], "cn": "", "trigger": "结果要看某个条件成不成立时，第一时间想到：depend on whether。", "phrase": true}];
+let fcDeck=[], fcTotal=0;
+/* fcMode: 'en2zh' = see English, recall Chinese (recognition);
+   'zh2en' = see Chinese, say the English (production) */
+let fcMode='zh2en';
+try{fcMode=localStorage.getItem('fcMode2')||'zh2en';}catch(e){}
+const fccard=document.getElementById('fccard');
+function fcShuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t}return a}
+function fcStart(){
+  fcDeck=fcShuffle(FC.map((c,i)=>i));
+  fcTotal=fcDeck.length;
+  const d=document.getElementById('fcdone'); d.setAttribute('hidden','');
+  fccard.style.display=''; document.getElementById('fcctl').style.display='';
+  fcShow();
+}
+function fcShow(){
+  fccard.classList.remove('flipped');
+  const c=FC[fcDeck[0]];
+  const pp=[]; if(c.p)pp.push('/'+c.p+'/'); if(c.pos)pp.push(c.pos);
+  if(fcMode==='zh2en'){
+    /* production mode: see Chinese, recall the English */
+    document.getElementById('fcw').textContent=c.t;
+    document.getElementById('fcp').textContent=c.pos||'';
+    document.getElementById('fct').textContent=c.w;
+  }else{
+    document.getElementById('fcw').textContent=c.w;
+    document.getElementById('fcp').textContent=c.p?'/'+c.p+'/':'';
+    document.getElementById('fct').textContent=c.t;
+  }
+  document.getElementById('fcpp').textContent=pp.join(' ');
+  const fccnEl=document.getElementById('fccn');
+  if(c.cn){fccnEl.textContent=c.cn;fccnEl.style.display='block'}else{fccnEl.textContent='';fccnEl.style.display='none'}
+  document.getElementById('fcgloss').textContent=(fcMode==='zh2en')?(c.zh||c.t||''):'';
+  document.getElementById('fcex').textContent=c.ex?('e.g. '+c.ex):'';
+  document.getElementById('fcexzh').textContent=c.ex_zh||'';
+  document.getElementById('fcuse').textContent=c.use?('💡 场合：'+c.use):'';
+  /* Situation Activation Cards: in zh2en mode the front shows ONLY
+     life scenes + a guiding question (no gloss, no target word, and
+     scene text/questions never contain the target word) so the learner
+     must retrieve the word and say a full sentence before flipping.
+     The back then gives the word, one model sentence per scene, usage
+     patterns, a memory trigger and a caution. Scene-less cards keep
+     the classic layout. */
+  const sc=c.scenes||[];
+  const inner=fccard.querySelector('.fcinner');
+  const fr=fccard.querySelector('.fcfront'), bk=fccard.querySelector('.fcback');
+  const tall=sc.length>0;
+  inner.classList.remove('t2','t3');
+  if(tall) inner.classList.add(sc.length>=3?'t3':'t2');
+  document.getElementById('fcw').classList.toggle('small',tall&&fcMode==='zh2en');
+  fr.classList.toggle('tall',tall);
+  bk.classList.toggle('tall',tall);
+  const fs=document.getElementById('fcscenes');
+  if(tall&&fcMode==='zh2en'){
+    document.getElementById('fcw').textContent='🎬 情景激活卡';
+    document.getElementById('fcp').textContent='卡片正面 · 先回忆，不看答案';
+    fs.innerHTML=sc.map((s,i)=>'<div class="fcsc1"><span class="stag">情景 '+(i+1)
+      +(s.tag?' · '+esc(s.tag):'')+'</span><br>'+esc(s.scene)
+      +'<span class="sqq">'+esc(s.q)+'</span></div>').join('')
+      +'<div class="fcfoot">目标词汇：<b>＿＿＿＿</b><br>先自己说出完整句子，再翻到背面。</div>';
+    fs.style.display='';
+  }else{ fs.innerHTML=''; fs.style.display='none'; }
+  const exEl=document.getElementById('fcex'), exzEl=document.getElementById('fcexzh'),
+        useEl=document.getElementById('fcuse');
+  const bs=document.getElementById('fcscb');
+  if(tall){
+    exEl.style.display='none'; exzEl.style.display='none'; useEl.style.display='none';
+    bs.innerHTML='<div class="fcsc-t" style="color:#047857">🎬 场景范句（对照你刚才说的句子）</div>'
+      +sc.map((s,i)=>'<div class="fcsc1"><span class="stag" style="background:#d1fae5;color:#065f46">情景 '+(i+1)+'</span><br><span class="sex">'+esc(s.ex)+'</span>'
+      +'<span class="sezh">'+esc(s.ex_zh)+'</span></div>').join('');
+    bs.style.display='';
+  }else{
+    exEl.style.display=''; exzEl.style.display=''; useEl.style.display='';
+    bs.innerHTML=''; bs.style.display='none';
+  }
+  const pt=document.getElementById('fcpat');
+  if(tall&&(c.patterns||[]).length){
+    pt.innerHTML='<div class="fcsc-t" style="color:#047857">🧭 使用场景</div>'
+      +c.patterns.map(p=>'<div class="fcpat1">• <b>'+esc(p.k)+'</b>：'+esc(p.v)+'</div>').join('');
+    pt.style.display='';
+  }else{ pt.innerHTML=''; pt.style.display='none'; }
+  const tg=document.getElementById('fctrig');
+  if(tall&&c.trigger){ tg.innerHTML='<b>🎯 记忆触发点</b><br>'+esc(c.trigger); tg.style.display=''; }
+  else{ tg.innerHTML=''; tg.style.display='none'; }
+  const nt=document.getElementById('fcnote');
+  if(c.note){ nt.textContent='⚠️ 注意：'+c.note; nt.style.display=''; }
+  else{ nt.textContent=''; nt.style.display='none'; }
+  document.getElementById('fcprog').textContent=
+    (fcTotal-fcDeck.length+1)+' / '+fcTotal+' · \u5269\u4F59 '+fcDeck.length;
+}
+function fcNext(known){
+  const cur=fcDeck.shift();
+  if(!known) fcDeck.push(cur);
+  if(!fcDeck.length){
+    fccard.style.display='none'; document.getElementById('fcctl').style.display='none';
+    const d=document.getElementById('fcdone'); d.removeAttribute('hidden');
+    d.querySelector('.fdmsg').textContent='\uD83C\uDF89 \u672C\u8F6E\u5B8C\u6210\uFF01\u5171 '+fcTotal+' \u4E2A\u5355\u8bcd/\u77ed\u8bed';
+    return;
+  }
+  fcShow();
+}
+if(fccard && FC.length){
+  fccard.addEventListener('click',e=>{
+    if(e.target.closest('#fcspk'))return;
+    fccard.classList.toggle('flipped');
+  });
+  document.getElementById('fcspk').addEventListener('click',e=>{e.stopPropagation();speak(FC[fcDeck[0]].w)});
+  document.getElementById('fcYes').addEventListener('click',()=>fcNext(true));
+  document.getElementById('fcNo').addEventListener('click',()=>fcNext(false));
+  document.getElementById('fcrestart').addEventListener('click',fcStart);
+  const fcmodeBtn=document.getElementById('fcmode');
+  const fcsub=document.getElementById('fcsub');
+  function fcRenderMode(){
+    const zh2en = fcMode==='zh2en';
+    fcmodeBtn.textContent = zh2en ? '\uD83D\uDD01 \u5207\u5230\u82F1\u2192\u6C49' : '\uD83D\uDD01 \u5207\u5230\u6C49\u2192\u82F1';
+    fcsub.childNodes[0].textContent = zh2en
+      ? '\u770B\u4E2D\u6587\u8BF4\u82F1\u6587\uFF0C\u70B9\u5361\u7247\u7FFB\u9762\u6838\u5BF9\uFF1B'
+      : '\u70B9\u5361\u7247\u7FFB\u9762\u770B\u91CA\u4E49\uFF1B';
+  }
+  if(fcmodeBtn){
+    fcRenderMode();
+    fcmodeBtn.addEventListener('click',()=>{
+      fcMode = fcMode==='en2zh' ? 'zh2en' : 'en2zh';
+      try{localStorage.setItem('fcMode2',fcMode);}catch(e){}
+      fcRenderMode(); fcStart();
+    });
+  }
+  fcStart();
+}
+/* ---- quiz: semantic cloze ---- */
+document.querySelectorAll('.quiz').forEach(function(qz){
+  const qs=qz.querySelectorAll('.q'); let done=0, right=0;
+  const scoreEl=qz.querySelector('.qscore');
+  qs.forEach(function(q){
+    const ans=+q.dataset.ans;
+    q.querySelectorAll('.qo').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        if(q.dataset.done)return; q.dataset.done='1';
+        const pick=+btn.dataset.i, opts=q.querySelectorAll('.qo');
+        opts[ans].classList.add('ok');
+        if(pick===ans)right++; else btn.classList.add('bad');
+        q.querySelector('.qexp').hidden=false;
+        done++;
+        scoreEl.textContent = done===qs.length
+          ? ('本轮得分：'+right+' / '+qs.length+(right===qs.length?' \uD83C\uDF89 全对！':'，继续加油'))
+          : ('已答 '+done+' / '+qs.length+'，答对 '+right+' 题');
+      });
+    });
+  });
+});
+/* ---- trans: CN->EN reveal ---- */
+document.querySelectorAll('.tshow').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    const ans=btn.parentElement.querySelector('.tans');
+    ans.hidden=!ans.hidden;
+    btn.textContent=ans.hidden?'\u663E\u793A\u7B54\u6848':'\u6536\u8D77\u7B54\u6848';
+  });
+});
+/* ---- voice mode chip: reflect persisted choice on load ---- */
+try{
+  const vm0=document.getElementById('voiceMode');
+  if(vm0&&useNetVoice)vm0.textContent='\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC';
+}catch(e){}
+/* ---- speed timer: show historical best on load ---- */
+try{
+  const hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');
+  if(hist.length){
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    document.querySelectorAll('.speed-res').forEach(function(r){
+      r.textContent='\u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+    });
+  }
+}catch(e){}
+</script>
+</body></html>
