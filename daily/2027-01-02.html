@@ -1,0 +1,736 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>每日英语精读 2027-01-02 · 每日英语精读</title>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem('erdTheme')||'paper'}catch(e){}</script>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{--tbg:#e8e2d6;--tpaper:#fafaf9;--tink:#1c1917;--tsub:#78716c}
+html{background:var(--tbg)}
+html[data-theme="cream"]{--tbg:#eadfc6;--tpaper:#fdf6e0;--tink:#43301b;--tsub:#8a6d3b}
+html[data-theme="mint"]{--tbg:#cfe7d8;--tpaper:#f1f9f3;--tink:#173d2a;--tsub:#4c7a63}
+html[data-theme="sky"]{--tbg:#cfdff0;--tpaper:#f3f8fd;--tink:#1d3557;--tsub:#54708c}
+html[data-theme="rose"]{--tbg:#eed2d6;--tpaper:#fdf3f4;--tink:#55262c;--tsub:#96666c}
+html[data-theme="lav"]{--tbg:#d8d0ee;--tpaper:#f7f5fd;--tink:#372b52;--tsub:#6f6391}
+html[data-theme="peach"]{--tbg:#f2d7bf;--tpaper:#fdf5ea;--tink:#54331d;--tsub:#97714f}
+html[data-theme="night"]{--tbg:#101114;--tpaper:#22242a;--tink:#e9e3d3;--tsub:#a49e8f}
+html[data-theme="night"] .card,html[data-theme="night"] .fcfront,html[data-theme="night"] .fcback,html[data-theme="night"] .q,html[data-theme="night"] .stats,html[data-theme="night"] .vitem,html[data-theme="night"] .qo{color:#1c1917}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+body{font-family:-apple-system,'PingFang SC','Microsoft YaHei',sans-serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.75;padding:0 0 120px;max-width:760px;margin:0 auto;box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18)}
+header{padding:22px 18px 14px;background:linear-gradient(135deg,#1e3a5f,#0f766e);color:#fff}
+header h1{font-size:21px;line-height:1.4;margin-bottom:8px}
+header .meta{font-size:12.5px;opacity:.85}
+.stats{display:flex;gap:8px;padding:12px 14px;flex-wrap:wrap;background:#fff;
+border-bottom:1px solid #e7e5e4;position:sticky;top:0;z-index:5}
+.chip{font-size:12.5px;padding:4px 10px;border-radius:20px;border:1.5px solid;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d;border-color:#16a34a;background:#f0fdf4}
+.chip-cet6{color:#1d4ed8;border-color:#2563eb;background:#eff6ff}
+.chip-ielts{color:#c2410c;border-color:#ea580c;background:#fff7ed}
+.chip-toefl{color:#7e22ce;border-color:#9333ea;background:#faf5ff}
+#doc.hide-cet4 .lv-cet4,#doc.hide-cet6 .lv-cet6,#doc.hide-ielts .lv-ielts,#doc.hide-toefl .lv-toefl
+{background:none!important;border-bottom:none!important;color:inherit!important}
+article{padding:6px 18px}
+.intro{font-size:14px;color:#57534e;background:#f5f5f4;border-left:3px solid #0f766e;
+padding:10px 12px;margin:14px 0;border-radius:0 8px 8px 0}
+p.para{margin:13px 0;font-size:16.5px}
+.speaker{font-weight:700;color:#0f766e;font-size:14px;margin-right:6px}
+.w{cursor:pointer;border-radius:3px;padding:0 1px}
+.w:active{background:#fde68a!important}
+.lv-cet4{background:rgba(22,163,74,.13);border-bottom:2px solid #16a34a}
+.lv-cet6{background:rgba(37,99,235,.12);border-bottom:2px solid #2563eb}
+.lv-ielts{background:rgba(234,88,12,.13);border-bottom:2px solid #ea580c}
+.lv-toefl{background:rgba(147,51,234,.12);border-bottom:2px solid #9333ea}
+h2.sec{font-size:17px;margin:30px 0 6px;padding-top:18px;border-top:1px solid #e7e5e4}
+.sec-sub{font-size:12.5px;color:#78716c;margin-bottom:10px}
+.vgroup{margin-bottom:14px}
+.vgroup>h3{font-size:14px;margin:10px 0 6px;display:flex;align-items:center;gap:8px}
+.vgroup>h3 .dot{width:10px;height:10px;border-radius:50%;display:inline-block}
+.vitem{display:flex;gap:10px;align-items:baseline;padding:8px 10px;background:#fff;
+border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px;cursor:pointer}
+.vitem .vw{font-weight:700;font-size:15px;min-width:110px;color:#1c1917}
+.vitem .vp{font-size:12px;color:#a8a29e;min-width:90px}
+.vitem .vt{font-size:13px;color:#57534e;flex:1}
+#sheet{position:fixed;top:0;left:0;right:0;bottom:0;z-index:50;display:flex;align-items:center;justify-content:center;
+padding:18px;opacity:0;pointer-events:none;transition:opacity .2s ease}
+#sheet.open{opacity:1;pointer-events:auto}
+#backdrop{position:fixed;top:0;left:0;right:0;bottom:0;background:rgba(0,0,0,.35);z-index:40;display:none}
+#backdrop.open{display:block}
+.card{background:#fff;border-radius:18px;padding:24px 20px 28px;max-height:78vh;overflow:auto;
+width:100%;max-width:520px;box-shadow:0 12px 40px rgba(0,0,0,.25);
+overflow-wrap:break-word;word-break:break-word}
+@media (max-width:640px){
+  #sheet{padding:12px;align-items:center}
+  .card{max-width:none;width:calc(100vw - 24px);max-height:86vh;padding:22px 18px 26px;border-radius:16px}
+  .card .cw{font-size:28px}
+  .card .cp{font-size:15px}
+  .csec{font-size:16px;line-height:1.8}
+  .clab{font-size:13px;padding:2px 10px}
+  .card .spk{font-size:17px;padding:10px 20px}
+  .card .cpy{font-size:16px;padding:12px 22px}
+  .card .x{font-size:30px;padding:8px 12px}
+}
+.card .cw{font-size:27px;font-weight:800;line-height:1.3}
+.card .cp{color:#78716c;font-size:14px;margin:4px 0 10px}
+.csec{margin-top:10px;font-size:15px;line-height:1.75}
+.clab{display:inline-block;font-size:12px;color:#fff;background:#a8a29e;border-radius:8px;
+padding:1px 9px;margin-right:8px;vertical-align:2px}
+.cen{margin-top:3px;color:#44403c}
+.cen.ex{color:#78716c;font-style:italic}
+.card .ct{font-size:17px;line-height:2;white-space:pre-line}
+.card .tags{margin-top:12px;display:flex;gap:8px;flex-wrap:wrap}
+.card .tag{font-size:13px;padding:4px 12px;border-radius:12px;color:#fff}
+.card .note{font-size:13px;color:#a8a29e;margin-top:8px}
+.card .row{display:flex;justify-content:space-between;align-items:center;gap:8px}
+.card .x{font-size:26px;color:#a8a29e;cursor:pointer;padding:10px 14px}
+.card .spk{font-size:16px;color:#0f766e;border:1.5px solid #0f766e;border-radius:10px;
+padding:9px 18px;cursor:pointer;background:#fff}
+.card .spk:active{background:#f0fdfa}
+.card .cpy{display:inline-block;margin-top:12px;font-size:15px;color:#fff;background:#e60012;
+border:0;border-radius:10px;padding:10px 20px;cursor:pointer}
+.card .cpy:active{opacity:.85}
+.review{margin:26px 0 10px}
+.fcwrap{max-width:520px;margin:0 auto}
+.fccard{perspective:800px;cursor:pointer}
+.fcinner{position:relative;height:250px;transform-style:preserve-3d;transition:transform .35s}
+.fccard.flipped .fcinner{transform:rotateY(180deg)}
+.fcfront,.fcback{position:absolute;inset:0;backface-visibility:hidden;
+-webkit-backface-visibility:hidden;background:#fff;border:1.5px solid #e7e5e4;
+border-radius:16px;display:flex;flex-direction:column;align-items:center;
+justify-content:center;gap:6px;padding:20px;text-align:center}
+.fcback{transform:rotateY(180deg);background:#f0fdfa}
+.fcw{font-size:30px;font-weight:800;line-height:1.3}
+.fcp{color:#78716c;font-size:15px}
+.fct{font-size:18px;line-height:1.8}
+.fcback .spk{margin-top:8px}
+.fcctl{display:flex;align-items:center;justify-content:space-between;margin-top:12px}
+.fcctl button{font-size:15px;border-radius:12px;padding:10px 22px;cursor:pointer;border:1.5px solid}
+#fcNo{color:#b91c1c;border-color:#fca5a5;background:#fef2f2}
+#fcYes{color:#15803d;border-color:#86efac;background:#f0fdf4}
+.fcctl button:active{opacity:.7}
+.fcprog{font-size:13px;color:#78716c}
+.fcpp{color:#78716c;font-size:13px}
+.fccn{font-size:12px;color:#0f766e;background:#fff;border:1px solid #99f6e4;border-radius:8px;padding:3px 10px;line-height:1.55;display:none}
+.fcex{font-size:13.5px;font-style:italic;color:#44403c;line-height:1.7;padding:0 8px}
+.fcexzh{font-size:13px;color:#78716c}
+.fcuse{font-size:13px;color:#0f766e;margin-top:4px;line-height:1.6}
+.fcinner.t2{height:520px}
+.fcinner.t3{height:640px}
+.fcfront.tall,.fcback.tall{justify-content:flex-start;overflow-y:auto;padding-top:16px}
+.fcfront.tall{padding-top:42px}
+.fcgloss{color:#57534e;font-size:16px;margin-top:2px}
+.fcscenes{width:100%;text-align:left;margin-top:10px}
+.fcsc-t{font-size:12.5px;font-weight:700;color:#b91c1c;margin-bottom:2px;text-align:center;line-height:1.6}
+.fcsc1{background:#fff7ed;border:1px solid #fed7aa;border-radius:10px;padding:8px 10px;margin:6px 0;font-size:13px;line-height:1.65;text-align:left}
+.fcsc1 .sqq{display:block;margin-top:2px;font-style:italic;color:#44403c}
+.fcsc1 .stw{display:block;margin-top:4px;color:#b91c1c;font-size:12.5px;font-weight:700}
+.fcscb{width:100%;margin-top:10px}
+.fcscb .fcsc1{background:#fff;border-color:#a7f3d0}
+.fcscb .fcsc1 .sex{font-weight:600}
+.fcscb .fcsc1 .sezh{display:block;color:#78716c;font-size:12.5px}
+.fcnote{font-size:12.5px;color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:8px;padding:6px 10px;margin-top:8px;line-height:1.6;text-align:left;width:100%}
+.fcsc1 .stag{display:inline-block;background:#ffedd5;color:#9a3412;font-size:11px;font-weight:700;border-radius:20px;padding:1px 9px;margin-bottom:4px}
+.fcfoot{margin-top:12px;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:10px 8px;font-size:15px;color:#7c4a10;text-align:center;line-height:1.7}
+.fcw.small{font-size:21px}
+.fcfoot b{color:#b91c1c}
+.fcpat{width:100%;margin-top:10px;text-align:left}
+.fcpat1{font-size:13px;line-height:1.7;margin:3px 0}
+.fcpat1 b{color:#047857}
+.fctrig{font-size:13px;color:#7c2d12;background:#fff7ed;border:1.5px dashed #fb923c;border-radius:10px;padding:8px 11px;margin-top:10px;line-height:1.7;text-align:left;width:100%}
+.fctrig b{color:#c2410c}
+/* quiz + translation */
+.quiz{margin:14px 0}
+.q{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.qstem{font-size:15px;margin-bottom:10px;line-height:1.9}
+.qn{color:#c0392b;font-weight:800;margin-right:6px}
+.qopts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.qo{font-size:14px;padding:9px 10px;border-radius:10px;border:1.5px solid #e7e5e4;background:#fafaf9;cursor:pointer;font-family:inherit}
+.qo.ok{background:#f0fdf4;border-color:#16a34a;color:#15803d;font-weight:700}
+.qo.bad{background:#fef2f2;border-color:#dc2626;color:#b91c1c}
+.qo:active{opacity:.75}
+.qexp{margin-top:10px;font-size:13.5px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.8}
+.qfull{color:#78716c;font-size:12.5px;font-style:italic}
+.qfullzh{color:#0f766e;font-size:12.5px}
+.qscore{font-size:14px;font-weight:700;color:#0f766e;margin:8px 2px}
+.trans{margin:14px 0}
+.titem{background:#fff;border:1.5px solid #e7e5e4;border-radius:12px;padding:14px 16px;margin:10px 0}
+.tzh{font-size:15px;margin-bottom:10px;line-height:1.8}
+.tin{width:100%;font-size:14px;border:1.5px solid #e7e5e4;border-radius:8px;padding:8px 10px;font-family:inherit;resize:vertical;box-sizing:border-box}
+.tshow{margin-top:8px;font-size:13.5px;color:#0f766e;background:#f0fdfa;border:1.5px solid #0f766e;border-radius:20px;padding:6px 20px;cursor:pointer;font-family:inherit}
+.tans{margin-top:10px;font-size:14px;background:#f0fdfa;border-radius:8px;padding:8px 10px;line-height:1.9}
+.fcdone{text-align:center;padding:26px 10px;font-size:17px}
+.fcdone button{display:block;margin:14px auto 0;font-size:15px;color:#0f766e;
+background:#fff;border:1.5px solid #0f766e;border-radius:12px;padding:10px 26px;cursor:pointer}
+.pwrap{margin:0}
+.trow{text-align:right;margin:-4px 0 8px}
+.trbtn{font-size:12.5px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;
+border-radius:12px;padding:3px 12px;cursor:pointer}
+.trbtn:active{background:#ccfbf1}
+.trtext{font-size:14.5px;color:#44403c;background:#f0fdfa;border-radius:10px;
+padding:12px 14px;margin:0 0 12px;line-height:1.9}
+.trtext[hidden]{display:none}
+.chip-spk{color:#0f766e;border-color:#0f766e;background:#f0fdfa}
+.chip-voice{color:#7c3aed;border-color:#7c3aed;background:#f5f3ff}
+.zh-toggle{display:inline-block;margin:8px 0 0;font-size:12px;color:#a8a29e;background:transparent;border:1px solid #e7e5e4;border-radius:999px;padding:2px 12px;cursor:pointer}
+.zh-toggle.on{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.zhwrap .zh{margin-top:6px}
+.speedbar{display:flex;align-items:center;gap:10px;margin:10px 0 4px;flex-wrap:wrap}
+.speed-btn{font-size:13px;color:#0f766e;background:#f0fdfa;border:1px solid #0f766e;border-radius:999px;padding:4px 14px;cursor:pointer}
+.speed-btn.running{color:#b45309;border-color:#f59e0b;background:#fffbeb}
+.speed-res{font-size:12.5px;color:#a8a29e}
+.fcmode{font-size:12px;color:#7c3aed;background:#f5f3ff;border:1px solid #7c3aed;border-radius:999px;padding:2px 12px;cursor:pointer;margin-left:6px;vertical-align:1px}
+footer{padding:20px 18px;font-size:12px;color:#a8a29e;text-align:center}
+.prow{display:flex;gap:10px;margin:13px 0}
+.prow .para{margin:0;font-size:15.5px}
+.pencol{flex:1.15;min-width:0}
+.pzhcol{flex:1;min-width:0;font-size:13.5px;line-height:1.8;color:#44403c;border-left:1px solid #e7e5e4;padding-left:10px}
+.kvlist{margin-bottom:6px}
+.kvitem{padding:9px 10px;background:#fff;border:1px solid #e7e5e4;border-radius:8px;margin-bottom:6px}
+.kvrow{display:flex;gap:10px;align-items:baseline;flex-wrap:wrap}
+.kvw{font-weight:700;font-size:15.5px}
+.kvp{font-size:12.5px;color:#a8a29e}
+.kvpos{font-size:12px;color:#0f766e;background:#f0fdfa;border:1px solid #99f6e4;border-radius:10px;padding:1px 8px}
+.kvzh{font-size:13.5px;color:#44403c;flex:1}
+.kvex{font-size:13px;color:#78716c;margin-top:3px;line-height:1.6}
+/* ---- TED-notes (PDF) style overrides ---- */
+html{background:var(--tbg)}
+body{font-family:Georgia,'Times New Roman','Songti SC','SimSun','Noto Serif SC',serif;
+background:linear-gradient(90deg,rgba(0,0,0,.055),transparent 16px),linear-gradient(-90deg,rgba(0,0,0,.055),transparent 16px),var(--tpaper);color:var(--tink);line-height:1.7;padding:18px 18px 120px;max-width:760px;margin:0 auto;
+box-shadow:4px 4px 0 -2px var(--tpaper),4px 4px 0 0 rgba(0,0,0,.09),8px 8px 0 -4px var(--tpaper),8px 8px 0 -2px rgba(0,0,0,.06),0 14px 34px rgba(0,0,0,.18);font-size:11pt}
+.doc-head{border-bottom:3px double #c0392b;padding-bottom:14px;margin-bottom:18px;background:none;color:var(--tink)}
+.doc-brand{color:#eb0028;font-weight:900;font-size:24pt;letter-spacing:4px;line-height:1.2}
+.doc-head h1{font-size:16pt;margin:8px 0 4px}
+.doc-head .meta{font-size:9.5pt;color:var(--tsub);margin-top:4px}
+.stats{display:flex;gap:14px;padding:10px 0;flex-wrap:wrap;border-bottom:1px solid #e8e2da;position:static;background:transparent}
+.chip{font-size:10pt;padding:0;border:0;background:none;cursor:pointer;user-select:none}
+.chip small{opacity:.7;margin-left:2px}
+.chip.off{opacity:.35}
+.chip-cet4{color:#15803d}
+.chip-cet6{color:#1d4ed8}
+.chip-ielts{color:#c2410c}
+.chip-toefl{color:#7e22ce}
+.chip-spk{color:#0f766e}
+article{padding:6px 0}
+.intro{font-size:10.5pt;color:var(--tsub);line-height:1.8;text-align:justify;margin:6px 0 14px;background:none;border:0;padding:0;border-radius:0}
+.para{break-inside:avoid;padding-top:8px;margin-bottom:16px}
+.pnum{font-size:8pt;color:#c9bfae;letter-spacing:3px;margin-bottom:4px}
+.cols{display:table;width:100%;border-collapse:collapse}
+.text{display:table-cell;width:72%;vertical-align:top;padding-right:16px}
+.notes{display:table-cell;vertical-align:top;border-left:1px solid #e8e2da;padding-left:12px;font-size:9.5pt;line-height:1.65}
+.ni{margin-bottom:5px;break-inside:avoid}
+.nw{font-weight:700;color:var(--tink)}
+.phon{color:#5a7d9a;font-size:8.5pt}
+.pos{color:#8a6d3b;font-style:italic;font-size:8.5pt}
+.ex{display:block;font-size:8.5pt;color:var(--tsub);font-style:italic;margin-top:2px;line-height:1.5}
+.use{display:block;font-size:8.5pt;color:#0f766e;margin-top:2px;line-height:1.5}
+.en{font-size:11pt;line-height:1.8;text-align:justify;margin:0 0 6px}
+.zh{font-size:10pt;line-height:1.8;color:var(--tsub);margin:0;text-align:justify}
+.speaker{font-size:10.5pt}
+.vw{font-weight:600;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;text-decoration-color:#c0392b}
+h2.sec{font-size:13pt;border-left:4px solid #c0392b;padding-left:10px;margin:30px 0 10px;border-top:0;padding-top:0}
+.sec-sub{font-size:9.5pt;color:var(--tsub);margin-bottom:10px}
+.vocab-all{columns:2;column-gap:20px;font-size:9.5pt;line-height:1.7}
+footer{padding:20px 0;font-size:9pt;color:var(--tsub);text-align:center}
+
+.artsec{border-top:3px double #c0392b;padding-top:14px;margin:22px 0}
+.artsec>h2{font-size:15pt;margin:0 0 4px}
+.artsec .ameta{font-size:9.5pt;color:#777;padding-bottom:10px}
+.artsec .abody{padding:0}
+.art-head{display:flex;align-items:flex-start;gap:16px}
+.art-text{flex:1;min-width:0}
+.art-img{width:180px;max-width:32%;aspect-ratio:16/10;object-fit:cover;border-radius:6px;flex:none}
+.idx{margin:6px 0 18px}
+.idx a{display:block;padding:7px 0;color:#1a1a1a;text-decoration:none;
+font-size:11pt;border-bottom:1px solid #f0ede8}
+.idx a:last-child{border-bottom:none}
+.idx a small{display:block;color:#999;font-size:9.5pt;margin-top:2px}
+.idx a .n{color:#c0392b;font-weight:700;margin-right:6px}
+#themeBtn{position:fixed;right:14px;bottom:14px;z-index:60;width:46px;height:46px;border-radius:50%;border:1px solid rgba(0,0,0,.12);background:#fff;font-size:21px;cursor:pointer;box-shadow:0 4px 14px rgba(0,0,0,.22)}
+#themePanel{position:fixed;right:14px;bottom:68px;z-index:60;background:#fff;border:1px solid #e7e5e4;border-radius:14px;padding:10px 12px;box-shadow:0 10px 30px rgba(0,0,0,.25);display:none;max-width:248px}
+#themePanel.open{display:block}
+#themePanel .tp-t{font-size:12px;color:#57534e;margin-bottom:8px}
+#themePanel .tp-row{display:flex;flex-wrap:wrap;gap:8px}
+.tdot{width:34px;height:34px;border-radius:50%;border:2px solid rgba(0,0,0,.14);cursor:pointer;padding:0}
+.tdot.on{border-color:#c0392b;transform:scale(1.1)}
+</style></head>
+<body>
+<header class="doc-head"><div class="doc-brand">每日英语精读</div><h1>2027-01-02 · 1 篇热点新闻</h1><div class="meta">共 179 词 ｜ 点击任意单词查词发音 ｜ 正文左英文右中文，右侧为本段重点词汇</div></header>
+<div class="stats"><span class="chip chip-cet4 off" data-lv="cet4">四级<small>27</small></span><span class="chip chip-cet6 off" data-lv="cet6">六级<small>2</small></span><span class="chip chip-ielts off" data-lv="ielts">雅思<small>23</small></span><span class="chip chip-toefl off" data-lv="toefl">托福<small>0</small></span><span class="chip chip-spk" id="autospk">🔊 点词发音：开</span><span class="chip chip-voice" id="voiceMode">🎙 语音：本机</span>
+<span style="font-size:9.5pt;color:#999;align-self:center">点按级别显示该级别标色（默认关闭）</span></div>
+<article id="doc" class="hide-cet4 hide-cet6 hide-ielts hide-toefl">
+<div class="idx"><a href="#art0"><span class="n">1</span>Problems with bottled water<small>News in Levels · Level 3 · 179 词</small></a></div><section class="artsec" id="art0"><div class="art-head"><div class="art-text"><h2>1. Problems with bottled water</h2><div class="ameta">News in Levels · Level 3 · 2026-12-31 · <a href="https://www.newsinlevels.com/products/problems-with-bottled-water-level-3/" style="color:#0f766e">原文链接</a></div></div><img class="art-img" src="data:image/jpeg;base64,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" alt=""></div><div class="abody"><div class="intro">📖 瓶装水方便，却未必比自来水更干净，还要付出高得多的环境代价。文章用一组数字算清这笔账：做一升瓶装水，平均要用掉三升水。这篇短文很适合练环保话题的表达，也能顺手把日常喝水这件小事说得更有条理。</div><div class="speedbar"><button type="button" class="speed-btn" data-words="151" data-title="Problems with bottled water">⏱ 测速</button><span class="speed-res"></span></div><section class="para"><div class="pnum">¶ 1</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="bottled">Bottled</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w" data-k="is">is</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4 vw" data-k="convenient">convenient</span> <span class="w lv-cet4" data-k="product">product</span> <span class="w" data-k="when">when</span> <span class="w" data-k="you">you</span> <span class="w" data-k="need">need</span> <span class="w" data-k="a">a</span> <span class="w" data-k="quick">quick</span> <span class="w" data-k="drink">drink</span>; <span class="w lv-cet4" data-k="however">however</span>, <span class="w" data-k="where">where</span> <span class="w" data-k="is">is</span> <span class="w" data-k="it">it</span> <span class="w lv-ielts" data-k="made">made</span>, <span class="w" data-k="and">and</span> <span class="w" data-k="why">why</span> <span class="w" data-k="does">does</span> <span class="w" data-k="it">it</span> <span class="w lv-ielts" data-k="cost">cost</span> <span class="w" data-k="so">so</span> <span class="w" data-k="much">much</span>?</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>当你需要快速喝点水时，瓶装水是很方便的产品；不过，它是在哪里生产的，又为什么这么贵呢？</p></div></div><aside class="notes"><div class="ni"><span class="nw">convenient</span> <span class="phon">/kәn&#x27;vi:njәnt/</span> <span class="pos">a.</span> 方便的；合宜的<span class="ex">e.g. The small shop near our school is very convenient.</span><span class="use">💡 场合：日常口语和书面都常用，形容省时省力、顺手好用。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 2</div><div class="cols"><div class="text"><p class="en"><span class="w lv-cet4" data-k="tap">Tap</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w" data-k="isn">isn</span>’<span class="w" data-k="t">t</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4 vw" data-k="universal">universal</span> <span class="w lv-cet4 vw" data-k="luxury">luxury</span>. <span class="w" data-k="it">It</span>’<span class="w" data-k="s">s</span> <span class="w lv-cet4" data-k="estimated">estimated</span> <span class="w" data-k="that">that</span> <span class="w" data-k="more">more</span> <span class="w" data-k="than">than</span> 800 <span class="w lv-ielts" data-k="million">million</span> <span class="w" data-k="people">people</span> <span class="w" data-k="around">around</span> <span class="w" data-k="the">the</span> <span class="w lv-ielts" data-k="world">world</span> <span class="w" data-k="don">don</span>’<span class="w" data-k="t">t</span> <span class="w" data-k="have">have</span> <span class="w lv-cet4" data-k="safe">safe</span> <span class="w lv-ielts" data-k="drinking">drinking</span> <span class="w lv-ielts" data-k="water">water</span>, <span class="w" data-k="and">and</span> <span class="w lv-ielts" data-k="even">even</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w" data-k="the">the</span> <span class="w" data-k="us">US</span>, <span class="w lv-ielts" data-k="cities">cities</span> <span class="w" data-k="had">had</span> <span class="w" data-k="to">to</span> <span class="w" data-k="use">use</span> <span class="w" data-k="bottled">bottled</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w" data-k="instead">instead</span> <span class="w" data-k="of">of</span> <span class="w lv-cet4" data-k="tap">tap</span> <span class="w lv-ielts" data-k="water">water</span>. <span class="w" data-k="the">The</span> <span class="w lv-cet4" data-k="tap">tap</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w" data-k="had">had</span> <span class="w vw" data-k="aging">aging</span> <span class="w lv-ielts" data-k="facilities">facilities</span> <span class="w" data-k="or">or</span> <span class="w lv-cet6 vw" data-k="toxic">toxic</span> <span class="w lv-cet4" data-k="chemicals">chemicals</span> <span class="w lv-ielts" data-k="in">in</span> <span class="w" data-k="the">the</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w lv-cet4" data-k="supply">supply</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>自来水并不是人人都能享有的奢侈品。据估计，全球有超过8亿人喝不到安全的饮用水；即便在美国，一些城市也不得不用瓶装水代替自来水，因为当地的自来水设施老化，或者供水中有有毒化学物质。</p></div></div><aside class="notes"><div class="ni"><span class="nw">universal</span> <span class="phon">/.ju:ni&#x27;vә:sl/</span> <span class="pos">a.</span> 全世界的；普遍的；宇宙的；通用的<span class="ex">e.g. Music is a universal language that everyone understands.</span><span class="use">💡 场合：较正式，新闻和书面语常见，表示普遍的、全体的。</span></div><div class="ni"><span class="nw">luxury</span> <span class="phon">/&#x27;lʌkʃәri/</span> <span class="pos">n.</span> 奢侈；豪华<span class="ex">e.g. For busy parents, a quiet cup of tea is a small luxury.</span><span class="use">💡 场合：日常和新闻都可用，既指奢侈品，也指难得的享受。</span></div><div class="ni"><span class="nw">toxic</span> <span class="phon">/&#x27;tɒksik/</span> <span class="pos">a.</span> 有毒的；中毒的<span class="ex">e.g. Keep toxic cleaning liquids away from children.</span><span class="use">💡 场合：新闻和日常都常用；也可形容有毒的人际关系（网络用语）。</span></div><div class="ni"><span class="nw">chemical</span> <span class="phon">/&#x27;kemikl/</span> <span class="pos">n.</span> 化学药品<span class="ex">e.g. This chemical can clean the sink in one minute.</span><span class="use">💡 场合：名词指化学物质，形容词指化学的；新闻和日常都常见。</span></div><div class="ni"><span class="nw">aging</span> <span class="phon">/&#x27;eidʒiŋ/</span> <span class="pos">n.</span> 老化；变陈<span class="ex">e.g. The aging school building needs new windows.</span><span class="use">💡 场合：新闻里常形容人口老龄化、设施老化；日常也可说 aging parents。</span></div><div class="ni"><span class="nw">tap water</span> <span class="pos">短语</span> 自来水<span class="ex">e.g. I always fill my bottle with tap water before class.</span><span class="use">💡 场合：日常口语和新闻里都常用，指水龙头里直接流出的水。</span></div><div class="ni"><span class="nw">drinking water</span> <span class="pos">短语</span> 饮用水<span class="ex">e.g. The school put a new drinking water machine in the hall.</span><span class="use">💡 场合：正式和日常都可用，强调能安全喝的水，常出现在新闻和公共标识里。</span></div><div class="ni"><span class="nw">instead of</span> <span class="pos">短语</span> 代替；而不是<span class="ex">e.g. We walked to school instead of taking the bus.</span><span class="use">💡 场合：日常口语高频短语，后面接名词或动名词，表示用这个换掉那个。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 3</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="bottled">Bottled</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w" data-k="isn">isn</span>’<span class="w" data-k="t">t</span> <span class="w lv-ielts" data-k="better">better</span> <span class="w" data-k="or">or</span> <span class="w lv-ielts" data-k="cleaner">cleaner</span> <span class="w" data-k="than">than</span> <span class="w lv-cet4" data-k="tap">tap</span> <span class="w lv-ielts" data-k="water">water</span>. <span class="w lv-cet4" data-k="tap">Tap</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w" data-k="has">has</span> <span class="w" data-k="more">more</span> <span class="w lv-cet4" data-k="laws">laws</span> <span class="w" data-k="than">than</span> <span class="w" data-k="bottled">bottled</span> <span class="w lv-ielts" data-k="water">water</span>; <span class="w lv-cet4" data-k="however">however</span>, <span class="w" data-k="bottled">bottled</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w lv-ielts" data-k="costs">costs</span> <span class="w" data-k="more">more</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>瓶装水并不比自来水更好或更干净。管自来水的法规比管瓶装水的更多；然而，瓶装水的价格却更高。</p></div></div><aside class="notes"></aside></div></section><section class="para"><div class="pnum">¶ 4</div><div class="cols"><div class="text"><p class="en"><span class="w" data-k="bottled">Bottled</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w" data-k="has">has</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="huge">huge</span> <span class="w lv-cet6 vw" data-k="environmental">environmental</span> <span class="w lv-cet4 vw" data-k="impact">impact</span>. <span class="w" data-k="it">It</span> <span class="w" data-k="usually">usually</span> <span class="w lv-ielts" data-k="comes">comes</span> <span class="w" data-k="from">from</span> <span class="w" data-k="a">a</span> <span class="w lv-ielts" data-k="lake">lake</span>, <span class="w lv-ielts" data-k="spring">spring</span>, <span class="w" data-k="or">or</span> <span class="w lv-ielts" data-k="underground">underground</span> <span class="w vw" data-k="aquifer">aquifer</span>, <span class="w" data-k="and">and</span> <span class="w lv-ielts" data-k="on">on</span> <span class="w lv-cet4 vw" data-k="average">average</span>, <span class="w lv-cet4" data-k="manufacturers">manufacturers</span> <span class="w" data-k="need">need</span> 3 <span class="w" data-k="liters">liters</span> <span class="w" data-k="of">of</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w" data-k="to">to</span> <span class="w lv-ielts" data-k="make">make</span> <span class="w lv-ielts" data-k="one">one</span> <span class="w lv-cet4" data-k="liter">liter</span> <span class="w" data-k="of">of</span> <span class="w" data-k="bottled">bottled</span> <span class="w lv-ielts" data-k="water">water</span>. <span class="w" data-k="to">To</span> <span class="w lv-ielts" data-k="make">make</span> <span class="w lv-cet4" data-k="plastic">plastic</span> <span class="w" data-k="bottles">bottles</span>, <span class="w" data-k="they">they</span> <span class="w" data-k="need">need</span> <span class="w" data-k="billions">billions</span> <span class="w" data-k="of">of</span> <span class="w lv-cet4" data-k="gallons">gallons</span> <span class="w" data-k="of">of</span> <span class="w lv-cet4" data-k="oil">oil</span> <span class="w" data-k="every">every</span> <span class="w" data-k="year">year</span> <span class="w" data-k="and">and</span> 2,000 <span class="w lv-ielts" data-k="times">times</span> <span class="w" data-k="more">more</span> <span class="w lv-cet4" data-k="energy">energy</span> <span class="w" data-k="than">than</span> <span class="w lv-cet4" data-k="tap">tap</span> <span class="w lv-ielts" data-k="water">water</span> <span class="w" data-k="needs">needs</span>.</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>瓶装水对环境的影响巨大。它通常来自湖泊、泉水或地下含水层，而且平均来说，生产商制造一升瓶装水需要用掉三升水。为了生产塑料瓶，他们每年需要数十亿加仑石油，消耗的能源是自来水的2000倍。</p></div></div><aside class="notes"><div class="ni"><span class="nw">environmental</span> <span class="phon">/in.vaiәrәn&#x27;mentәl/</span> <span class="pos">a.</span> 周围的；环境的<span class="ex">e.g. Planting trees is good for environmental protection.</span><span class="use">💡 场合：新闻和正式书面语高频，日常谈环保时也常用。</span></div><div class="ni"><span class="nw">impact</span> <span class="phon">/&#x27;impækt/</span> <span class="pos">n.</span> 冲击；冲突；影响；效果<span class="ex">e.g. Reading aloud every day has a big impact on my speaking.</span><span class="use">💡 场合：新闻和正式表达高频，日常也可说 have an impact on。</span></div><div class="ni"><span class="nw">average</span> <span class="phon">/&#x27;ævәridʒ/</span> <span class="pos">n.</span> 平均；平均数；一般水平；海损<span class="ex">e.g. The average student in my class reads two books a month.</span><span class="use">💡 场合：日常和新闻都常用，可作名词、形容词；作形容词还有普通的、一般的之义。</span></div><div class="ni"><span class="nw">manufacturer</span> <span class="phon">/.mænju&#x27;fæktʃәrә/</span> <span class="pos">n.</span> 制造业者；厂商<span class="ex">e.g. The manufacturer recalled the toy because it was unsafe.</span><span class="use">💡 场合：新闻和商务语境常用，指制造商、生产厂家，日常口语较少用。</span></div><div class="ni"><span class="nw">aquifer</span> <span class="phon">/&#x27;ækwifә/</span> <span class="pos">[化]</span> 含水层<span class="ex">e.g. Farmers pump water from an aquifer deep underground.</span><span class="use">💡 场合：科普和环境新闻里的专业词，日常口语很少用，认识即可。</span></div><div class="ni"><span class="nw">on average</span> <span class="pos">短语</span> 平均来说<span class="ex">e.g. On average, I read English for twenty minutes a day.</span><span class="use">💡 场合：新闻、报告和日常聊天都常用，引出平均数或一般情况。</span></div></aside></div></section><section class="para"><div class="pnum">¶ 5</div><div class="cols"><div class="text"><p class="en"><span class="w lv-ielts" data-k="difficult">Difficult</span> <span class="w lv-ielts" data-k="words">words</span>: <span class="w lv-cet4 vw" data-k="convenient">convenient</span> (<span class="w lv-cet4" data-k="useful">useful</span> <span class="w" data-k="to">to</span> <span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="purpose">purpose</span>), <span class="w lv-cet4 vw" data-k="universal">universal</span> <span class="w lv-cet4 vw" data-k="luxury">luxury</span> (<span class="w" data-k="something">something</span> <span class="w" data-k="that">that</span> <span class="w" data-k="everyone">everyone</span> <span class="w" data-k="has">has</span> <span class="w" data-k="and">and</span> <span class="w" data-k="is">is</span> <span class="w lv-cet4" data-k="pleasant">pleasant</span>), <span class="w vw" data-k="aquifer">aquifer</span> (<span class="w" data-k="a">a</span> <span class="w lv-cet4" data-k="layer">layer</span> <span class="w" data-k="of">of</span> <span class="w lv-cet4" data-k="rock">rock</span>, <span class="w lv-cet4" data-k="sand">sand</span>, <span class="w" data-k="or">or</span> <span class="w" data-k="earth">Earth</span> <span class="w" data-k="that">that</span> <span class="w lv-cet4" data-k="contains">contains</span> <span class="w lv-ielts" data-k="water">water</span>).</p><div class="zhwrap"><button type="button" class="zh-toggle">中文翻译</button><p class="zh" hidden>生词：convenient（方便的；合用的），universal luxury（人人都能享有的、令人愉快的东西），aquifer（含水的岩层、沙层或土层）。</p></div></div><aside class="notes"></aside></div></section><h2 class="sec">📚 重点词汇与短语</h2><div class="vocab-all"><div class="ni"><span class="nw">convenient</span> <span class="phon">/kәn&#x27;vi:njәnt/</span> <span class="pos">a.</span> 方便的；合宜的<span class="ex">e.g. The small shop near our school is very convenient.</span><span class="use">💡 场合：日常口语和书面都常用，形容省时省力、顺手好用。</span></div><div class="ni"><span class="nw">universal</span> <span class="phon">/.ju:ni&#x27;vә:sl/</span> <span class="pos">a.</span> 全世界的；普遍的；宇宙的；通用的<span class="ex">e.g. Music is a universal language that everyone understands.</span><span class="use">💡 场合：较正式，新闻和书面语常见，表示普遍的、全体的。</span></div><div class="ni"><span class="nw">luxury</span> <span class="phon">/&#x27;lʌkʃәri/</span> <span class="pos">n.</span> 奢侈；豪华<span class="ex">e.g. For busy parents, a quiet cup of tea is a small luxury.</span><span class="use">💡 场合：日常和新闻都可用，既指奢侈品，也指难得的享受。</span></div><div class="ni"><span class="nw">toxic</span> <span class="phon">/&#x27;tɒksik/</span> <span class="pos">a.</span> 有毒的；中毒的<span class="ex">e.g. Keep toxic cleaning liquids away from children.</span><span class="use">💡 场合：新闻和日常都常用；也可形容有毒的人际关系（网络用语）。</span></div><div class="ni"><span class="nw">chemical</span> <span class="phon">/&#x27;kemikl/</span> <span class="pos">n.</span> 化学药品<span class="ex">e.g. This chemical can clean the sink in one minute.</span><span class="use">💡 场合：名词指化学物质，形容词指化学的；新闻和日常都常见。</span></div><div class="ni"><span class="nw">environmental</span> <span class="phon">/in.vaiәrәn&#x27;mentәl/</span> <span class="pos">a.</span> 周围的；环境的<span class="ex">e.g. Planting trees is good for environmental protection.</span><span class="use">💡 场合：新闻和正式书面语高频，日常谈环保时也常用。</span></div><div class="ni"><span class="nw">impact</span> <span class="phon">/&#x27;impækt/</span> <span class="pos">n.</span> 冲击；冲突；影响；效果<span class="ex">e.g. Reading aloud every day has a big impact on my speaking.</span><span class="use">💡 场合：新闻和正式表达高频，日常也可说 have an impact on。</span></div><div class="ni"><span class="nw">average</span> <span class="phon">/&#x27;ævәridʒ/</span> <span class="pos">n.</span> 平均；平均数；一般水平；海损<span class="ex">e.g. The average student in my class reads two books a month.</span><span class="use">💡 场合：日常和新闻都常用，可作名词、形容词；作形容词还有普通的、一般的之义。</span></div><div class="ni"><span class="nw">manufacturer</span> <span class="phon">/.mænju&#x27;fæktʃәrә/</span> <span class="pos">n.</span> 制造业者；厂商<span class="ex">e.g. The manufacturer recalled the toy because it was unsafe.</span><span class="use">💡 场合：新闻和商务语境常用，指制造商、生产厂家，日常口语较少用。</span></div><div class="ni"><span class="nw">aquifer</span> <span class="phon">/&#x27;ækwifә/</span> <span class="pos">[化]</span> 含水层<span class="ex">e.g. Farmers pump water from an aquifer deep underground.</span><span class="use">💡 场合：科普和环境新闻里的专业词，日常口语很少用，认识即可。</span></div><div class="ni"><span class="nw">aging</span> <span class="phon">/&#x27;eidʒiŋ/</span> <span class="pos">n.</span> 老化；变陈<span class="ex">e.g. The aging school building needs new windows.</span><span class="use">💡 场合：新闻里常形容人口老龄化、设施老化；日常也可说 aging parents。</span></div><div class="ni"><span class="nw">tap water</span> <span class="pos">短语</span> 自来水<span class="ex">e.g. I always fill my bottle with tap water before class.</span><span class="use">💡 场合：日常口语和新闻里都常用，指水龙头里直接流出的水。</span></div><div class="ni"><span class="nw">drinking water</span> <span class="pos">短语</span> 饮用水<span class="ex">e.g. The school put a new drinking water machine in the hall.</span><span class="use">💡 场合：正式和日常都可用，强调能安全喝的水，常出现在新闻和公共标识里。</span></div><div class="ni"><span class="nw">on average</span> <span class="pos">短语</span> 平均来说<span class="ex">e.g. On average, I read English for twenty minutes a day.</span><span class="use">💡 场合：新闻、报告和日常聊天都常用，引出平均数或一般情况。</span></div><div class="ni"><span class="nw">instead of</span> <span class="pos">短语</span> 代替；而不是<span class="ex">e.g. We walked to school instead of taking the bus.</span><span class="use">💡 场合：日常口语高频短语，后面接名词或动名词，表示用这个换掉那个。</span></div></div><h2 class="sec">📝 语义小测</h2><div class="sec-sub">根据英文语境，选出填空处最合适的单词或短语（15 题）</div><div class="quiz"><div class="q" data-ans="0"><div class="qstem"><span class="qn">1.</span> ____, I read English for twenty minutes a day.</div><div class="qopts"><button class="qo" data-i="0">on average</button><button class="qo" data-i="1">drinking water</button><button class="qo" data-i="2">tap water</button><button class="qo" data-i="3">instead of</button></div><div class="qexp" hidden>✓ <b>on average</b>　平均来说<br><span class="qfull">On average, I read English for twenty minutes a day.</span><br><span class="qfullzh">平均来说，我每天读二十分钟英语。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">2.</span> Planting trees is good for ____ protection.</div><div class="qopts"><button class="qo" data-i="0">toxic</button><button class="qo" data-i="1">luxury</button><button class="qo" data-i="2">aquifer</button><button class="qo" data-i="3">environmental</button></div><div class="qexp" hidden>✓ <b>environmental</b>　周围的；环境的<br><span class="qfull">Planting trees is good for environmental protection.</span><br><span class="qfullzh">种树有利于环境保护。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">3.</span> The ____ school building needs new windows.</div><div class="qopts"><button class="qo" data-i="0">manufacturer</button><button class="qo" data-i="1">chemical</button><button class="qo" data-i="2">average</button><button class="qo" data-i="3">aging</button></div><div class="qexp" hidden>✓ <b>aging</b>　老化；变陈<br><span class="qfull">The aging school building needs new windows.</span><br><span class="qfullzh">这栋老化的教学楼需要换新窗户。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">4.</span> Reading aloud every day has a big ____ on my speaking.</div><div class="qopts"><button class="qo" data-i="0">aging</button><button class="qo" data-i="1">impact</button><button class="qo" data-i="2">manufacturer</button><button class="qo" data-i="3">toxic</button></div><div class="qexp" hidden>✓ <b>impact</b>　冲击；冲突；影响；效果<br><span class="qfull">Reading aloud every day has a big impact on my speaking.</span><br><span class="qfullzh">每天朗读对我的口语影响很大。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">5.</span> Music is a ____ language that everyone understands.</div><div class="qopts"><button class="qo" data-i="0">chemical</button><button class="qo" data-i="1">toxic</button><button class="qo" data-i="2">aging</button><button class="qo" data-i="3">universal</button></div><div class="qexp" hidden>✓ <b>universal</b>　全世界的；普遍的；宇宙的；通用的<br><span class="qfull">Music is a universal language that everyone understands.</span><br><span class="qfullzh">音乐是一种人人都能懂的通用语言。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">6.</span> This ____ can clean the sink in one minute.</div><div class="qopts"><button class="qo" data-i="0">luxury</button><button class="qo" data-i="1">chemical</button><button class="qo" data-i="2">aquifer</button><button class="qo" data-i="3">convenient</button></div><div class="qexp" hidden>✓ <b>chemical</b>　化学药品<br><span class="qfull">This chemical can clean the sink in one minute.</span><br><span class="qfullzh">这种化学品一分钟就能把水槽洗干净。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">7.</span> The ____ recalled the toy because it was unsafe.</div><div class="qopts"><button class="qo" data-i="0">manufacturer</button><button class="qo" data-i="1">aquifer</button><button class="qo" data-i="2">environmental</button><button class="qo" data-i="3">average</button></div><div class="qexp" hidden>✓ <b>manufacturer</b>　制造业者；厂商<br><span class="qfull">The manufacturer recalled the toy because it was unsafe.</span><br><span class="qfullzh">生产商召回了那款玩具，因为它不安全。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">8.</span> Keep ____ cleaning liquids away from children.</div><div class="qopts"><button class="qo" data-i="0">environmental</button><button class="qo" data-i="1">chemical</button><button class="qo" data-i="2">average</button><button class="qo" data-i="3">toxic</button></div><div class="qexp" hidden>✓ <b>toxic</b>　有毒的；中毒的<br><span class="qfull">Keep toxic cleaning liquids away from children.</span><br><span class="qfullzh">让有毒的清洁液远离孩子。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">9.</span> The school put a new ____ machine in the hall.</div><div class="qopts"><button class="qo" data-i="0">drinking water</button><button class="qo" data-i="1">tap water</button><button class="qo" data-i="2">instead of</button><button class="qo" data-i="3">on average</button></div><div class="qexp" hidden>✓ <b>drinking water</b>　饮用水<br><span class="qfull">The school put a new drinking water machine in the hall.</span><br><span class="qfullzh">学校在大厅里装了一台新的饮水机。</span></div></div><div class="q" data-ans="1"><div class="qstem"><span class="qn">10.</span> We walked to school ____ taking the bus.</div><div class="qopts"><button class="qo" data-i="0">drinking water</button><button class="qo" data-i="1">instead of</button><button class="qo" data-i="2">on average</button><button class="qo" data-i="3">tap water</button></div><div class="qexp" hidden>✓ <b>instead of</b>　代替；而不是<br><span class="qfull">We walked to school instead of taking the bus.</span><br><span class="qfullzh">我们走路去学校，而不是坐公交车。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">11.</span> I always fill my bottle with ____ before class.</div><div class="qopts"><button class="qo" data-i="0">tap water</button><button class="qo" data-i="1">drinking water</button><button class="qo" data-i="2">instead of</button><button class="qo" data-i="3">on average</button></div><div class="qexp" hidden>✓ <b>tap water</b>　自来水<br><span class="qfull">I always fill my bottle with tap water before class.</span><br><span class="qfullzh">我上课前总是用自来水把水瓶灌满。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">12.</span> For busy parents, a quiet cup of tea is a small ____.</div><div class="qopts"><button class="qo" data-i="0">aging</button><button class="qo" data-i="1">manufacturer</button><button class="qo" data-i="2">convenient</button><button class="qo" data-i="3">luxury</button></div><div class="qexp" hidden>✓ <b>luxury</b>　奢侈；豪华<br><span class="qfull">For busy parents, a quiet cup of tea is a small luxury.</span><br><span class="qfullzh">对忙碌的父母来说，安安静静喝杯茶是一种小奢侈。</span></div></div><div class="q" data-ans="3"><div class="qstem"><span class="qn">13.</span> The small shop near our school is very ____.</div><div class="qopts"><button class="qo" data-i="0">chemical</button><button class="qo" data-i="1">impact</button><button class="qo" data-i="2">environmental</button><button class="qo" data-i="3">convenient</button></div><div class="qexp" hidden>✓ <b>convenient</b>　方便的；合宜的<br><span class="qfull">The small shop near our school is very convenient.</span><br><span class="qfullzh">我们学校附近的小店很方便。</span></div></div><div class="q" data-ans="0"><div class="qstem"><span class="qn">14.</span> Farmers pump water from an ____ deep underground.</div><div class="qopts"><button class="qo" data-i="0">aquifer</button><button class="qo" data-i="1">convenient</button><button class="qo" data-i="2">universal</button><button class="qo" data-i="3">luxury</button></div><div class="qexp" hidden>✓ <b>aquifer</b>　含水层<br><span class="qfull">Farmers pump water from an aquifer deep underground.</span><br><span class="qfullzh">农民从地下深处的含水层抽水。</span></div></div><div class="q" data-ans="2"><div class="qstem"><span class="qn">15.</span> The ____ student in my class reads two books a month.</div><div class="qopts"><button class="qo" data-i="0">aging</button><button class="qo" data-i="1">toxic</button><button class="qo" data-i="2">average</button><button class="qo" data-i="3">impact</button></div><div class="qexp" hidden>✓ <b>average</b>　平均；平均数；一般水平；海损<br><span class="qfull">The average student in my class reads two books a month.</span><br><span class="qfullzh">我班上普通学生每月读两本书。</span></div></div><div class="qscore"></div></div><h2 class="sec">🖊 汉译英</h2><div class="sec-sub">把中文翻成英文——答案就是原文中的句子，先自己动手，再点"显示答案"对照</div><div class="trans"><div class="titem"><div class="tzh"><span class="qn">1.</span> 瓶装水并不比自来水更好或更干净。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>Bottled water isn’t better or cleaner than tap water.</div></div><div class="titem"><div class="tzh"><span class="qn">2.</span> 管自来水的法规比管瓶装水的更多；然而，瓶装水的价格却更高。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>Tap water has more laws than bottled water; however, bottled water costs more.</div></div><div class="titem"><div class="tzh"><span class="qn">3.</span> 瓶装水对环境的影响巨大。</div><textarea class="tin" rows="2" placeholder="在这里写出你的英文翻译…"></textarea><button class="tshow">显示答案</button><div class="tans" hidden>Bottled water has a huge environmental impact.</div></div></div></div></section><h2 class="sec">📇 生词复习 · 抽认卡</h2><div class="sec-sub" id="fcsub">点卡片翻面看释义；“记住了”过掉，“还不会”会重排回来，直到全记住<button type="button" class="fcmode" id="fcmode">🔁 切到英→汉</button></div><div class="review"><div class="fcwrap"><div class="fccard" id="fccard"><div class="fcinner"><div class="fcfront"><div class="fcw" id="fcw"></div><div class="fcp" id="fcp"></div><div class="fcscenes" id="fcscenes"></div></div><div class="fcback"><div class="fct" id="fct"></div><div class="fcgloss" id="fcgloss"></div><div class="fcpp" id="fcpp"></div><div class="fccn" id="fccn"></div><div class="fcex" id="fcex"></div><div class="fcexzh" id="fcexzh"></div><div class="fcuse" id="fcuse"></div><div class="fcscb" id="fcscb"></div><div class="fcpat" id="fcpat"></div><div class="fctrig" id="fctrig"></div><div class="fcnote" id="fcnote"></div><button class="spk" id="fcspk">🔊 朗读</button></div></div></div><div class="fcctl" id="fcctl"><button id="fcNo">✗ 还不会</button><div class="fcprog" id="fcprog"></div><button id="fcYes">✓ 记住了</button></div><div class="fcdone" id="fcdone" hidden><div class="fdmsg"></div><button id="fcrestart">🔀 再来一轮</button></div></div></div>
+</article>
+<footer>释义来源 ECDICT · 点击单词即可查词 · 每日更新</footer>
+<div id="backdrop"></div>
+<div id="sheet"><div class="card"><div id="cardBody"></div></div></div>
+<button id="themeBtn" title="背景颜色">🎨</button>
+<div id="themePanel"><div class="tp-t">背景颜色（选一次，整站记住）</div><div class="tp-row">
+<button class="tdot" data-t="paper" style="background:#fafaf9" title="纸白"></button>
+<button class="tdot" data-t="cream" style="background:#fdf6e0" title="奶油黄"></button>
+<button class="tdot" data-t="mint" style="background:#f1f9f3" title="薄荷绿"></button>
+<button class="tdot" data-t="sky" style="background:#f3f8fd" title="雾蓝"></button>
+<button class="tdot" data-t="rose" style="background:#fdf3f4" title="藕粉"></button>
+<button class="tdot" data-t="lav" style="background:#f7f5fd" title="薰衣草紫"></button>
+<button class="tdot" data-t="peach" style="background:#fdf5ea" title="蜜桃杏"></button>
+<button class="tdot" data-t="night" style="background:#22242a" title="夜读"></button>
+</div></div>
+<script>
+(function(){var btn=document.getElementById('themeBtn'),pn=document.getElementById('themePanel');
+function cur(){return document.documentElement.dataset.theme||'paper'}
+function mark(){pn.querySelectorAll('.tdot').forEach(function(d){d.classList.toggle('on',d.dataset.t===cur())})}
+btn.addEventListener('click',function(){pn.classList.toggle('open');mark()});
+pn.querySelectorAll('.tdot').forEach(function(d){d.addEventListener('click',function(){document.documentElement.dataset.theme=d.dataset.t;try{localStorage.setItem('erdTheme',d.dataset.t)}catch(e){}mark()})});
+document.addEventListener('click',function(e){if(!pn.contains(e.target)&&e.target!==btn)pn.classList.remove('open')});
+})();
+</script>
+<script>
+const VOCAB = {"bottled": {"w": "bottled", "p": "'bɒtld", "t": "a. 瓶装的", "g": "", "note": "", "pos": "a.", "zh": "瓶装的", "en": ["Packaged in a bottle.", "drunk"], "enex": ["bottled water"], "ex": ""}, "water": {"w": "water", "p": "'wɒ:tә", "t": "n. 水, 雨水, 海水, 水位, 水面, 流水\nvt. 给...浇水, 供以水, 注入水, 使湿\nvi. 流泪, 流口水, 加水\na. 水的, 水上的, 水生的, 含水的", "g": "ielts", "note": "", "pos": "n./vt./vi./a.", "zh": "水, 雨水, 海水, 水位, 水面, 流水；给...浇水, 供以水, 注入水, 使湿；流泪, 流口水, 加水；水的, 水上的, 水生的, 含水的", "en": ["An inorganic compound (of molecular formula .mw-parser-output .template-chem2-su{display:inline-block;font-size:80%;line-height:1;vertical-align:-0.35em}.mw-parser-output .template-chem2-su>span{display:block;text-align:left}.mw-parser-output sub.template-chem2-sub{font-size:80%;vertical-align:-0.35em}.mw-parser-output sup.template-chem2-sup{font-size:80%;vertical-align:0.65em}H2O) found at room temperature and pressure as a clear liquid; it is present naturally as rain, and found in rivers, lakes and seas; its solid form is ice and its gaseous form is steam."], "enex": ["By the action of electricity, the water was resolved into its two parts, oxygen and hydrogen.", "May I have a glass of water?"], "ex": "Your plants need more water."}, "is": {"w": "is", "p": "iz", "t": "be的现在式第三人称\n[计] 加下标次序, 信息系统, 国际标准, 中间系统", "g": "", "note": "", "pos": "[计]", "zh": "be的现在式第三人称；加下标次序, 信息系统, 国际标准, 中间系统", "en": [], "enex": [], "ex": ""}, "a": {"w": "a", "p": "ei", "t": "第一个字母 A; 一个; 第一的\\r\nart. [计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "g": "", "note": "", "pos": "art.", "zh": "第一个字母 A; 一个; 第一的\\r；[计] 累加器, 加法器, 地址, 振幅, 模拟, 区域, 面积, 汇编, 组件, 异步", "en": [], "enex": [], "ex": ""}, "convenient": {"w": "convenient", "p": "kәn'vi:njәnt", "t": "a. 方便的, 合宜的\n[法] 适当的, 合理而可行的, 方便的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./[法]", "zh": "方便的, 合宜的；适当的, 合理而可行的, 方便的", "en": ["Serving to reduce a difficulty, or accessible with minimum difficulty; expedient.", "Suspicious due to suiting someone's purposes very well."], "enex": ["Fast food might be convenient, but it's also very unhealthy.", "How convenient that you caught a cold the night before your essay was due."], "ex": "The small shop near our school is very convenient."}, "product": {"w": "product", "p": "'prɒdʌkt", "t": "n. 产品, 结果, 乘积\n[化] 生产物", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[化]", "zh": "产品, 结果, 乘积；生产物", "en": ["Anything that is produced; a result.", "The amount of an artifact that has been created by someone or some process."], "enex": ["The product of last month's quality standards committee is quite good, even though the process was flawed.", "They improve their product every year; they export most of their agricultural production."], "ex": "Skill is the product of hours of practice.  His reaction was the product of hunger and fatigue."}, "when": {"w": "when", "p": "hwen", "t": "conj. 当...的时候\nadv. 何时, 什么时候\npron. 什么时侯\nn. 时间", "g": "", "note": "", "pos": "conj./adv./pron./n.", "zh": "当...的时候；何时, 什么时候；什么时侯；时间", "en": [], "enex": [], "ex": ""}, "you": {"w": "you", "p": "ju:", "t": "pron. 你, 你们", "g": "", "note": "", "pos": "pron.", "zh": "你, 你们", "en": [], "enex": [], "ex": ""}, "need": {"w": "need", "p": "ni:d", "t": "n. 需要, 必须, 缺乏\nvt. 需要, 必需\nvi. 贫困, 有必要\naux. 需要", "g": "", "note": "", "pos": "n./vt./vi./aux.", "zh": "需要, 必须, 缺乏；需要, 必需；贫困, 有必要；需要", "en": ["A requirement for something; something needed.", "A desire or craving for the satisfaction of a requirement perceived as essential or primal."], "enex": ["There's no need to speculate; we can easily find out for sure."], "ex": "She grew irritated with his constant need for attention."}, "quick": {"w": "quick", "p": "kwik", "t": "a. 快的, 迅速的, 敏捷的, 灵敏的, 急速的\nadv. 快\nn. 新长出的肉, 要害, 核心, 感觉敏锐部位", "g": "", "note": "", "pos": "a./adv./n.", "zh": "快的, 迅速的, 敏捷的, 灵敏的, 急速的；快；新长出的肉, 要害, 核心, 感觉敏锐部位", "en": ["Moving with speed, rapidity or swiftness, or capable of doing so; rapid; fast.", "Occurring in a short time; happening or done rapidly."], "enex": ["I ran to the station – but I wasn't quick enough.", "He's a quick runner."], "ex": "That was a quick meal."}, "drink": {"w": "drink", "p": "driŋk", "t": "n. 饮料, 酒\nv. 喝, 喝酒", "g": "", "note": "", "pos": "n./v.", "zh": "饮料, 酒；喝, 喝酒", "en": ["A beverage."], "enex": ["What kind of drink would you like? We have soft drinks and hard drinks."], "ex": ""}, "however": {"w": "however", "p": "hau'evә", "t": "adv. 然而, 无论如何, 究竟怎样\nconj. 然而, 可是", "g": "cet4", "note": "", "pos": "adv./conj.", "zh": "然而, 无论如何, 究竟怎样；然而, 可是", "en": [], "enex": [], "ex": ""}, "where": {"w": "where", "p": "hwєә", "t": "adv. 在哪里\npron. 哪里\nn. 地点", "g": "", "note": "", "pos": "adv./pron./n.", "zh": "在哪里；哪里；地点", "en": [], "enex": [], "ex": ""}, "it": {"w": "it", "p": "it", "t": "pron. 它\n[计] 信息论, 输入终端, 智能终端, 内捕获", "g": "", "note": "", "pos": "pron./[计]", "zh": "它；信息论, 输入终端, 智能终端, 内捕获", "en": [], "enex": [], "ex": ""}, "made": {"w": "made", "p": "meid", "t": "a. 人工制成的, 成功的, 创造的\nmake的过去式和过去分词", "g": "ielts", "note": "", "pos": "a.", "zh": "人工制成的, 成功的, 创造的；make的过去式和过去分词", "en": ["A grub or maggot."], "enex": [], "ex": ""}, "and": {"w": "and", "p": "ænd", "t": "conj. 和, 与\n[计] 与", "g": "", "note": "", "pos": "conj./[计]", "zh": "和, 与；与", "en": [], "enex": [], "ex": ""}, "why": {"w": "why", "p": "hwai", "t": "adv. 为什么\nn. 原因, 理由", "g": "", "note": "", "pos": "adv./n.", "zh": "为什么；原因, 理由", "en": [], "enex": [], "ex": ""}, "does": {"w": "does", "p": "dʌz; dәz", "t": "v. 做；工作；有用（do的第三人称单数形式）", "g": "", "note": "", "pos": "v.", "zh": "做；工作；有用（do的第三人称单数形式）", "en": [], "enex": [], "ex": ""}, "cost": {"w": "cost", "p": "kɒst", "t": "n. 代价, 价值, 费用\nvi. 花费\nvt. 使失去, 值, 使花费", "g": "ielts", "note": "", "pos": "n./vi./vt.", "zh": "代价, 价值, 费用；花费；使失去, 值, 使花费", "en": ["Amount of money (or time, etc.) that is required or used.", "A negative consequence or loss that occurs or is required to occur."], "enex": ["The total cost of the new complex was an estimated $1.5 million.", "We have to cut costs if we want to avoid bankruptcy."], "ex": "Spending all your time working may earn you a lot of money at the cost of your health."}, "so": {"w": "so", "p": "sәu", "t": "adv. 如此, 如是, 如...那样\nconj. 所以, 因此\npron. 这样", "g": "", "note": "", "pos": "adv./conj./pron.", "zh": "如此, 如是, 如...那样；所以, 因此；这样", "en": [], "enex": [], "ex": ""}, "much": {"w": "much", "p": "mʌtʃ", "t": "n. 大量, 许多, 重要的事\na. 很多的, 重要的\nadv. 多, 甚, 几乎", "g": "", "note": "", "pos": "n./a./adv.", "zh": "大量, 许多, 重要的事；很多的, 重要的；多, 甚, 几乎", "en": ["A large amount of. .mw-parser-output .defdate{font-size:smaller}", "Used to indicate, demonstrate or compare the quantity of something."], "enex": ["Do you think I have much chance of catching the train on time?", "After much discussion, we decided to set about the task with much enthusiasm."], "ex": "Add this much water and no more."}, "tap": {"w": "tap", "p": "'tæp", "t": "n. 轻打, 水龙头\nvt. 轻打, 轻敲, 敲打出, 选择, 装上嘴子, 使流出, 开发, 分接, 向...乞讨\nvi. 轻叩, 轻拍, 啪塔啪塔地走\n[计] 接头", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt./vi./[计]", "zh": "轻打, 水龙头；轻打, 轻敲, 敲打出, 选择, 装上嘴子, 使流出, 开发, 分接, 向...乞讨；轻叩, 轻拍, 啪塔啪塔地走；接头", "en": [], "enex": [], "ex": ""}, "isn": {"w": "isn", "p": "", "t": "abbr. 信息系统网络（InformationSystemNetwork）；综合业务网（IntegratedServicesNetwork）；国际信令网（InternationalSignalingNetwork）；内码（internal statement number）", "g": "", "note": "", "pos": "abbr.", "zh": "信息系统网络（InformationSystemNetwork）；综合业务网（IntegratedServicesNetwork）；国际信令网（InternationalSignalingNetwork）；内码（internal statement number）", "en": ["ISO 639-3 language code for Isanzu."], "enex": [], "ex": ""}, "t": {"w": "t", "p": "ti:", "t": "[计] 表, 终端, 测试, 磁道, 树, 真, 太, 万亿\n[医] 温度, 胸的, 胸廓的, 眼球内压, 眼压, 垓, 千京, 兆兆", "g": "", "note": "", "pos": "[计]/[医]", "zh": "表, 终端, 测试, 磁道, 树, 真, 太, 万亿；温度, 胸的, 胸廓的, 眼球内压, 眼压, 垓, 千京, 兆兆", "en": ["The twentieth letter of the basic modern Latin alphabet."], "enex": [], "ex": ""}, "universal": {"w": "universal", "p": ".ju:ni'vә:sl", "t": "a. 全世界的, 普遍的, 宇宙的, 通用的\nn. 一般概念", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a./n.", "zh": "全世界的, 普遍的, 宇宙的, 通用的；一般概念", "en": ["Of or pertaining to the universe.", "Common to all members of a group or class."], "enex": ["She achieved universal fame."], "ex": "Music is a universal language that everyone understands."}, "luxury": {"w": "luxury", "p": "'lʌkʃәri", "t": "n. 奢侈, 豪华\na. 奢侈的, 豪华的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./a.", "zh": "奢侈, 豪华；奢侈的, 豪华的", "en": ["Very wealthy and comfortable surroundings; the state of being that they create."], "enex": [], "ex": "For busy parents, a quiet cup of tea is a small luxury."}, "s": {"w": "s", "p": "es", "t": "[计] 标量, 服务员, 符号, 堆栈, 状态, 存储器, 开关, 同步, 系统\n[医] 硫[黄](16号元素); 半; 骶骨的; 标记, 用法签; 光滑; 左的; 上转", "g": "", "note": "", "pos": "[计]/[医]", "zh": "标量, 服务员, 符号, 堆栈, 状态, 存储器, 开关, 同步, 系统；硫[黄](16号元素); 半; 骶骨的; 标记, 用法签; 光滑; 左的; 上转", "en": ["The nineteenth letter of the basic modern Latin alphabet."], "enex": [], "ex": ""}, "estimated": {"w": "estimated", "p": "", "t": "a. 估算的；估计的；预计的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "a.", "zh": "估算的；估计的；预计的", "en": ["That is an estimate."], "enex": [], "ex": ""}, "that": {"w": "that", "p": "ðæt", "t": "a. 那, 那个\nconj. 以致, 因为\npron. 那\nadv. 那么, 那样", "g": "", "note": "", "pos": "a./conj./pron./adv.", "zh": "那, 那个；以致, 因为；那；那么, 那样", "en": [], "enex": [], "ex": ""}, "more": {"w": "more", "p": "mɒ:", "t": "n. 更多\na. 多的, 程度较大的, 更大的\nadv. 多, 更多, 进一步\n[计] DOS外部命令:显示满屏后自动暂停, 并显示:\"--More--\", 按任意键继续", "g": "", "note": "", "pos": "n./a./adv./[计]", "zh": "更多；多的, 程度较大的, 更大的；多, 更多, 进一步；DOS外部命令:显示满屏后自动暂停, 并显示:\"--More--\", 按任意键继续", "en": ["A carrot; a parsnip."], "enex": [], "ex": ""}, "than": {"w": "than", "p": "ðæn", "t": "conj. 比, 除...外\nprep. 比", "g": "", "note": "", "pos": "conj./prep.", "zh": "比, 除...外；比", "en": [], "enex": [], "ex": ""}, "million": {"w": "million", "p": "'miljәn", "t": "n. 百万, 无数\nnum. 百万", "g": "ielts", "note": "", "pos": "n./num.", "zh": "百万, 无数；百万", "en": ["The cardinal number 1 000 000: 10; a thousand thousand (1,000)."], "enex": ["SLM parameters usually range from a few million to a few billion."], "ex": ""}, "people": {"w": "people", "p": "'pi:pl", "t": "n. 人, 人民, 民族, 平民\nvt. 使住满人, 居住于", "g": "", "note": "", "pos": "n./vt.", "zh": "人, 人民, 民族, 平民；使住满人, 居住于", "en": ["plural of person: a body of persons considered generally or collectively; a group of two or more persons."], "enex": ["There were so many people at the restaurant last night."], "ex": "These six people are waiting for the bus."}, "around": {"w": "around", "p": "ә'raund", "t": "prep. 包围, 在...周围, 四处\nadv. 兜着圈子, 在附近, 到处", "g": "", "note": "", "pos": "prep./adv.", "zh": "包围, 在...周围, 四处；兜着圈子, 在附近, 到处", "en": ["Forming a circle or closed curve containing (something).", "Centred upon; surrounding; regarding."], "enex": ["She wore a gold chain around her neck.", "I planted a row of lilies around the statue."], "ex": "We could use some clarification around the new rules."}, "the": {"w": "the", "p": "ðә", "t": "art. 那", "g": "", "note": "", "pos": "art.", "zh": "那", "en": [], "enex": [], "ex": ""}, "world": {"w": "world", "p": "wә:ld", "t": "n. 世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量\n[法] 世界, 地球, 世人", "g": "ielts", "note": "", "pos": "n./[法]", "zh": "世界, 地球, 宇宙, 万物, 世人, 人间, 领域, 世事, 世故, 社会生活, 大量；世界, 地球, 世人", "en": ["The subjective human experience, regarded collectively; human collective existence; existence in general; the reality we live in.", "The subjective human experience, regarded individually."], "enex": ["In retrospect, the process of economic globalization has meant the end of the world as we knew it.", "There will always be lovers, till the world’s end."], "ex": "The period immediately following my divorce seemed like the end of my world."}, "don": {"w": "don", "p": "dɒn", "t": "n. 西班牙贵族(或绅士), 先生, 阁下\nvt. 穿上", "g": "", "note": "", "pos": "n./vt.", "zh": "西班牙贵族(或绅士), 先生, 阁下；穿上", "en": ["A university professor, particularly one at Oxford or Cambridge.", "An employee of a university residence who lives among the student residents."], "enex": [], "ex": ""}, "have": {"w": "have", "p": "hæv", "t": "vt. 有, 怀有, 拿, 进行\naux. 已经", "g": "", "note": "", "pos": "vt./aux.", "zh": "有, 怀有, 拿, 进行；已经", "en": [], "enex": [], "ex": ""}, "safe": {"w": "safe", "p": "seif", "t": "n. 保险箱, 冷藏室\na. 安全的, 可靠的, 平安的, 稳健的, 有把握的", "g": "cet4 cet6 ielts", "note": "", "pos": "n./a.", "zh": "保险箱, 冷藏室；安全的, 可靠的, 平安的, 稳健的, 有把握的", "en": ["A box, usually made of metal, in which valuables can be locked for safekeeping.", "A condom."], "enex": [], "ex": ""}, "drinking": {"w": "drinking", "p": "'driŋkiŋ", "t": "n. 喝, 喝酒", "g": "ielts", "note": "", "pos": "n.", "zh": "喝, 喝酒", "en": ["An act or session by which drink is consumed, especially alcoholic beverages."], "enex": ["Some say drinking is a vice."], "ex": ""}, "even": {"w": "even", "p": "'i:vәn", "t": "a. 平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的\nvt. 使平坦, 使相等\nvi. 变平, 成为相等\nadv. 甚至, 实际上, 完全, 十分\nn. 偶数, 偶校验\n[计] 偶数, 偶校验", "g": "toefl ielts", "note": "", "pos": "a./vt./vi./adv./n./[计]", "zh": "平坦的, 相等的, 连贯的, 均等的, 公平的, 偶数的, 平均的, 平衡的, 恰好的；使平坦, 使相等；变平, 成为相等；甚至, 实际上, 完全, 十分；偶数, 偶校验；偶数, 偶校验", "en": [], "enex": [], "ex": ""}, "in": {"w": "in", "p": "in", "t": "prep. 在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着\nadv. 进入, 朝里, 在里面, 在屋里\na. 在里面的, 在朝的\nn. 执政者, 交情", "g": "ielts", "note": "", "pos": "prep./adv./a./n.", "zh": "在...期间, 在...之内, 处于...之中, 从事于, 按照, 穿着；进入, 朝里, 在里面, 在屋里；在里面的, 在朝的；执政者, 交情", "en": [], "enex": [], "ex": ""}, "us": {"w": "us", "p": "ʌs", "t": "pron. 我们\n[经] 美国", "g": "", "note": "", "pos": "pron./[经]", "zh": "我们；美国", "en": [], "enex": [], "ex": ""}, "cities": {"w": "cities", "p": "", "t": "n. 城市（city的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "城市（city的复数）", "en": ["plural of city", "plural of citie"], "enex": [], "ex": ""}, "had": {"w": "had", "p": "hæd", "t": "have的过去式和过去分词", "g": "", "note": "", "pos": "", "zh": "have的过去式和过去分词", "en": [], "enex": [], "ex": ""}, "to": {"w": "to", "p": "tu:", "t": "prep. 到, 向, 趋于\nadv. 向前", "g": "", "note": "", "pos": "prep./adv.", "zh": "到, 向, 趋于；向前", "en": [], "enex": [], "ex": ""}, "use": {"w": "use", "p": "ju:s", "t": "n. 使用, 习惯, 使用价值, 用法, 使用权\nvt. 使用, 利用, 运用, 耗费\nvi. 惯常", "g": "", "note": "", "pos": "n./vt./vi.", "zh": "使用, 习惯, 使用价值, 用法, 使用权；使用, 利用, 运用, 耗费；惯常", "en": ["The act of using.", "The act of consuming alcohol or narcotics."], "enex": ["The use of torture has been condemned by the United Nations."], "ex": ""}, "instead": {"w": "instead", "p": "in'sted", "t": "adv. 作为替代, 反而", "g": "", "note": "", "pos": "adv.", "zh": "作为替代, 反而", "en": ["In the place of something (usually mentioned earlier); as a substitute or alternative."], "enex": ["I was going to go shopping, but I went dancing instead."], "ex": ""}, "of": {"w": "of", "p": "ɒv", "t": "prep. 的, 属于", "g": "", "note": "", "pos": "prep.", "zh": "的, 属于", "en": [], "enex": [], "ex": ""}, "aging": {"w": "aging", "p": "'eidʒiŋ", "t": "n. 老化, 变陈\n[计] 老化, 陈化", "g": "", "note": "", "pos": "n./[计]", "zh": "老化, 变陈；老化, 陈化", "en": ["The process of becoming older or more mature.", "The deliberate process of making something (such as an antique) appear (or, in science fiction, become) older than it is."], "enex": [], "ex": "The aging school building needs new windows."}, "facilities": {"w": "facilities", "p": "", "t": "n. 工具, 设施, 设备", "g": "ielts", "note": "", "pos": "n.", "zh": "工具, 设施, 设备", "en": ["plural of facility"], "enex": [], "ex": ""}, "or": {"w": "or", "p": "ɒ:", "t": "conj. 或, 或者\n[计] 或", "g": "", "note": "", "pos": "conj./[计]", "zh": "或, 或者；或", "en": [], "enex": [], "ex": ""}, "toxic": {"w": "toxic", "p": "'tɒksik", "t": "a. 有毒的, 中毒的\n[医] 中毒的, 毒物的", "g": "cet6 toefl ielts", "note": "", "pos": "a./[医]", "zh": "有毒的, 中毒的；中毒的, 毒物的", "en": ["Having a chemical nature that is harmful to health or lethal if consumed or otherwise entering into the body in sufficient quantities.", "Appearing grossly unwell; characterised by serious, potentially life-threatening compromise in the respiratory, circulatory or other body systems."], "enex": ["Tobacco smoke contains many toxic substances.", "The child appeared toxic on arrival at the hospital."], "ex": "Keep toxic cleaning liquids away from children."}, "chemicals": {"w": "chemicals", "p": "", "t": "n. 化学品, 化学制品；化学药品；化工产品（chemical的复数）", "g": "cet4 cet6", "note": "", "pos": "n.", "zh": "化学品, 化学制品；化学药品；化工产品（chemical的复数）", "en": ["plural of chemical"], "enex": [], "ex": ""}, "supply": {"w": "supply", "p": "sә'plai", "t": "n. 补给, 供给, 供应品\nvt. 补给, 供给, 提供, 补充\nvi. 替代", "g": "cet4 cet6 ielts", "note": "", "pos": "n./vt./vi.", "zh": "补给, 供给, 供应品；补给, 供给, 提供, 补充；替代", "en": ["The act of supplying.", "An amount of something supplied."], "enex": ["A supply of good drinking water is essential."], "ex": "She said, \"China has always had a freshwater supply problem with 20 percent of the world’s population but only 7 percent of its freshwater\"."}, "better": {"w": "better", "p": "'betә", "t": "a. 较好的\nadv. 比较好", "g": "ielts", "note": "", "pos": "a./adv.", "zh": "较好的；比较好", "en": ["comparative degree of good and well", "Greater in amount or quantity"], "enex": ["How are you? ~ A little better, thanks.", "The top electric vehicles have a range of 300 kilometres or better."], "ex": "Only one swimmer finished the race with a time better than two minutes."}, "cleaner": {"w": "cleaner", "p": "'kli:nә", "t": "n. 清洁工人, 清洁剂, 干洗商\n[化] 滤清器; 除垢器; 洗净剂; 清洁剂", "g": "ielts", "note": "", "pos": "n./[化]", "zh": "清洁工人, 清洁剂, 干洗商；滤清器; 除垢器; 洗净剂; 清洁剂", "en": ["A person whose occupation is to clean things, especially rooms, floors, and windows."], "enex": [], "ex": ""}, "has": {"w": "has", "p": "hæz", "t": "have的第三人称单数现在式", "g": "", "note": "", "pos": "", "zh": "have的第三人称单数现在式", "en": [], "enex": [], "ex": ""}, "laws": {"w": "laws", "p": "", "t": "n. 法律；规章（law的复数）", "g": "cet4 cet6 ielts", "note": "", "pos": "n.", "zh": "法律；规章（law的复数）", "en": ["plural of law", "The police."], "enex": [], "ex": ""}, "costs": {"w": "costs", "p": "", "t": "n. 费用；诉讼费；损失（cost的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "费用；诉讼费；损失（cost的复数）", "en": ["plural of cost"], "enex": [], "ex": ""}, "huge": {"w": "huge", "p": "hju:dʒ", "t": "a. 极大的, 巨大的, 无限的", "g": "cet4", "note": "", "pos": "a.", "zh": "极大的, 巨大的, 无限的", "en": ["Very large.", "Very strong, powerful, or dedicated."], "enex": ["Both of my parents are huge supporters of animal rights.", "The band's next album is going to be huge."], "ex": "In our league our coach is huge!"}, "environmental": {"w": "environmental", "p": "in.vaiәrәn'mentәl", "t": "a. 周围的, 环境的\n[经] 环境的, 环保的", "g": "cet6 ielts", "note": "", "pos": "a./[经]", "zh": "周围的, 环境的；环境的, 环保的", "en": ["Pertaining to the environment.", "Environmentally friendly."], "enex": [], "ex": "Planting trees is good for environmental protection."}, "impact": {"w": "impact", "p": "'impækt", "t": "n. 冲击, 冲突, 影响, 效果\nvt. 挤入, 撞击, 压紧, 对...发生影响", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt.", "zh": "冲击, 冲突, 影响, 效果；挤入, 撞击, 压紧, 对...发生影响", "en": ["The striking of one body against another; collision.", "The force or energy of a collision of two objects."], "enex": ["The hatchet cut the wood on impact.", "His spine had an impingement; L4 and L5 made impact, which caused numbness in his leg."], "ex": "Reading aloud every day has a big impact on my speaking."}, "usually": {"w": "usually", "p": "'ju:ʒuәli", "t": "adv. 通常, 大抵", "g": "", "note": "", "pos": "adv.", "zh": "通常, 大抵", "en": ["Most of the time; less than always, but more than occasionally.", "Under normal conditions."], "enex": ["Except for one or two days a year, he usually walks to work."], "ex": ""}, "comes": {"w": "comes", "p": "'kɔmis", "t": "v. 来自；从…来（come的三单形式）", "g": "ielts", "note": "", "pos": "v.", "zh": "来自；从…来（come的三单形式）", "en": ["third-person singular simple present indicative of come"], "enex": [], "ex": ""}, "from": {"w": "from", "p": "frɒm", "t": "prep. 从, 来自, 根据", "g": "", "note": "", "pos": "prep.", "zh": "从, 来自, 根据", "en": [], "enex": [], "ex": ""}, "lake": {"w": "lake", "p": "leik", "t": "n. 湖, 池, 色淀\nv. (使)血球溶解", "g": "ielts", "note": "", "pos": "n./v.", "zh": "湖, 池, 色淀；(使)血球溶解", "en": ["A large, landlocked stretch of water or similar liquid."], "enex": ["a lake of wine"], "ex": "A lake of hot grease covered the floor by the stove."}, "spring": {"w": "spring", "p": "spriŋ", "t": "n. 春天, 弹簧, 跳跃, 弹性, 活力, 泉, 源泉\na. 春天的\nvi. 跳, 弹跳, 涌出, 生长, 裂开, 高耸\nvt. 使跳起, 使爆炸, 突然提出", "g": "toefl ielts", "note": "", "pos": "n./a./vi./vt.", "zh": "春天, 弹簧, 跳跃, 弹性, 活力, 泉, 源泉；春天的；跳, 弹跳, 涌出, 生长, 裂开, 高耸；使跳起, 使爆炸, 突然提出", "en": [], "enex": [], "ex": ""}, "underground": {"w": "underground", "p": "'ʌndәgraund", "t": "n. 地下, 地铁, 地道, 秘密活动\na. 地下的, 秘密的\nadv. 在地下, 秘密地", "g": "toefl ielts", "note": "", "pos": "n./a./adv.", "zh": "地下, 地铁, 地道, 秘密活动；地下的, 秘密的；在地下, 秘密地", "en": ["The regions beneath the surface of the earth, both natural (eg. caves) and man-made (eg. mines).", "Synonym of subway: a railway that is under the ground."], "enex": ["London Underground"], "ex": ""}, "aquifer": {"w": "aquifer", "p": "'ækwifә", "t": "[化] 含水层", "g": "", "note": "", "pos": "[化]", "zh": "含水层", "en": ["An underground layer of water-bearing porous stone, earth, or gravel."], "enex": ["The water in the well came from an aquifer."], "ex": "Farmers pump water from an aquifer deep underground."}, "on": {"w": "on", "p": "ɒn", "t": "prep. 在...之上\nadv. ...上去\na. 正起作用的\n[计] 打开", "g": "ielts", "note": "", "pos": "prep./adv./a./[计]", "zh": "在...之上；...上去；正起作用的；打开", "en": [], "enex": [], "ex": ""}, "average": {"w": "average", "p": "'ævәridʒ", "t": "n. 平均, 平均数, 一般水平, 海损\na. 平均的, 中等的, 平常的\nvt. 算出...平均数, 平均做, 均分, 使平衡\nvi. 平均为, 呈中间色", "g": "cet4 toefl ielts", "note": "", "pos": "n./a./vt./vi.", "zh": "平均, 平均数, 一般水平, 海损；平均的, 中等的, 平常的；算出...平均数, 平均做, 均分, 使平衡；平均为, 呈中间色", "en": ["Any measure of central tendency, especially any mean, the median, or the mode. .mw-parser-output .defdate{font-size:smaller}"], "enex": ["You need to show some averages in an executive summary, show some samples of raw data in the document body, and move the full raw data to an appendix.", "The average of 10, 20 and 24 is (10 + 20 + 24)/3 = 18."], "ex": "The average student in my class reads two books a month."}, "manufacturers": {"w": "manufacturers", "p": "", "t": "n. 制造商；厂商", "g": "cet4 cet6", "note": "", "pos": "n.", "zh": "制造商；厂商", "en": ["plural of manufacturer"], "enex": [], "ex": ""}, "liters": {"w": "liters", "p": "", "t": "公升", "g": "", "note": "", "pos": "", "zh": "公升", "en": ["plural of liter"], "enex": [], "ex": ""}, "make": {"w": "make", "p": "meik", "t": "vt. 制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行\nvi. 开始, 前进, 增大, 被制造, 被处理\nn. 制造, 构造, 性情", "g": "ielts", "note": "", "pos": "vt./vi./n.", "zh": "制造, 安排, 创造, 构成, 使得, 产生, 造成, 整理, 布置, 引起, 到达, 进行；开始, 前进, 增大, 被制造, 被处理；制造, 构造, 性情", "en": ["To create.\nTo build, construct, produce, or originate.", "To build, construct, produce, or originate."], "enex": ["We made a bird feeder for our yard.", "I'll make a man out of him yet."], "ex": "I made a poem for her wedding."}, "one": {"w": "one", "p": "wʌn", "t": "n. 一(个)\npron. 一, 任何人\nnum. 一, 一个\na. 一致的, 完整的", "g": "ielts", "note": "", "pos": "n./pron./num./a.", "zh": "一(个)；一, 任何人；一, 一个；一致的, 完整的", "en": [], "enex": [], "ex": ""}, "liter": {"w": "liter", "p": "'li:tә", "t": "n. 公升\n[化] 升", "g": "cet4 cet6", "note": "", "pos": "n./[化]", "zh": "公升；升", "en": ["Alternative form of litre, one cubic decimeter."], "enex": [], "ex": ""}, "plastic": {"w": "plastic", "p": "'plæstik", "t": "n. 塑料, 可塑体, 可塑性物质\na. 塑料的, 塑造的, 有可塑性的, 造型的, 易受影响的, 有创造力的", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./a.", "zh": "塑料, 可塑体, 可塑性物质；塑料的, 塑造的, 有可塑性的, 造型的, 易受影响的, 有创造力的", "en": [], "enex": [], "ex": ""}, "bottles": {"w": "bottles", "p": "ˈbɔtlz", "t": "n. 瓶子( bottle的名词复数 ); （婴儿）奶瓶; 一瓶（的量）; 酒", "g": "", "note": "", "pos": "n.", "zh": "瓶子( bottle的名词复数 ); （婴儿）奶瓶; 一瓶（的量）; 酒", "en": ["plural of bottle"], "enex": [], "ex": ""}, "they": {"w": "they", "p": "ðei", "t": "pron. 他们, 它们", "g": "", "note": "", "pos": "pron.", "zh": "他们, 它们", "en": [], "enex": [], "ex": ""}, "billions": {"w": "billions", "p": "'bɪljənz", "t": "n. 十亿（billion的复数形式）", "g": "", "note": "", "pos": "n.", "zh": "十亿（billion的复数形式）", "en": ["plural of billion"], "enex": [], "ex": ""}, "gallons": {"w": "gallons", "p": "", "t": "n. 加仑；一加仑的容器；大量（gallon的复数）", "g": "cet4 cet6 toefl", "note": "", "pos": "n.", "zh": "加仑；一加仑的容器；大量（gallon的复数）", "en": ["plural of gallon"], "enex": [], "ex": ""}, "oil": {"w": "oil", "p": "ɒil", "t": "n. 油, 石油, 油画颜料\nvt. 涂油于, 使融化成油状, 加油于\nvi. 加燃油, 融化", "g": "cet4 ielts", "note": "", "pos": "n./vt./vi.", "zh": "油, 石油, 油画颜料；涂油于, 使融化成油状, 加油于；加燃油, 融化", "en": ["Liquid fat."], "enex": [], "ex": ""}, "every": {"w": "every", "p": "'evri", "t": "a. 每一, 所有的", "g": "", "note": "", "pos": "a.", "zh": "每一, 所有的", "en": [], "enex": [], "ex": ""}, "year": {"w": "year", "p": "jiә", "t": "n. 年, 年度, 年龄\n[经] 年度", "g": "", "note": "", "pos": "n./[经]", "zh": "年, 年度, 年龄；年度", "en": ["A period of time akin to the time taken for the Earth to undergo a full cycle of seasons."], "enex": ["we moved to this town a year ago;  I quit smoking exactly one year ago"], "ex": ""}, "times": {"w": "times", "p": "taimz", "t": "n. 时代, 境遇, 时报", "g": "ielts", "note": "", "pos": "n.", "zh": "时代, 境遇, 时报", "en": ["plural of time", "The circumstances of a certain time."], "enex": ["It's been ten times more difficult than expected.", "Modern times are so very different from the past."], "ex": "The concept has existed since times unknown."}, "energy": {"w": "energy", "p": "'enәdʒi", "t": "n. 精力, 精神, 活力, 能量\n[化] 能; 能量", "g": "cet4 cet6 ielts", "note": "", "pos": "n./[化]", "zh": "精力, 精神, 活力, 能量；能; 能量", "en": ["The impetus behind all motion and all activity.", "The capacity to do work."], "enex": [], "ex": ""}, "needs": {"w": "needs", "p": "ni:dz", "t": "adv. （只与must连用）必须地", "g": "", "note": "", "pos": "adv.", "zh": "（只与must连用）必须地", "en": ["Either directly or indirectly preceded or followed by an auxiliary verb, often must: of necessity or need; necessarily, indispensably."], "enex": [], "ex": ""}, "difficult": {"w": "difficult", "p": "'difikәlt", "t": "a. 困难的", "g": "ielts", "note": "", "pos": "a.", "zh": "困难的", "en": ["Hard, not easy, requiring much effort.", "Hard to manage, uncooperative, troublesome."], "enex": ["difficult of accomplishment", "However, the difficult weather conditions will ensure Yunnan has plenty of freshwater."], "ex": "Stop being difficult and eat your broccoli—you know it's good for you."}, "words": {"w": "words", "p": "", "t": "n. 言语；话语；字（word的复数）", "g": "ielts", "note": "", "pos": "n.", "zh": "言语；话语；字（word的复数）", "en": ["plural of word"], "enex": ["Words have a longer life than deeds. — Pindar (translated)"], "ex": ""}, "useful": {"w": "useful", "p": "'ju:sful", "t": "a. 有用的, 有益的\n[机] 有用的, 有效的", "g": "cet4 cet6 ielts", "note": "", "pos": "a./[机]", "zh": "有用的, 有益的；有用的, 有效的", "en": ["Having a practical or beneficial use."], "enex": ["prove useful"], "ex": "practically useful"}, "purpose": {"w": "purpose", "p": "'pә:pәs", "t": "n. 目的, 意向, 决心, 用途, 效果, 论题\nvt. 意欲, 企图, 计划", "g": "cet4 cet6 ielts", "note": "", "pos": "n./vt.", "zh": "目的, 意向, 决心, 用途, 效果, 论题；意欲, 企图, 计划", "en": ["The end for which something is done, is made or exists.", "Function, role."], "enex": ["What is the purpose of your visit?"], "ex": "The exceptionally small gate-leg table served the purpose of a tea table admirably."}, "something": {"w": "something", "p": "'sʌmθiŋ", "t": "pron. 某事, 某物", "g": "", "note": "", "pos": "pron.", "zh": "某事, 某物", "en": ["An uncertain or unspecified thing; one thing.", "A quality to a moderate degree."], "enex": ["I must have forgotten to pack something, but I can't think what.", "I have something for you in my bag."], "ex": "The performance was something of a disappointment."}, "everyone": {"w": "everyone", "p": "'evriwʌn", "t": "pron. 每个人, 人人\n[计] 系统中的一个组名", "g": "", "note": "", "pos": "pron./[计]", "zh": "每个人, 人人；系统中的一个组名", "en": ["Every individual in a set; every person."], "enex": [], "ex": ""}, "pleasant": {"w": "pleasant", "p": "'pleznt", "t": "a. 愉快的, 可爱的, 活泼的, 亲切的", "g": "cet4 cet6 ielts", "note": "", "pos": "a.", "zh": "愉快的, 可爱的, 活泼的, 亲切的", "en": ["Giving pleasure; pleasing in manner.", "Facetious, joking."], "enex": ["We had a pleasant walk around the town."], "ex": "It wasn't so hot outside, but pleasant enough to have lunch in the garden."}, "layer": {"w": "layer", "p": "'leiә", "t": "n. 层, 产卵鸡, 放置者\nvt. 分层堆积, 压植\n[计] 层", "g": "cet4 cet6 toefl ielts", "note": "", "pos": "n./vt./[计]", "zh": "层, 产卵鸡, 放置者；分层堆积, 压植；层", "en": ["A single thickness of some material covering a surface.", "An item of clothing worn under or over another."], "enex": ["Wrap the loaf in two layers of aluminum foil before putting it in the oven.", "After the first coat of paint dried, he applied another layer."], "ex": "It's cold now but it will warm up this afternoon. Make sure you wear layers."}, "rock": {"w": "rock", "p": "rɒk", "t": "n. 岩石, 岩礁, 石头, 基石, 暗礁, 摇动, 摇滚乐\nvt. 摇摆, 摇动, 使摇晃, 使动摇\nvi. 摇, 摇动", "g": "cet4 cet6 ielts", "note": "", "pos": "n./vt./vi.", "zh": "岩石, 岩礁, 石头, 基石, 暗礁, 摇动, 摇滚乐；摇摆, 摇动, 使摇晃, 使动摇；摇, 摇动", "en": ["A formation of minerals, specifically:\n  The naturally occurring aggregate of solid mineral matter that constitutes a significant part of the earth's crust."], "enex": ["The face of the cliff is solid rock."], "ex": "The ship crashed on the rocks."}, "sand": {"w": "sand", "p": "sænd", "t": "n. 沙, 沙子, 沙滩, 光阴, 生涯\nvt. 撒沙, 以沙掩盖", "g": "cet4 cet6", "note": "", "pos": "n./vt.", "zh": "沙, 沙子, 沙滩, 光阴, 生涯；撒沙, 以沙掩盖", "en": [], "enex": [], "ex": ""}, "earth": {"w": "earth", "p": "ә:θ", "t": "n. 地球, 泥土, 世界, 尘世\nvt. 埋入土中, 赶入洞内\nvi. 躲入洞内", "g": "", "note": "", "pos": "n./vt./vi.", "zh": "地球, 泥土, 世界, 尘世；埋入土中, 赶入洞内；躲入洞内", "en": ["Soil."], "enex": ["This is good earth for growing potatoes."], "ex": "She sighed when the plane's wheels finally touched earth."}, "contains": {"w": "contains", "p": "", "t": "v. 包含；容纳；包含某字符串（contain的单三形式）", "g": "cet4 cet6 toefl", "note": "", "pos": "v.", "zh": "包含；容纳；包含某字符串（contain的单三形式）", "en": ["third-person singular simple present indicative of contain"], "enex": [], "ex": ""}};
+const CN = {cet4:'四级',cet6:'六级',ielts:'雅思',toefl:'托福'};
+const COLOR = {cet4:'#16a34a',cet6:'#2563eb',ielts:'#ea580c',toefl:'#9333ea'};
+const sheet=document.getElementById('sheet'), backdrop=document.getElementById('backdrop');
+let autoSpk = true;
+let VOICES = [];
+/* voice source: 'local' (default, reliable offline) or 'net' (higher quality
+   when online, chosen manually via the 🎙 chip); persisted per device */
+let useNetVoice = false;
+try{ useNetVoice = localStorage.getItem('ttsMode')==='net'; }catch(e){}
+function loadVoices(){ try{ if('speechSynthesis' in window){ const vs=speechSynthesis.getVoices()||[]; if(vs.length) VOICES=vs; } }catch(e){} }
+if('speechSynthesis' in window){ loadVoices(); try{ speechSynthesis.onvoiceschanged = loadVoices }catch(e){} }
+/* Chrome often returns an empty voice list until voiceschanged fires;
+   the first taps used to race that load and speak with no usable voice
+   (phone Chrome: silent at first, works later). Wait briefly for it. */
+function ensureVoices(cb){
+  loadVoices();
+  if(VOICES.length || !('speechSynthesis' in window)){ cb(); return; }
+  let done=false;
+  const go=()=>{ if(done) return; done=true; loadVoices(); cb(); };
+  try{
+    const h=()=>{ try{ speechSynthesis.removeEventListener('voiceschanged', h); }catch(e){} go(); };
+    speechSynthesis.addEventListener('voiceschanged', h);
+  }catch(e){}
+  setTimeout(go, 700);
+}
+function _bestEnVoice(localOnly){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  let pool = good.length ? good : en;
+  if(localOnly){ pool = pool.filter(v=>v.localService); if(!pool.length) return null; }
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/microsoft/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = pool.find(p); if(f) return f; }
+  return pool[0];
+}
+/* Ordered, de-duplicated fallback candidates. Crucially this includes an
+   EXPLICIT on-device English voice and an explicit any-English voice
+   before the system default: on Chinese Windows the system default is a
+   Chinese voice and Chrome's unnamed default can be the same failing
+   Google network voice as the first pick, so the old single retry with
+   no voice could fail silently a second time. */
+function _voiceCandidates(){
+  const out=[]; const seen={};
+  const push=(v)=>{
+    const k = v ? (v.voiceURI || (v.name+'|'+v.lang)) : '__default__';
+    if(seen[k]) return; seen[k]=1; out.push(v);
+  };
+  push(pickVoice());
+  push(_bestEnVoice(true));
+  push(_bestEnVoice(false));
+  push(null);
+  return out;
+}
+let _fbAudio = null;
+/* Last resort: an online dictionary pronunciation (Youdao, American,
+   reachable in China without a proxy). This covers desktops whose
+   Windows has no English voice installed and whose only English voice
+   is a Google network voice that cannot be reached. */
+function _playFallbackAudio(w, seq){
+  if(seq!==_speakSeq) return;
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: 在线发音（有道美音）';
+    _fbAudio = new Audio('https://dict.youdao.com/dictvoice?audio='+encodeURIComponent(w)+'&type=2');
+    const p=_fbAudio.play();
+    if(p && p.catch) p.catch(()=>{});
+  }catch(e){}
+}
+function _cleanSpeakText(w){
+  return String(w||'').replace(/\s*\.\.\.\s*/g,' ').replace(/\s+/g,' ').trim();
+}
+function esc(s){return String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+function pickVoice(){
+  if(!VOICES.length) return null;
+  const en = VOICES.filter(v=>v.lang && v.lang.toLowerCase().replace('_','-').indexOf('en-')===0);
+  if(!en.length) return null;
+  // skip known robotic voices when a better one exists
+  const good = en.filter(v=>!/espeak|pico/i.test(v.name||''));
+  const pool = good.length ? good : en;
+  // default: on-device voices (network voices can fail silently when offline);
+  // the 🎙 chip lets the user switch to network voices manually
+  const local = pool.filter(v=>v.localService);
+  const net = pool.filter(v=>!v.localService);
+  const use = useNetVoice ? (net.length?net:pool) : (local.length?local:pool);
+  const prefs = [
+    v=>/google/i.test(v.name||'') && /^en-us/i.test(v.lang||''),
+    v=>/google/i.test(v.name||'') && /^en/i.test(v.lang||''),
+    v=>/^en-us/i.test(v.lang||''),
+    v=>/^en-gb/i.test(v.lang||''),
+    v=>/^en/i.test(v.lang||''),
+  ];
+  for(const p of prefs){ const f = use.find(p); if(f) return f; }
+  return use[0];
+}
+let _lastU = null;
+let _speakSeq = 0;
+function _voiceLabel(v){
+  return v ? v.name+' ('+v.lang+', '+(v.localService?'本机':'网络')+')' : '系统默认';
+}
+function speak(raw){
+  const w=_cleanSpeakText(raw);
+  if(!w) return;
+  const seq=++_speakSeq;
+  try{ if(_fbAudio){ _fbAudio.pause(); _fbAudio=null; } }catch(e){}
+  if(!('speechSynthesis' in window)){ _playFallbackAudio(w, seq); return; }
+  ensureVoices(()=>{ if(seq===_speakSeq) _speakAttempt(w, _voiceCandidates(), 0, seq); });
+}
+/* Speak with a fallback chain over explicit voice candidates: if a voice
+   errors or never starts (silent network-voice failure), try the next
+   candidate; if every speechSynthesis voice fails, play an online
+   dictionary pronunciation instead. seq guards against stale attempts
+   from an earlier tap. */
+function _speakAttempt(w, cands, n, seq){
+  if(seq!==_speakSeq) return;
+  if(n>=cands.length){ _playFallbackAudio(w, seq); return; }
+  const v=cands[n];
+  const u = new SpeechSynthesisUtterance(w);
+  u.lang='en-US'; u.rate=.85; u.pitch=1; u.volume=1;
+  if(v) u.voice = v;
+  _lastU = u; /* keep a reference: avoids GC-silenced utterances */
+  try{
+    const vm=document.getElementById('voiceMode');
+    if(vm) vm.title='当前语音: '+_voiceLabel(v)+(n>0?'（已自动切换）':'');
+  }catch(e){}
+  let started=false, done=false;
+  const finish=(ok)=>{
+    if(done||seq!==_speakSeq) return; done=true; clearTimeout(to); clearTimeout(to2);
+    if(!ok){
+      try{ speechSynthesis.cancel(); }catch(e){}
+      setTimeout(()=>_speakAttempt(w, cands, n+1, seq), 60);
+    }
+  };
+  u.onstart=()=>{ started=true; };
+  u.onend=()=>finish(true);
+  u.onerror=()=>finish(false);
+  const to=setTimeout(()=>{ if(!started) finish(false); }, 1400); /* no-start => failed */
+  const to2=setTimeout(()=>finish(false), 8000); /* started but never ends => failed */
+  /* Only cancel when something is actually queued: a bare cancel() right
+     before speak() silently swallows the utterance on some Chrome builds.
+     The short delay after a real cancel makes the queue reliable
+     (the Android no-sound bug). */
+  try{ if(speechSynthesis.speaking||speechSynthesis.pending) speechSynthesis.cancel(); }catch(e){}
+  try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){}
+  setTimeout(()=>{ try{ if(seq===_speakSeq){ speechSynthesis.speak(u); if(speechSynthesis.paused) speechSynthesis.resume(); } }catch(e){ finish(false); } }, 90);
+  setTimeout(()=>{ try{ if(speechSynthesis.paused) speechSynthesis.resume(); }catch(e){} }, 350);
+}
+function showWord(key, surface){
+  const v=VOCAB[key];
+  let html='';
+  if(v){
+    const tags=v.g?v.g.split(' '):[];
+    html=`<div class="row"><div class="cw">${esc(surface||v.w)}</div><div style="display:flex;align-items:center;gap:4px"><button class="spk" data-say="${esc(v.w)}">\uD83D\uDD0A \u6717\u8BFB</button><span class="x" data-close="1">\u2715</span></div></div>
+    <div class="cp">/${esc(v.p)}/</div>
+    ${v.pos?`<div class="csec"><span class="clab">\u8BCD\u6027</span><span>${esc(v.pos)}</span></div>`:''}
+    <div class="csec"><span class="clab">\u4E2D\u6587\u610F\u601D</span><span>${esc(v.zh||v.t)}</span></div>
+    ${v.en&&v.en.length?`<div class="csec"><span class="clab">\u82F1\u8BED\u91CA\u4E49</span>${v.en.map((d,i)=>`<div class="cen">${i+1}. ${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.enex&&v.enex.length?`<div class="csec"><span class="clab">\u642D\u914D\u7528\u6CD5</span>${v.enex.map(d=>`<div class="cen ex">${esc(d)}</div>`).join('')}</div>`:''}
+    ${v.ex?`<div class="csec"><span class="clab">\u4F8B\u53E5</span><div class="cen ex">${esc(v.ex)}</div></div>`:''}
+    ${v.note?`<div class="note">${esc(v.note)}</div>`:''}
+    ${tags.length?`<div class="tags">${tags.map(t=>`<span class="tag" style="background:${COLOR[t]}">${CN[t]}\u8BCD\u6C47</span>`).join('')}</div>`:''}
+    <div><button class="cpy" data-copy="${esc(v.w)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }else{
+    html=`<div class="row"><div class="cw">${esc(surface||key)}</div><span class="x" data-close="1">\u2715</span></div>
+    <div class="ct" style="color:#a8a29e">\u8BCD\u5E93\u6682\u672A\u6536\u5F55\u8FD9\u4E2A\u8BCD\uFF08\u53EF\u80FD\u662F\u4EBA\u540D\u3001\u5730\u540D\u6216\u4E13\u6709\u540D\u8BCD\uFF09\u3002</div>
+    <div><button class="cpy" data-copy="${esc(surface||key)}">\u590D\u5236\u5355\u8BCD</button></div>`;
+  }
+  document.getElementById('cardBody').innerHTML=html;
+  sheet.classList.add('open');backdrop.classList.add('open');
+}
+function closeSheet(){sheet.classList.remove('open');backdrop.classList.remove('open')}
+function copyWord(w, btn){
+  const ta=document.createElement('textarea');
+  ta.value=w; ta.style.position='fixed'; ta.style.opacity='0';
+  document.body.appendChild(ta); ta.select();
+  let ok=false;
+  try{ ok=document.execCommand('copy') }catch(e){}
+  document.body.removeChild(ta);
+  if(ok && btn){ const old=btn.textContent; btn.textContent='\u5DF2\u590D\u5236 \u2713'; setTimeout(()=>{ btn.textContent=old },1500) }
+}
+function wordOf(el){
+  const v=VOCAB[el.dataset.k];
+  return v ? v.w : (el.dataset.s || el.textContent);
+}
+/* ---- reading speed timer ---- */
+let spd={on:false};
+function spdFmt(ms){const s=Math.floor(ms/1000);return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0');}
+function spdStop(rec){
+  if(!spd.on)return;
+  clearInterval(spd.int);
+  const secs=(Date.now()-spd.t0)/1000;
+  spd.btn.textContent='\u23F1 \u6D4B\u901F';spd.btn.classList.remove('running');
+  if(rec&&secs>3){
+    const wpm=Math.round(spd.words/(secs/60));
+    let hist=[];try{hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');}catch(e){}
+    hist.push({d:new Date().toISOString().slice(0,10),t:spd.title,w:wpm});
+    hist=hist.slice(-30);
+    try{localStorage.setItem('readSpeed',JSON.stringify(hist));}catch(e){}
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    spd.res.textContent='本次 '+wpm+' \u8BCD/\u5206 \u00B7 \u7528\u65F6 '+Math.round(secs)+' \u79D2 \u00B7 \u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+  }else{spd.res.textContent='';}
+  spd.on=false;
+}
+function spdToggle(btn){
+  if(spd.on&&spd.btn===btn){spdStop(true);return;}
+  spdStop(true); /* a different article's timer: record the running one first */
+  spd={on:true,t0:Date.now(),words:+btn.dataset.words||0,title:btn.dataset.title||'',btn:btn,res:btn.parentElement.querySelector('.speed-res')};
+  btn.textContent='\u23F9 00:00';btn.classList.add('running');
+  spd.res.textContent='\u8BA1\u65F6\u4E2D\u2026\u8BFB\u5B8C\u70B9\u300C\u7ED3\u675F\u300D';
+  spd.int=setInterval(function(){btn.textContent='\u23F9 '+spdFmt(Date.now()-spd.t0);},500);
+}
+document.addEventListener('click',e=>{
+  const say=e.target.closest('[data-say]');
+  if(say){ speak(say.dataset.say); return }
+  const cp=e.target.closest('[data-copy]');
+  if(cp){ copyWord(cp.dataset.copy, cp); return }
+  if(e.target.closest('[data-close]')){ closeSheet(); return }
+  const tb=e.target.closest('.trbtn');
+  if(tb){
+    const t=document.getElementById(tb.dataset.t);
+    if(t){ const hidden=t.hasAttribute('hidden');
+      if(hidden){ t.removeAttribute('hidden'); tb.textContent='\u6536\u8D77\u8BD1\u6587' }
+      else{ t.setAttribute('hidden',''); tb.textContent='\u8BD1\u6587' } }
+    return;
+  }
+  const zht=e.target.closest('.zh-toggle');
+  if(zht){
+    const p=zht.parentElement.querySelector('.zh');
+    const hidden=p.hasAttribute('hidden');
+    if(hidden){p.removeAttribute('hidden');zht.textContent='\u6536\u8D77\u8BD1\u6587';zht.classList.add('on');}
+    else{p.setAttribute('hidden','');zht.textContent='\u4E2D\u6587\u7FFB\u8BD1';zht.classList.remove('on');}
+    return;
+  }
+  const spb=e.target.closest('.speed-btn');
+  if(spb){ spdToggle(spb); return; }
+  const aspk=e.target.closest('#autospk');
+  if(aspk){
+    autoSpk=!autoSpk;
+    aspk.textContent = autoSpk ? '\uD83D\uDD0A \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5F00' : '\uD83D\uDD07 \u70B9\u8BCD\u53D1\u97F3\uFF1A\u5173';
+    aspk.classList.toggle('off', !autoSpk);
+    return;
+  }
+  const vmode=e.target.closest('#voiceMode');
+  if(vmode){
+    useNetVoice=!useNetVoice;
+    try{ localStorage.setItem('ttsMode', useNetVoice?'net':'local'); }catch(e){}
+    vmode.textContent = useNetVoice ? '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC' : '\uD83C\uDF99 \u8BED\u97F3\uFF1A\u672C\u673A';
+    return;
+  }
+  const w=e.target.closest('.w');
+  if(w){ if(autoSpk) speak(wordOf(w)); showWord(w.dataset.k, w.textContent); return }
+  const vi=e.target.closest('.vitem');
+  if(vi){ if(autoSpk) speak(wordOf(vi)); showWord(vi.dataset.k, vi.dataset.s); return }
+});
+backdrop.addEventListener('click',closeSheet);
+document.querySelectorAll('.chip[data-lv]').forEach(c=>c.addEventListener('click',()=>{
+  const lv=c.dataset.lv;c.classList.toggle('off');
+  document.getElementById('doc').classList.toggle('hide-'+lv, c.classList.contains('off'));
+}));
+/* ---- flashcards ---- */
+const FC = [{"w": "convenient", "p": "kәn'vi:njәnt", "pos": "a.", "t": "方便的；合宜的", "ex": "The small shop near our school is very convenient.", "ex_zh": "我们学校附近的小店很方便。", "use": "日常口语和书面都常用，形容省时省力、顺手好用。", "scenes": [{"scene": "学校门口就有文具店，缺什么下楼就能买。", "tag": "课堂日常", "q": "How would you describe the shop near your school?", "ex": "The shop near our school is very convenient.", "ex_zh": "我们学校附近的商店很方便。"}, {"scene": "手机支付不用找零，买菜扫一下就走。", "tag": "日常生活", "q": "Why do you like paying by phone?", "ex": "Paying by phone is convenient because I never need small change.", "ex_zh": "手机支付很方便，因为我不用准备零钱。"}, {"scene": "你问同事周五下午开会行不行，会不会耽误接孩子。", "tag": "职场日常", "q": "What did you ask your colleague about Friday afternoon?", "ex": "Is Friday afternoon convenient for a meeting?", "ex_zh": "周五下午开会方便吗？"}], "note": "主语通常是事物或时间，不要说 I am convenient 来表示我方便。", "patterns": [{"k": "对某人方便", "v": "convenient for somebody"}, {"k": "方便的时间", "v": "a convenient time"}, {"k": "交通方便", "v": "convenient transport"}], "cn": "", "trigger": "一件事省时又顺手时，第一时间想到：convenient。", "phrase": false}, {"w": "universal", "p": ".ju:ni'vә:sl", "pos": "a.", "t": "全世界的；普遍的；宇宙的；通用的", "ex": "Music is a universal language that everyone understands.", "ex_zh": "音乐是一种人人都能懂的通用语言。", "use": "较正式，新闻和书面语常见，表示普遍的、全体的。", "scenes": [{"scene": "不管哪个国家，笑容都能让陌生人放松下来。", "tag": "生活感悟", "q": "How would you describe a smile across cultures?", "ex": "A smile is a universal sign of friendliness.", "ex_zh": "微笑是友善的普遍标志。"}, {"scene": "学校要求所有学生都参加晨跑，没有例外。", "tag": "学校日常", "q": "What rule did the school make for all students?", "ex": "Morning running became a universal rule at our school.", "ex_zh": "晨跑成了我们学校人人都要遵守的规定。"}], "note": "重音在第三个音节 uni-VER-sal；与 universe（宇宙）同源但意思不同。", "patterns": [{"k": "普遍真理", "v": "a universal truth"}, {"k": "人人适用", "v": "universal for everyone"}, {"k": "通用语言", "v": "a universal language"}], "cn": "", "trigger": "一件事对所有人、所有地方都成立时，第一时间想到：universal。", "phrase": false}, {"w": "luxury", "p": "'lʌkʃәri", "pos": "n.", "t": "奢侈；豪华", "ex": "For busy parents, a quiet cup of tea is a small luxury.", "ex_zh": "对忙碌的父母来说，安安静静喝杯茶是一种小奢侈。", "use": "日常和新闻都可用，既指奢侈品，也指难得的享受。", "scenes": [{"scene": "带娃一整天后，你终于能独自泡个热水澡，觉得太难得了。", "tag": "家庭生活", "q": "How would you describe that quiet bath after a long day?", "ex": "A quiet bath felt like a real luxury after a long day with my child.", "ex_zh": "带了一整天孩子后，安静泡个澡感觉真是一种奢侈。"}, {"scene": "商场一楼全是名牌包和手表，价格高得吓人。", "tag": "购物日常", "q": "What kind of shops are on the first floor of the mall?", "ex": "The first floor is full of luxury shops.", "ex_zh": "一楼全是奢侈品商店。"}], "note": "形容词是 luxurious（豪华的），不要把 luxury 直接当形容词用错位置。", "patterns": [{"k": "奢侈品", "v": "luxury goods"}, {"k": "一种小奢侈", "v": "a small luxury"}, {"k": "过奢侈生活", "v": "live in luxury"}], "cn": "可数 & 不可数：可数时指「一件奢侈品」；不可数时指「奢侈、难得的享受」", "trigger": "难得享受一次、平时舍不得时，第一时间想到：luxury。", "phrase": false}, {"w": "toxic", "p": "'tɒksik", "pos": "a.", "t": "有毒的；中毒的", "ex": "Keep toxic cleaning liquids away from children.", "ex_zh": "让有毒的清洁液远离孩子。", "use": "新闻和日常都常用；也可形容有毒的人际关系（网络用语）。", "scenes": [{"scene": "你把漂白水放到高柜子里，怕孩子误喝。", "tag": "家庭安全", "q": "Why did you move the bleach to a high cupboard?", "ex": "Bleach is toxic, so I keep it away from my child.", "ex_zh": "漂白水有毒，所以我让它远离孩子。"}, {"scene": "工厂偷偷排放废水，河里的鱼都翻了肚。", "tag": "新闻场景", "q": "What happened to the fish in the river?", "ex": "Toxic waste from the factory killed the fish in the river.", "ex_zh": "工厂的有毒废水毒死了河里的鱼。"}], "note": "toxic 强调本身有毒；poisonous 更常用于食物和动植物。", "patterns": [{"k": "有毒物质", "v": "toxic substances"}, {"k": "有毒废物", "v": "toxic waste"}, {"k": "有毒关系", "v": "a toxic relationship"}], "cn": "", "trigger": "看到骷髅标志、警告不能碰的液体时，第一时间想到：toxic。", "phrase": false}, {"w": "chemical", "p": "'kemikl", "pos": "n.", "t": "化学药品", "ex": "This chemical can clean the sink in one minute.", "ex_zh": "这种化学品一分钟就能把水槽洗干净。", "use": "名词指化学物质，形容词指化学的；新闻和日常都常见。", "scenes": [{"scene": "洗手间水垢很厚，你倒了点强力清洁剂，刺鼻味很重。", "tag": "家庭生活", "q": "What did you use to clean the bathroom?", "ex": "I used a strong chemical to clean the bathroom.", "ex_zh": "我用了一种强力化学品清洁洗手间。"}, {"scene": "农民喷洒农药时戴着口罩和手套，怕伤到皮肤。", "tag": "生活场景", "q": "Why was the farmer wearing gloves and a mask?", "ex": "He was spraying chemicals on the field.", "ex_zh": "他正在往地里喷洒化学药剂。"}], "note": "chemicals 复数常指农药、清洁剂等化学品；chemistry 是化学这门学科。", "patterns": [{"k": "化学物质", "v": "chemical substances"}, {"k": "化学反应", "v": "a chemical reaction"}, {"k": "化学工厂", "v": "a chemical factory"}], "cn": "可数名词", "trigger": "瓶身上写着成分表、警告勿入口时，第一时间想到：chemical。", "phrase": false}, {"w": "environmental", "p": "in.vaiәrәn'mentәl", "pos": "a.", "t": "周围的；环境的", "ex": "Planting trees is good for environmental protection.", "ex_zh": "种树有利于环境保护。", "use": "新闻和正式书面语高频，日常谈环保时也常用。", "scenes": [{"scene": "学校组织学生去河边捡垃圾，保护水源。", "tag": "学校活动", "q": "What was the school activity by the river about?", "ex": "It was an environmental activity to protect the river.", "ex_zh": "这是一次保护河流的环保活动。"}, {"scene": "你买东西时自带布袋，减少塑料袋使用。", "tag": "日常生活", "q": "Why do you bring your own bag when shopping?", "ex": "It is a small environmental choice.", "ex_zh": "这是一个小小的环保选择。"}], "note": "名词是 environment，形容词加 -al；拼写注意中间的 n 不要漏。", "patterns": [{"k": "环境保护", "v": "environmental protection"}, {"k": "环境问题", "v": "environmental problems"}, {"k": "环保组织", "v": "an environmental group"}], "cn": "", "trigger": "谈到保护自然、减少污染时，第一时间想到：environmental。", "phrase": false}, {"w": "impact", "p": "'impækt", "pos": "n.", "t": "冲击；冲突；影响；效果", "ex": "Reading aloud every day has a big impact on my speaking.", "ex_zh": "每天朗读对我的口语影响很大。", "use": "新闻和正式表达高频，日常也可说 have an impact on。", "scenes": [{"scene": "自从每天陪孩子读绘本，他的词汇量明显变大了。", "tag": "家庭生活", "q": "What change did daily reading bring to your son?", "ex": "Daily reading had a big impact on his vocabulary.", "ex_zh": "每天阅读对他的词汇量影响很大。"}, {"scene": "一场暴雨让全城交通几乎瘫痪。", "tag": "新闻场景", "q": "What did the heavy rain do to traffic in the city?", "ex": "The heavy rain had a huge impact on traffic.", "ex_zh": "暴雨对交通造成了巨大影响。"}], "note": "impact 后面接 on 再加受影响的对象，不要说 impact to。", "patterns": [{"k": "对……有影响", "v": "have an impact on ..."}, {"k": "巨大影响", "v": "a huge impact"}, {"k": "负面影响", "v": "a negative impact"}], "cn": "可数名词", "trigger": "一件事带来的后果很明显时，第一时间想到：impact。", "phrase": false}, {"w": "average", "p": "'ævәridʒ", "pos": "n.", "t": "平均；平均数；一般水平；海损", "ex": "The average student in my class reads two books a month.", "ex_zh": "我班上普通学生每月读两本书。", "use": "日常和新闻都常用，可作名词、形容词；作形容词还有普通的、一般的之义。", "scenes": [{"scene": "你统计全班身高，算出大概一米五左右。", "tag": "课堂日常", "q": "What height did you get for the class?", "ex": "The average height of my class is about 1.5 meters.", "ex_zh": "我班的平均身高约一米五。"}, {"scene": "这家面馆味道一般，不难吃也不惊艳。", "tag": "外出就餐", "q": "How would you describe the noodles at that shop?", "ex": "The noodles were just average.", "ex_zh": "那家店的面条味道一般。"}], "note": "average 作形容词时还有平庸的、一般的之义，语气不算夸奖。", "patterns": [{"k": "平均水平", "v": "the average level"}, {"k": "高于平均", "v": "above average"}, {"k": "普通学生", "v": "an average student"}], "cn": "可数名词", "trigger": "把全班数字摊平算个中间值时，第一时间想到：average。", "phrase": false}, {"w": "manufacturer", "p": ".mænju'fæktʃәrә", "pos": "n.", "t": "制造业者；厂商", "ex": "The manufacturer recalled the toy because it was unsafe.", "ex_zh": "生产商召回了那款玩具，因为它不安全。", "use": "新闻和商务语境常用，指制造商、生产厂家，日常口语较少用。", "scenes": [{"scene": "手机电池出问题，公司宣布免费更换，新闻里点名了生产厂家。", "tag": "新闻场景", "q": "Who announced the free battery replacement?", "ex": "The manufacturer announced a free battery replacement.", "ex_zh": "生产商宣布免费更换电池。"}], "note": "词长但可拆：manu-（手）+ fact（做）+ -urer；重音在第三个音节。", "patterns": [{"k": "汽车制造商", "v": "a car manufacturer"}, {"k": "生产商召回", "v": "The manufacturer recalled ..."}, {"k": "本地厂家", "v": "a local manufacturer"}], "cn": "可数名词", "trigger": "产品出问题、新闻点名生产厂家时，第一时间想到：manufacturer。", "phrase": false}, {"w": "aquifer", "p": "'ækwifә", "pos": "[化]", "t": "含水层", "ex": "Farmers pump water from an aquifer deep underground.", "ex_zh": "农民从地下深处的含水层抽水。", "use": "科普和环境新闻里的专业词，日常口语很少用，认识即可。", "scenes": [{"scene": "村里打了一口深井，水来自地下岩层，旱季也不干。", "tag": "生活场景", "q": "Where does the water in the deep well come from?", "ex": "The water comes from an aquifer underground.", "ex_zh": "水来自地下含水层。"}], "note": "aqui- 与水有关，如 aquarium（水族馆）；发音近似 AK-wi-fer。", "patterns": [{"k": "地下含水层", "v": "an underground aquifer"}, {"k": "从含水层抽水", "v": "pump water from an aquifer"}], "cn": "可数名词", "trigger": "讲地下水藏在岩层里时，第一时间想到：aquifer。", "phrase": false}, {"w": "aging", "p": "'eidʒiŋ", "pos": "n.", "t": "老化；变陈", "ex": "The aging school building needs new windows.", "ex_zh": "这栋老化的教学楼需要换新窗户。", "use": "新闻里常形容人口老龄化、设施老化；日常也可说 aging parents。", "scenes": [{"scene": "村里年轻人外出打工，留下的多是老人，学校生源越来越少。", "tag": "社会话题", "q": "How would you describe the population in the village?", "ex": "The village has an aging population.", "ex_zh": "这个村子人口老龄化。"}, {"scene": "家里用了十年的热水器经常漏水，该换了。", "tag": "家庭生活", "q": "Why do you want to replace the water heater?", "ex": "Our aging water heater keeps leaking.", "ex_zh": "我们老化的热水器老是漏水。"}], "note": "aging 是形容词；aged 表示年迈的或……岁的，如 a man aged 80。", "patterns": [{"k": "人口老龄化", "v": "an aging population"}, {"k": "老化的设施", "v": "aging facilities"}, {"k": "年迈的父母", "v": "aging parents"}], "cn": "", "trigger": "人或东西用了很多年、开始变旧时，第一时间想到：aging。", "phrase": false}, {"w": "tap water", "p": "", "pos": "短语", "t": "自来水", "ex": "I always fill my bottle with tap water before class.", "ex_zh": "我上课前总是用自来水把水瓶灌满。", "use": "日常口语和新闻里都常用，指水龙头里直接流出的水。", "scenes": [{"scene": "早上出门前，你拧开厨房水龙头灌满水杯，不用买饮料。", "tag": "家庭生活", "q": "What did you fill your cup with before leaving home?", "ex": "I filled my cup with tap water before leaving home.", "ex_zh": "我出门前用自来水灌满了水杯。"}, {"scene": "餐厅服务员问你要矿泉水还是免费的那种，你选了免费的。", "tag": "外出就餐", "q": "What did you ask the waiter for?", "ex": "I asked for tap water, please.", "ex_zh": "我请服务员给我自来水。"}, {"scene": "新搬的房子水质很好，烧开就能直接喝，不用订桶装的。", "tag": "家庭生活", "q": "How would you describe what comes from the kitchen faucet in your new home?", "ex": "The tap water in our new home is clean and safe to drink.", "ex_zh": "我们新家的自来水干净又能安全饮用。"}], "note": "tap 是水龙头，不要和 bottle（瓶子）混；英式英语里水龙头也叫 tap。", "patterns": [{"k": "喝自来水", "v": "drink tap water"}, {"k": "接自来水", "v": "fill a bottle with tap water"}, {"k": "自来水安全", "v": "The tap water is safe."}], "cn": "", "trigger": "拧开水龙头接水喝时，第一时间想到：tap water。", "phrase": true}, {"w": "drinking water", "p": "", "pos": "短语", "t": "饮用水", "ex": "The school put a new drinking water machine in the hall.", "ex_zh": "学校在大厅里装了一台新的饮水机。", "use": "正式和日常都可用，强调能安全喝的水，常出现在新闻和公共标识里。", "scenes": [{"scene": "地震后救援队给村子送来一车能安全入口的水。", "tag": "新闻场景", "q": "What did the rescue team bring to the village?", "ex": "The rescue team brought clean drinking water to the village.", "ex_zh": "救援队给村子送来了干净的饮用水。"}, {"scene": "爬山前你在包里塞了两大瓶，怕路上没地方补给。", "tag": "出行准备", "q": "What did you pack for the hike?", "ex": "I packed two bottles of drinking water for the hike.", "ex_zh": "我为爬山带了两瓶饮用水。"}], "note": "drinking 在这里是定语，不是正在喝的动作；不要说 drink water 指饮用水这个概念。", "patterns": [{"k": "安全的饮用水", "v": "safe drinking water"}, {"k": "饮用水不足", "v": "a shortage of drinking water"}, {"k": "一瓶饮用水", "v": "a bottle of drinking water"}], "cn": "", "trigger": "看到公共场所能接水喝的标识时，第一时间想到：drinking water。", "phrase": true}, {"w": "on average", "p": "", "pos": "短语", "t": "平均来说", "ex": "On average, I read English for twenty minutes a day.", "ex_zh": "平均来说，我每天读二十分钟英语。", "use": "新闻、报告和日常聊天都常用，引出平均数或一般情况。", "scenes": [{"scene": "你算了算这学期作业量，每晚大概要批四十本。", "tag": "课堂日常", "q": "How many exercise books do you mark each night?", "ex": "On average, I mark forty exercise books each night.", "ex_zh": "平均来说，我每晚批四十本练习册。"}, {"scene": "孩子这周睡眠不太规律，你估算他每晚睡十小时左右。", "tag": "家庭生活", "q": "How long does your son sleep each night?", "ex": "On average, he sleeps about ten hours a night.", "ex_zh": "平均来说，他每晚睡大约十小时。"}], "note": "average 在这里是名词，on 不能省；不要说 in average。", "patterns": [{"k": "句首引出平均数", "v": "On average, ..."}, {"k": "平均每天", "v": "on average per day"}, {"k": "平均年龄", "v": "on average, aged ..."}], "cn": "", "trigger": "把一堆数字摊平说个大概时，第一时间想到：on average。", "phrase": true}, {"w": "instead of", "p": "", "pos": "短语", "t": "代替；而不是", "ex": "We walked to school instead of taking the bus.", "ex_zh": "我们走路去学校，而不是坐公交车。", "use": "日常口语高频短语，后面接名词或动名词，表示用这个换掉那个。", "scenes": [{"scene": "下雨天你没骑车，改坐公交去学校。", "tag": "出行日常", "q": "What did you do on the rainy morning?", "ex": "I took the bus instead of riding my bike.", "ex_zh": "我坐了公交车，而不是骑自行车。"}, {"scene": "为了少喝糖，你把奶茶换成了白开水。", "tag": "健康生活", "q": "What change did you make to your drinks?", "ex": "I drink plain water instead of milk tea now.", "ex_zh": "我现在喝白开水，而不是奶茶。"}, {"scene": "周末你没刷手机，陪孩子去公园放风筝。", "tag": "家庭生活", "q": "How did you spend your Sunday?", "ex": "I flew a kite with my son instead of looking at my phone.", "ex_zh": "我陪儿子放风筝，而不是看手机。"}], "note": "instead of 后面接名词或 -ing 形式，不能直接接动词原形。", "patterns": [{"k": "用A代替B", "v": "A instead of B"}, {"k": "后面接动名词", "v": "instead of doing something"}, {"k": "句首强调", "v": "Instead of ..., I ..."}], "cn": "", "trigger": "把原计划换成另一个选择时，第一时间想到：instead of。", "phrase": true}];
+let fcDeck=[], fcTotal=0;
+/* fcMode: 'en2zh' = see English, recall Chinese (recognition);
+   'zh2en' = see Chinese, say the English (production) */
+let fcMode='zh2en';
+try{fcMode=localStorage.getItem('fcMode2')||'zh2en';}catch(e){}
+const fccard=document.getElementById('fccard');
+function fcShuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));const t=a[i];a[i]=a[j];a[j]=t}return a}
+function fcStart(){
+  fcDeck=fcShuffle(FC.map((c,i)=>i));
+  fcTotal=fcDeck.length;
+  const d=document.getElementById('fcdone'); d.setAttribute('hidden','');
+  fccard.style.display=''; document.getElementById('fcctl').style.display='';
+  fcShow();
+}
+function fcShow(){
+  fccard.classList.remove('flipped');
+  const c=FC[fcDeck[0]];
+  const pp=[]; if(c.p)pp.push('/'+c.p+'/'); if(c.pos)pp.push(c.pos);
+  if(fcMode==='zh2en'){
+    /* production mode: see Chinese, recall the English */
+    document.getElementById('fcw').textContent=c.t;
+    document.getElementById('fcp').textContent=c.pos||'';
+    document.getElementById('fct').textContent=c.w;
+  }else{
+    document.getElementById('fcw').textContent=c.w;
+    document.getElementById('fcp').textContent=c.p?'/'+c.p+'/':'';
+    document.getElementById('fct').textContent=c.t;
+  }
+  document.getElementById('fcpp').textContent=pp.join(' ');
+  const fccnEl=document.getElementById('fccn');
+  if(c.cn){fccnEl.textContent=c.cn;fccnEl.style.display='block'}else{fccnEl.textContent='';fccnEl.style.display='none'}
+  document.getElementById('fcgloss').textContent=(fcMode==='zh2en')?(c.zh||c.t||''):'';
+  document.getElementById('fcex').textContent=c.ex?('e.g. '+c.ex):'';
+  document.getElementById('fcexzh').textContent=c.ex_zh||'';
+  document.getElementById('fcuse').textContent=c.use?('💡 场合：'+c.use):'';
+  /* Situation Activation Cards: in zh2en mode the front shows ONLY
+     life scenes + a guiding question (no gloss, no target word, and
+     scene text/questions never contain the target word) so the learner
+     must retrieve the word and say a full sentence before flipping.
+     The back then gives the word, one model sentence per scene, usage
+     patterns, a memory trigger and a caution. Scene-less cards keep
+     the classic layout. */
+  const sc=c.scenes||[];
+  const inner=fccard.querySelector('.fcinner');
+  const fr=fccard.querySelector('.fcfront'), bk=fccard.querySelector('.fcback');
+  const tall=sc.length>0;
+  inner.classList.remove('t2','t3');
+  if(tall) inner.classList.add(sc.length>=3?'t3':'t2');
+  document.getElementById('fcw').classList.toggle('small',tall&&fcMode==='zh2en');
+  fr.classList.toggle('tall',tall);
+  bk.classList.toggle('tall',tall);
+  const fs=document.getElementById('fcscenes');
+  if(tall&&fcMode==='zh2en'){
+    document.getElementById('fcw').textContent='🎬 情景激活卡';
+    document.getElementById('fcp').textContent='卡片正面 · 先回忆，不看答案';
+    fs.innerHTML=sc.map((s,i)=>'<div class="fcsc1"><span class="stag">情景 '+(i+1)
+      +(s.tag?' · '+esc(s.tag):'')+'</span><br>'+esc(s.scene)
+      +'<span class="sqq">'+esc(s.q)+'</span></div>').join('')
+      +'<div class="fcfoot">目标词汇：<b>＿＿＿＿</b><br>先自己说出完整句子，再翻到背面。</div>';
+    fs.style.display='';
+  }else{ fs.innerHTML=''; fs.style.display='none'; }
+  const exEl=document.getElementById('fcex'), exzEl=document.getElementById('fcexzh'),
+        useEl=document.getElementById('fcuse');
+  const bs=document.getElementById('fcscb');
+  if(tall){
+    exEl.style.display='none'; exzEl.style.display='none'; useEl.style.display='none';
+    bs.innerHTML='<div class="fcsc-t" style="color:#047857">🎬 场景范句（对照你刚才说的句子）</div>'
+      +sc.map((s,i)=>'<div class="fcsc1"><span class="stag" style="background:#d1fae5;color:#065f46">情景 '+(i+1)+'</span><br><span class="sex">'+esc(s.ex)+'</span>'
+      +'<span class="sezh">'+esc(s.ex_zh)+'</span></div>').join('');
+    bs.style.display='';
+  }else{
+    exEl.style.display=''; exzEl.style.display=''; useEl.style.display='';
+    bs.innerHTML=''; bs.style.display='none';
+  }
+  const pt=document.getElementById('fcpat');
+  if(tall&&(c.patterns||[]).length){
+    pt.innerHTML='<div class="fcsc-t" style="color:#047857">🧭 使用场景</div>'
+      +c.patterns.map(p=>'<div class="fcpat1">• <b>'+esc(p.k)+'</b>：'+esc(p.v)+'</div>').join('');
+    pt.style.display='';
+  }else{ pt.innerHTML=''; pt.style.display='none'; }
+  const tg=document.getElementById('fctrig');
+  if(tall&&c.trigger){ tg.innerHTML='<b>🎯 记忆触发点</b><br>'+esc(c.trigger); tg.style.display=''; }
+  else{ tg.innerHTML=''; tg.style.display='none'; }
+  const nt=document.getElementById('fcnote');
+  if(c.note){ nt.textContent='⚠️ 注意：'+c.note; nt.style.display=''; }
+  else{ nt.textContent=''; nt.style.display='none'; }
+  document.getElementById('fcprog').textContent=
+    (fcTotal-fcDeck.length+1)+' / '+fcTotal+' · \u5269\u4F59 '+fcDeck.length;
+}
+function fcNext(known){
+  const cur=fcDeck.shift();
+  if(!known) fcDeck.push(cur);
+  if(!fcDeck.length){
+    fccard.style.display='none'; document.getElementById('fcctl').style.display='none';
+    const d=document.getElementById('fcdone'); d.removeAttribute('hidden');
+    d.querySelector('.fdmsg').textContent='\uD83C\uDF89 \u672C\u8F6E\u5B8C\u6210\uFF01\u5171 '+fcTotal+' \u4E2A\u5355\u8bcd/\u77ed\u8bed';
+    return;
+  }
+  fcShow();
+}
+if(fccard && FC.length){
+  fccard.addEventListener('click',e=>{
+    if(e.target.closest('#fcspk'))return;
+    fccard.classList.toggle('flipped');
+  });
+  document.getElementById('fcspk').addEventListener('click',e=>{e.stopPropagation();speak(FC[fcDeck[0]].w)});
+  document.getElementById('fcYes').addEventListener('click',()=>fcNext(true));
+  document.getElementById('fcNo').addEventListener('click',()=>fcNext(false));
+  document.getElementById('fcrestart').addEventListener('click',fcStart);
+  const fcmodeBtn=document.getElementById('fcmode');
+  const fcsub=document.getElementById('fcsub');
+  function fcRenderMode(){
+    const zh2en = fcMode==='zh2en';
+    fcmodeBtn.textContent = zh2en ? '\uD83D\uDD01 \u5207\u5230\u82F1\u2192\u6C49' : '\uD83D\uDD01 \u5207\u5230\u6C49\u2192\u82F1';
+    fcsub.childNodes[0].textContent = zh2en
+      ? '\u770B\u4E2D\u6587\u8BF4\u82F1\u6587\uFF0C\u70B9\u5361\u7247\u7FFB\u9762\u6838\u5BF9\uFF1B'
+      : '\u70B9\u5361\u7247\u7FFB\u9762\u770B\u91CA\u4E49\uFF1B';
+  }
+  if(fcmodeBtn){
+    fcRenderMode();
+    fcmodeBtn.addEventListener('click',()=>{
+      fcMode = fcMode==='en2zh' ? 'zh2en' : 'en2zh';
+      try{localStorage.setItem('fcMode2',fcMode);}catch(e){}
+      fcRenderMode(); fcStart();
+    });
+  }
+  fcStart();
+}
+/* ---- quiz: semantic cloze ---- */
+document.querySelectorAll('.quiz').forEach(function(qz){
+  const qs=qz.querySelectorAll('.q'); let done=0, right=0;
+  const scoreEl=qz.querySelector('.qscore');
+  qs.forEach(function(q){
+    const ans=+q.dataset.ans;
+    q.querySelectorAll('.qo').forEach(function(btn){
+      btn.addEventListener('click',function(){
+        if(q.dataset.done)return; q.dataset.done='1';
+        const pick=+btn.dataset.i, opts=q.querySelectorAll('.qo');
+        opts[ans].classList.add('ok');
+        if(pick===ans)right++; else btn.classList.add('bad');
+        q.querySelector('.qexp').hidden=false;
+        done++;
+        scoreEl.textContent = done===qs.length
+          ? ('本轮得分：'+right+' / '+qs.length+(right===qs.length?' \uD83C\uDF89 全对！':'，继续加油'))
+          : ('已答 '+done+' / '+qs.length+'，答对 '+right+' 题');
+      });
+    });
+  });
+});
+/* ---- trans: CN->EN reveal ---- */
+document.querySelectorAll('.tshow').forEach(function(btn){
+  btn.addEventListener('click',function(){
+    const ans=btn.parentElement.querySelector('.tans');
+    ans.hidden=!ans.hidden;
+    btn.textContent=ans.hidden?'\u663E\u793A\u7B54\u6848':'\u6536\u8D77\u7B54\u6848';
+  });
+});
+/* ---- voice mode chip: reflect persisted choice on load ---- */
+try{
+  const vm0=document.getElementById('voiceMode');
+  if(vm0&&useNetVoice)vm0.textContent='\uD83C\uDF99 \u8BED\u97F3\uFF1A\u7F51\u7EDC';
+}catch(e){}
+/* ---- speed timer: show historical best on load ---- */
+try{
+  const hist=JSON.parse(localStorage.getItem('readSpeed')||'[]');
+  if(hist.length){
+    const best=Math.max.apply(null,hist.map(function(h){return h.w;}));
+    document.querySelectorAll('.speed-res').forEach(function(r){
+      r.textContent='\u5386\u53F2\u6700\u4F73 '+best+' \u8BCD/\u5206';
+    });
+  }
+}catch(e){}
+</script>
+</body></html>
